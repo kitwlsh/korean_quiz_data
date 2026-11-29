@@ -4590,6 +4590,24 @@
       "rule": "",
       "note": "",
       "level": "normal"
+    },
+    {
+      "id": "gen-def-나그네",
+      "kind": "definition",
+      "question": "다음 뜻풀이에 해당하는 낱말은?",
+      "prompt": "자기 고장을 떠나 다른 곳에 잠시 머물거나 떠도는 사람.",
+      "answer": "나그네",
+      "choices": [
+        "골짜기",
+        "굼벵이",
+        "나그네",
+        "솜사탕"
+      ],
+      "definition": "자기 고장을 떠나 다른 곳에 잠시 머물거나 떠도는 사람.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=408179&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
     }
   ]
 }
