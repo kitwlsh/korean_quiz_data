@@ -4608,6 +4608,24 @@
       "rule": "",
       "note": "",
       "level": "normal"
+    },
+    {
+      "id": "gen-def-나룻배",
+      "kind": "definition",
+      "question": "다음 뜻풀이에 해당하는 낱말은?",
+      "prompt": "나루와 나루 사이를 오가며 사람이나 짐 따위를 실어 나르는 작은 배.",
+      "answer": "나룻배",
+      "choices": [
+        "나룻배",
+        "노다지",
+        "소나기",
+        "조바심"
+      ],
+      "definition": "나루와 나루 사이를 오가며 사람이나 짐 따위를 실어 나르는 작은 배.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=57728&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
     }
   ]
 }
