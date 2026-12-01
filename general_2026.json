@@ -4626,6 +4626,24 @@
       "rule": "",
       "note": "",
       "level": "normal"
+    },
+    {
+      "id": "gen-def-너스레",
+      "kind": "definition",
+      "question": "다음 뜻풀이에 해당하는 낱말은?",
+      "prompt": "수다스럽게 떠벌려 늘어놓는 말이나 짓.",
+      "answer": "너스레",
+      "choices": [
+        "너스레",
+        "눈썰미",
+        "첫걸음",
+        "피붙이"
+      ],
+      "definition": "수다스럽게 떠벌려 늘어놓는 말이나 짓.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=406094&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
     }
   ]
 }
