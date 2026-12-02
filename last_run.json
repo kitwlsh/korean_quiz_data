@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "ranAtUtc": "2026-12-01T09:10:40+00:00",
+  "ranAtUtc": "2026-12-02T15:47:54+00:00",
   "model": "gemini-3.5-flash",
   "savedThisRun": 5,
   "skipped": {
@@ -9,19 +9,19 @@
     "concept": 0
   },
   "totals": {
-    "korean.json": 200,
-    "trend.json": 175,
-    "knowledge.json": 380,
-    "travel.json": 177,
+    "korean.json": 201,
+    "trend.json": 176,
+    "knowledge.json": 382,
+    "travel.json": 178,
     "quiz_updates.json": 0
   },
-  "totalAll": 932,
+  "totalAll": 937,
   "quotaWaits": 0,
   "error": null,
   "passages": {
     "status": "ok",
-    "ranAtUtc": "2026-12-01T09:20:48+00:00",
-    "model": "gemini-flash-latest",
+    "ranAtUtc": "2026-12-02T15:50:57+00:00",
+    "model": "gemini-3.5-flash",
     "savedThisRun": 1,
     "skipped": {
       "length": 0,
@@ -29,7 +29,7 @@
       "malformed": 0
     },
     "file": "passages_2026.json",
-    "total": 80,
+    "total": 81,
     "longDay": false,
     "error": null
   }
