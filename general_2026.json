@@ -4644,6 +4644,24 @@
       "rule": "",
       "note": "",
       "level": "normal"
+    },
+    {
+      "id": "gen-def-넋두리",
+      "kind": "definition",
+      "question": "다음 뜻풀이에 해당하는 낱말은?",
+      "prompt": "불만을 길게 늘어놓으며 하소연하는 말.",
+      "answer": "넋두리",
+      "choices": [
+        "넋두리",
+        "물거품",
+        "오두막",
+        "휘파람"
+      ],
+      "definition": "불만을 길게 늘어놓으며 하소연하는 말.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=411097&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
     }
   ]
 }
