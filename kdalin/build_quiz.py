@@ -20,6 +20,7 @@ import sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
 import nikl  # noqa: E402
+import robot_state  # noqa: E402
 import wordlist  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -34,6 +35,10 @@ CHO = 'ㄱㄲㄴㄷㄸㄹㅁㅂㅃㅅㅆㅇㅈㅉㅊㅋㅌㅍㅎ'
 #    평소에 크게 잡으면 실행이 길어지고 실패 반경이 커진다.
 NEW_PER_RUN = int(os.environ.get('KDALIN_NEW_PER_RUN', '12'))
 KEEP_ITEMS = 400
+
+# 🔑 한 번 실행에서 «시도»할 수 있는 최대 후보 수 = 목표 × 이 값. (2026-12-03)
+#    실패한 후보는 `robot_state`가 30일 건너뛰므로 평소엔 거의 안 닿는다 — 실행 시간의 안전판이다.
+MAX_TRIES_FACTOR = 4
 
 QUESTION_BY_KIND = {
     'definition': '다음 뜻풀이에 해당하는 낱말은?',
@@ -91,7 +96,7 @@ def save(path, items):
 
 # ── ① 초성 ──────────────────────────────────────────────────────────────────
 
-def build_choseong(key, entries, pool):
+def build_choseong(key, entries, pool, target, state):
     """🔴 4지선다의 보기는 **초성이 전부 같아야** 한다 — 앱의 `QuizValidation`이 막는다.
 
     🔑 초성이 같은 낱말을 넷 모으기는 어렵다. 못 모으면 **주관식**으로 낸다 —
@@ -102,11 +107,15 @@ def build_choseong(key, entries, pool):
     for w in pool:
         by_cho.setdefault(choseong_of(w), []).append(w)
 
-    for word, sense in entries:
+    # 🔴 2026-12-03 — 목표 개수가 «만들어질» 때까지 다음 후보로 넘어간다(전에는 고른 만큼만 시도).
+    for word, sense in entries[:target * MAX_TRIES_FACTOR]:
+        if len(made) >= target:
+            break
         # 🔑 sense가 None이면 로봇이 고른다(한계 안에서 가장 앞선 뜻).
         got = nikl.definition_of(key, word, sense, wordlist.HOMOGRAPH.get(word))
         if not got:
             print('  ↪ 사전에 없다(또는 지정한 뜻이 없다): %s' % word)
+            robot_state.mark_failed(state, 'choseong', word)
             continue
         cho = choseong_of(word)
         same = [w for w in by_cho.get(cho, []) if w != word]
@@ -208,19 +217,28 @@ def repair_homographs(key, items, senses_by_word):
     return kept, fixed, dropped
 
 
-def build_general_definitions(key, words, pool_defs):
-    """뜻풀이 → 낱말. 🔴 제시문에 정답이 그대로 들어 있으면 답이 보인다 → 버린다."""
+def build_general_definitions(key, words, pool_defs, target, state):
+    """뜻풀이 → 낱말. 🔴 제시문에 정답이 그대로 들어 있으면 답이 보인다 → 버린다.
+
+    🔴 2026-12-03 — 목표 개수가 «만들어질» 때까지 다음 후보로 넘어간다. 실패는 `robot_state`에 남긴다.
+    """
     made = []
-    for word in words:
+    for word in words[:target * MAX_TRIES_FACTOR]:
+        if len(made) >= target:
+            break
         got = nikl.definition_of(key, word, 1, wordlist.HOMOGRAPH.get(word))
         if not got:
+            print('  ↪ 사전에 없다: %s' % word)
+            robot_state.mark_failed(state, 'general-def', word)
             continue
         prompt = got['definition']
         if word in prompt:
             print('  ↪ 제시문에 정답이 들어 있다: %s' % word)
+            robot_state.mark_failed(state, 'general-def', word)
             continue
         others = definition_distractors(word, prompt, pool_defs)
         if len(others) < 3:
+            robot_state.mark_failed(state, 'general-def', word)
             continue
         made.append({
             'id': 'gen-def-%s' % word,
@@ -239,19 +257,28 @@ def build_general_definitions(key, words, pool_defs):
     return made
 
 
-def build_general_relations(key, heads, kind, rng):
-    """🔑 관용구·속담은 **검색이 안 된다** — 표제어 상세의 `relation_info`에 있다."""
+def build_general_relations(key, heads, kind, rng, target, state):
+    """🔑 관용구·속담은 **검색이 안 된다** — 표제어 상세의 `relation_info`에 있다.
+
+    🔴 2026-12-03 — 전에는 남은 머리말 «앞 3개»만 시도했다. 그 셋이 늘 실패하면 뒤가 굶는다.
+    """
     made = []
-    for head in heads:
+    skip_kind = 'idiom' if kind == '관용구' else 'proverb'
+    for head in heads[:target * MAX_TRIES_FACTOR]:
+        if len(made) >= target:
+            break
         got, _ = nikl.relations(key, head, kind)
         usable = [r for r in got if r['definition'] and r['word']]
         if len(usable) < 4:
             print('  ↪ %s: %s가 %d개뿐' % (head, kind, len(usable)))
+            robot_state.mark_failed(state, skip_kind, head)
             continue
         answer = usable[0]
         distractors = [r['word'] for r in usable[1:4]]
         # 🔴 뜻풀이에 정답 표현이 그대로 들어 있으면 답이 보인다
         if answer['word'] in answer['definition']:
+            print('  ↪ %s: 뜻풀이에 정답 표현이 들어 있다' % head)
+            robot_state.mark_failed(state, skip_kind, head)
             continue
         made.append({
             'id': 'gen-%s-%s' % ('idiom' if kind == '관용구' else 'proverb', head),
@@ -273,6 +300,7 @@ def build_general_relations(key, heads, kind, rng):
 def main():
     key = nikl.read_key()
     rng = random.Random(os.environ.get('KDALIN_SEED', ''))
+    state = robot_state.load()
 
     all_entries = wordlist.entries()
     pool = [w for w, _ in all_entries]
@@ -282,11 +310,12 @@ def main():
     cho_feed = load(OUT_CHOSEONG)
     cho_feed['items'], cho_fixed, cho_dropped = repair_homographs(key, cho_feed['items'], senses_by_word)
     done_cho = {it['id'] for it in cho_feed['items']}
-    remaining = [(w, s) for w, s in all_entries if 'cho-%s' % w not in done_cho]
-    todo = pick_balanced(remaining, NEW_PER_RUN)
-    print('① 초성 — 새로 만들 것 %d개 (글자 수 %s)'
-          % (len(todo), '·'.join(str(len(w)) for w, _ in todo)))
-    cho_new = build_choseong(key, todo, pool) if todo else []
+    remaining = [(w, s) for w, s in all_entries if 'cho-%s' % w not in done_cho
+                 and not robot_state.is_skipped(state, 'choseong', w)]
+    # 🔑 «전부» 글자 수 순서로 늘어놓고, 만들어진 개수가 NEW_PER_RUN이 될 때까지 앞에서부터 시도한다
+    todo = pick_balanced(remaining, len(remaining))
+    print('① 초성 — 후보 %d개 · 목표 %d개' % (len(todo), NEW_PER_RUN))
+    cho_new = build_choseong(key, todo, pool, NEW_PER_RUN, state) if todo else []
 
     # ── ② 일반 ──
     gen_feed = load(OUT_GENERAL)
@@ -297,24 +326,26 @@ def main():
     if refreshed:
         print('② 일반 — 기존 뜻풀이 보기 %d개 다시 고름' % refreshed)
 
-    def_todo = [w for w, _ in pick_balanced(
-        [(w, s) for w, s in all_entries if 'gen-def-%s' % w not in done_gen],
-        NEW_PER_RUN // 2)]
+    def_left = [(w, s) for w, s in all_entries if 'gen-def-%s' % w not in done_gen
+                and not robot_state.is_skipped(state, 'general-def', w)]
+    def_todo = [w for w, _ in pick_balanced(def_left, len(def_left))]
     if def_todo:
-        print('② 일반 — 뜻풀이 %d개' % len(def_todo))
-        gen_new += build_general_definitions(key, def_todo, pool)
+        print('② 일반 — 뜻풀이 후보 %d개 · 목표 %d개' % (len(def_todo), NEW_PER_RUN // 2))
+        gen_new += build_general_definitions(key, def_todo, pool, NEW_PER_RUN // 2, state)
 
     for kind, prefix in (('관용구', 'idiom'), ('속담', 'proverb')):
         heads = [h for h in wordlist.RELATION_HEADS
-                 if 'gen-%s-%s' % (prefix, h) not in done_gen][: NEW_PER_RUN // 4]
+                 if 'gen-%s-%s' % (prefix, h) not in done_gen
+                 and not robot_state.is_skipped(state, prefix, h)]
         if heads:
-            print('② 일반 — %s %d개' % (kind, len(heads)))
-            gen_new += build_general_relations(key, heads, kind, rng)
+            print('② 일반 — %s 후보 %d개 · 목표 %d개' % (kind, len(heads), NEW_PER_RUN // 4))
+            gen_new += build_general_relations(key, heads, kind, rng, NEW_PER_RUN // 4, state)
 
     if cho_new or cho_fixed or cho_dropped:
         save(OUT_CHOSEONG, cho_feed['items'] + cho_new)
     if gen_new or refreshed:
         save(OUT_GENERAL, gen_feed['items'] + gen_new)
+    robot_state.save(state)
 
     print('\n① 초성  새로 %2d개 · 전체 %d개' % (len(cho_new), len(cho_feed['items']) + len(cho_new)))
     print('② 일반  새로 %2d개 · 전체 %d개' % (len(gen_new), len(gen_feed['items']) + len(gen_new)))

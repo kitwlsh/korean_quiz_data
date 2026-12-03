@@ -51,7 +51,10 @@ def read_key():
     key = os.environ.get('NIKL_API_KEY', '').strip()
     if key:
         return key
-    local = r'D:/PERSONAL/20_GitHub/_secrets/KDalin/nikl-openapi.properties'
+    # 🔑 저장소 기준 상대 경로 — PC를 옮겨도 그대로 된다(2026-12-03 · 옛 PC 경로였다).
+    #    kdalin/ → main/ → korean_quiz_data/ → 10.GitHub/_secrets/KDalin/
+    local = os.path.join(os.path.dirname(os.path.abspath(__file__)),
+                         '..', '..', '..', '_secrets', 'KDalin', 'nikl-openapi.properties')
     if os.path.exists(local):
         for line in io.open(local, encoding='utf-8'):
             if '=' in line and not line.strip().startswith('#'):

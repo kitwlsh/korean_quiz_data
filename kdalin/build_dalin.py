@@ -25,6 +25,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import confusables  # noqa: E402
 import nikl  # noqa: E402
 import passage_source  # noqa: E402
+import robot_state  # noqa: E402
 import wordlist  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -270,11 +271,21 @@ def main():
         it['sourcePassageId'] = str(it.get('sourcePassageId', ''))
     done = {it['id'] for it in existing}
 
+    # 🔴 2026-12-03 — 이 파일은 300개 «창»이라 밀려난 지문은 `done`에서 빠진다.
+    #    그러면 기존 지문(예: KDailyUtil 10-03 지문)을 다시 만들어 하루 몫을 차지한다.
+    #    → 한 번 만든 기존 지문 id를 `robot_state`에 남기고 다시 쓰지 않는다.
+    state = robot_state.load()
+    state['dalinPassages'] += [str(it.get('sourcePassageId', '')) for it in existing
+                               if it.get('sourcePassageId')
+                               and not str(it['sourcePassageId']).startswith('gen-')]
+    made_before = set(state['dalinPassages'])
+
     # 🔑 ① 기존 지문에서 혼동쌍이 나오는 것만 고른다 (API 0회 · 공짜)
     # 🔴 «이미 다 만든» 지문은 세지 않는다. 전에는 셌다 → 10-03 지문 하나가 하루 몫 2편 중
     #    1편을 매일 차지해 Gemini에는 1편만 시켰다(10-04~10-26 실제 생성이 설계의 절반).
     usable_existing = [p for p in passages
                        if len(confusables.usable_pairs(' '.join(p['text'].split()))) >= 2
+                       and str(p['id']) not in made_before
                        and any('dalin-%s-%s' % (p['id'], lv) not in done
                                for lv in ('easy', 'normal', 'hard'))]
     print('기존 지문 중 쓸 수 있는 것: %d편' % len(usable_existing))
@@ -302,6 +313,10 @@ def main():
                      '있음' if 'vocab' in item else '없음'))
 
     items = (existing + made)[-KEEP_ITEMS:]
+    if not selftest:
+        state['dalinPassages'] += [str(it['sourcePassageId']) for it in made
+                                   if not str(it['sourcePassageId']).startswith('gen-')]
+        robot_state.save(state)
     if not items:
         print('🔴 만들어진 문항이 없다 — 파일을 쓰지 않는다')
         for s in skipped[:10]:
