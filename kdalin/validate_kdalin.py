@@ -202,8 +202,21 @@ def check_general_file(items):
             for w, n in sorted(counts.items(), key=lambda kv: -kv[1]) if n > limit]
 
 
+# 🔴 2026-12-03 — 앱 `PassageDao.upsertFeed`가 피드의 모든 지문 id를 `IN (:ids)` 한 번에 넣는다.
+#    API 26~30 기기의 SQLite 변수 상한이 999라, 넘으면 이미 깔린 앱(1.0~1.2)의 동기화가 실패한다.
+DALIN_MAX_ITEMS = 990
+
+
+def check_dalin_file(items):
+    if len(items) > DALIN_MAX_ITEMS:
+        return ['문항 %d개 — %d를 넘으면 옛 기기(SQLite 변수 999)에서 동기화가 깨진다'
+                % (len(items), DALIN_MAX_ITEMS)]
+    return []
+
+
 FILE_CHECKS = {
     'general_2026.json': check_general_file,
+    'dalin_2026.json': check_dalin_file,
 }
 
 CHECKS = [
