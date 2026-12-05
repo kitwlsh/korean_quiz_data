@@ -3640,6 +3640,126 @@
       "choices": [],
       "accepted": [],
       "level": "normal"
+    },
+    {
+      "id": "cho-동굴",
+      "answer": "동굴",
+      "definition": "자연적으로 생긴 깊고 넓은 큰 굴.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=413478&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-다리미",
+      "answer": "다리미",
+      "definition": "옷이나 천 따위의 주름이나 구김을 펴고 줄을 세우는 데 쓰는 도구. 쇠붙이로 만들며 바닥이 판판하고 매끄럽게 되어 있는데, 숯불이나 전기 따위로 바닥을 뜨겁게 달구어 쓴다.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=68541&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-가시덤불",
+      "answer": "가시덤불",
+      "definition": "가시나무의 넝쿨이 어수선하게 엉클어진 수풀.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=383576&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-두부",
+      "answer": "두부",
+      "definition": "콩으로 만든 식품의 하나. 물에 불린 콩을 갈아서 짜낸 콩 물을 끓인 다음 간수를 넣어 엉기게 하여 만든다.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=91769&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-달맞이",
+      "answer": "달맞이",
+      "definition": "음력 정월 대보름날 또는 팔월 보름날 저녁에 산이나 들에 나가 달이 뜨기를 기다려 맞이하는 일. 달을 보고 소원을 빌기도 하고, 달빛에 따라 1년 농사를 미리 점치기도 한다.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=77575&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-방아깨비",
+      "answer": "방아깨비",
+      "definition": "메뚜깃과의 곤충. 몸의 길이는 수컷이 4~5cm, 암컷이 7.5cm 정도이며 초록색 또는 회색에 머리끝이 뾰족하다. 뒷다리가 매우 크고 길어서 끝을 손으로 쥐면 방아처럼 끄덕거린다. 여름철 풀밭에 많은데 한국, 일본, 중국, 유럽 등지에 분포한다.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=432544&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-들녘",
+      "answer": "들녘",
+      "definition": "들이 있는 쪽이나 지역.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=94565&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-돌멩이",
+      "answer": "돌멩이",
+      "definition": "돌덩이보다 작은 돌.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=86995&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-가물가물",
+      "answer": "가물가물",
+      "definition": "작고 약한 불빛 따위가 사라질 듯 말 듯 자꾸 움직이는 모양.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=1139&searchKeywordTo=3",
+      "pos": "부사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-바위",
+      "answer": "바위",
+      "definition": "부피가 매우 큰 돌.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=430604&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-동아줄",
+      "answer": "동아줄",
+      "definition": "굵고 튼튼하게 꼰 줄.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=90663&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-구불구불",
+      "answer": "구불구불",
+      "definition": "이리로 저리로 구부러지는 모양.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=397228&searchKeywordTo=3",
+      "pos": "부사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
     }
   ]
 }

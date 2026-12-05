@@ -4878,6 +4878,222 @@
       "rule": "",
       "note": "",
       "level": "normal"
+    },
+    {
+      "id": "gen-def-달인",
+      "kind": "definition",
+      "question": "다음 뜻풀이에 해당하는 낱말은?",
+      "prompt": "학문이나 기예에 통달하여 남달리 뛰어난 역량을 가진 사람.",
+      "answer": "달인",
+      "choices": [
+        "걸음",
+        "달인",
+        "동굴",
+        "맷돌"
+      ],
+      "definition": "학문이나 기예에 통달하여 남달리 뛰어난 역량을 가진 사람.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=76719&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
+    },
+    {
+      "id": "gen-def-눈사람",
+      "kind": "definition",
+      "question": "다음 뜻풀이에 해당하는 낱말은?",
+      "prompt": "눈을 뭉쳐서 사람 모양으로 만든 것.",
+      "answer": "눈사람",
+      "choices": [
+        "까치발",
+        "나룻배",
+        "눈사람",
+        "조약돌"
+      ],
+      "definition": "눈을 뭉쳐서 사람 모양으로 만든 것.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=409855&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
+    },
+    {
+      "id": "gen-def-개똥참외",
+      "kind": "definition",
+      "question": "다음 뜻풀이에 해당하는 낱말은?",
+      "prompt": "길가나 들 같은 곳에 저절로 생겨난 참외. 참외보다 작고 맛이 없어 보통 먹지 않는다.",
+      "answer": "개똥참외",
+      "choices": [
+        "개똥참외",
+        "구름다리",
+        "무지렁이",
+        "사필귀정"
+      ],
+      "definition": "길가나 들 같은 곳에 저절로 생겨난 참외. 참외보다 작고 맛이 없어 보통 먹지 않는다.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=388849&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
+    },
+    {
+      "id": "gen-def-솜씨",
+      "kind": "definition",
+      "question": "다음 뜻풀이에 해당하는 낱말은?",
+      "prompt": "손을 놀려 무엇을 만들거나 어떤 일을 하는 재주.",
+      "answer": "솜씨",
+      "choices": [
+        "솜씨",
+        "안개",
+        "웃음",
+        "초가"
+      ],
+      "definition": "손을 놀려 무엇을 만들거나 어떤 일을 하는 재주.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=447545&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
+    },
+    {
+      "id": "gen-def-달팽이",
+      "kind": "definition",
+      "question": "다음 뜻풀이에 해당하는 낱말은?",
+      "prompt": "연체동물문 달팽잇과의 동물을 통틀어 이르는 말.",
+      "answer": "달팽이",
+      "choices": [
+        "개나리",
+        "달팽이",
+        "맞장구",
+        "쇠붙이"
+      ],
+      "definition": "연체동물문 달팽잇과의 동물을 통틀어 이르는 말.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=414123&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
+    },
+    {
+      "id": "gen-def-가시덤불",
+      "kind": "definition",
+      "question": "다음 뜻풀이에 해당하는 낱말은?",
+      "prompt": "가시나무의 넝쿨이 어수선하게 엉클어진 수풀.",
+      "answer": "가시덤불",
+      "choices": [
+        "가시덤불",
+        "무용지물",
+        "아지랑이",
+        "진퇴양난"
+      ],
+      "definition": "가시나무의 넝쿨이 어수선하게 엉클어진 수풀.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=383576&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
+    },
+    {
+      "id": "gen-idiom-꼬리",
+      "kind": "idiom",
+      "question": "다음 뜻의 관용구는?",
+      "prompt": "못된 짓을 오래 두고 계속하다.",
+      "answer": "꼬리(가) 길다",
+      "choices": [
+        "꼬리(가) 길다",
+        "꼬리(를) 감추다",
+        "꼬리(를) 내리다",
+        "꼬리(를) 달다"
+      ],
+      "definition": "못된 짓을 오래 두고 계속하다.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=525741&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
+    },
+    {
+      "id": "gen-idiom-혀",
+      "kind": "idiom",
+      "question": "다음 뜻의 관용구는?",
+      "prompt": "놀라거나 당황하여 말을 잘하지 못하다.",
+      "answer": "혀(가) 굳다",
+      "choices": [
+        "혀(가) 굳다",
+        "혀(가) 꼬부라지다",
+        "혀가 내둘리다",
+        "혀가 닳다"
+      ],
+      "definition": "놀라거나 당황하여 말을 잘하지 못하다.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=532933&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
+    },
+    {
+      "id": "gen-idiom-고개",
+      "kind": "idiom",
+      "question": "다음 뜻의 관용구는?",
+      "prompt": "고개를 좌우로 움직여 부정이나 거절의 뜻을 나타내다.",
+      "answer": "고개(를) (가로) 흔들다",
+      "choices": [
+        "고개(를) (가로) 흔들다",
+        "고개(를) 꼬다[비틀다]",
+        "고개(를) 돌리다",
+        "고개(를) 묻다"
+      ],
+      "definition": "고개를 좌우로 움직여 부정이나 거절의 뜻을 나타내다.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=525250&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
+    },
+    {
+      "id": "gen-proverb-눈썹",
+      "kind": "proverb",
+      "question": "다음 뜻의 속담은?",
+      "prompt": "조그만 괴로움도 이겨 내지 못하고 쩔쩔매는 것을 비유적으로 이르는 말.",
+      "answer": "눈썹만 뽑아도 똥 나오겠다",
+      "choices": [
+        "눈썹 새에 내 천 자를 누빈다",
+        "눈썹만 뽑아도 똥 나오겠다",
+        "눈썹에 떨어진 액",
+        "눈썹에 불이 붙는다"
+      ],
+      "definition": "조그만 괴로움도 이겨 내지 못하고 쩔쩔매는 것을 비유적으로 이르는 말.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=526431&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
+    },
+    {
+      "id": "gen-proverb-손톱",
+      "kind": "proverb",
+      "question": "다음 뜻의 속담은?",
+      "prompt": "눈앞에 보이는 사소한 이해관계에는 밝아도, 잘 드러나지 아니하는 큰 문제는 잘 깨닫지 못함을 비유적으로 이르는 말.",
+      "answer": "손톱 곪는 줄은 알아도 염통 곪는 줄은 모른다",
+      "choices": [
+        "손톱 곪는 줄은 알아도 염통 곪는 줄은 모른다",
+        "손톱 밑에 가시 드는 줄은 알아도 염통 밑에 쉬스는 줄은 모른다",
+        "손톱 밑의 가시",
+        "손톱 밑의 가시가 생손으로 곪는다"
+      ],
+      "definition": "눈앞에 보이는 사소한 이해관계에는 밝아도, 잘 드러나지 아니하는 큰 문제는 잘 깨닫지 못함을 비유적으로 이르는 말.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=529605&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
+    },
+    {
+      "id": "gen-proverb-침",
+      "kind": "proverb",
+      "question": "다음 뜻의 속담은?",
+      "prompt": "할 말이 있어도 못하고 있거나 겁이 나서 기를 펴지 못하고 꼼짝 못 하는 사람을 비유적으로 이르는 말.",
+      "answer": "침 먹은 지네",
+      "choices": [
+        "침 먹은 지네",
+        "침 발린 말",
+        "침 뱉고 밑 씻겠다",
+        "침 뱉은 우물 다시 먹는다"
+      ],
+      "definition": "할 말이 있어도 못하고 있거나 겁이 나서 기를 펴지 못하고 꼼짝 못 하는 사람을 비유적으로 이르는 말.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=524489&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
     }
   ]
 }
