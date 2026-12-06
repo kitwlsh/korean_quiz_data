@@ -3760,6 +3760,136 @@
       "choices": [],
       "accepted": [],
       "level": "normal"
+    },
+    {
+      "id": "cho-버선",
+      "answer": "버선",
+      "definition": "천으로 발 모양과 비슷하게 만들어 종아리 아래까지 발에 신는 물건. 흔히 무명, 광목 따위 천으로 만드는데 솜을 두기도 하고 겹으로 만들기도 한다.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=138453&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-문고리",
+      "answer": "문고리",
+      "definition": "문을 걸어 잠그거나 여닫는 손잡이로 쓰기 위하여 문에 다는 고리. 쇠고리, 가죽 고리 따위가 있다.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=125005&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [
+        "막걸리",
+        "먹구름",
+        "문고리",
+        "밑거름"
+      ],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-꾸벅꾸벅",
+      "answer": "꾸벅꾸벅",
+      "definition": "머리나 몸을 앞으로 자꾸 많이 숙였다가 드는 모양.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=57366&searchKeywordTo=3",
+      "pos": "부사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-벼루",
+      "answer": "벼루",
+      "definition": "먹을 가는 데 쓰는 문방구. 대개 돌로 만들며 네모난 것과 둥근 것이 있다.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=432266&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [
+        "바람",
+        "벼락",
+        "벼루",
+        "보리"
+      ],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-보자기",
+      "answer": "보자기",
+      "definition": "물건을 싸서 들고 다닐 수 있도록 네모지게 만든 작은 천.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=143198&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-나풀나풀",
+      "answer": "나풀나풀",
+      "definition": "얇은 물체가 바람에 날리어 자꾸 가볍게 움직이는 모양. ‘나불나불’보다 거센 느낌을 준다.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=58810&searchKeywordTo=3",
+      "pos": "부사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-병풍",
+      "answer": "병풍",
+      "definition": "바람을 막거나 무엇을 가리거나 또는 장식용으로 방 안에 치는 물건. 직사각형으로 짠 나무틀에 종이를 바르고 그림이나 글씨를 붙이기도 하며 소(素)로 꾸미기도 한다. 두 폭으로부터 짝수로 열두 폭까지 한데 잇따라 접었다 폈다 하게 되어 있다.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=433783&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-사립문",
+      "answer": "사립문",
+      "definition": "사립짝을 달아서 만든 문.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=442455&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-너울너울",
+      "answer": "너울너울",
+      "definition": "물결이나 늘어진 천, 나뭇잎 따위가 부드럽고 느릿하게 굽이져 자꾸 움직이는 모양.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=403449&searchKeywordTo=3",
+      "pos": "부사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-봇짐",
+      "answer": "봇짐",
+      "definition": "등에 지기 위하여 물건을 보자기에 싸서 꾸린 짐.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=150545&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-솔방울",
+      "answer": "솔방울",
+      "definition": "소나무 열매의 송이. 공처럼 둥그스름한 모양으로 여러 개의 잔비늘 같은 조각이 겹겹이 달려 있고 그 사이에 씨가 들어 있다.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=192214&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-뒤죽박죽",
+      "answer": "뒤죽박죽",
+      "definition": "여럿이 마구 뒤섞여 엉망이 된 모양. 또는 그 상태.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=93366&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
     }
   ]
 }
