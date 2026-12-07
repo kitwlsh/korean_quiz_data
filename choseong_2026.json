@@ -3890,6 +3890,131 @@
       "choices": [],
       "accepted": [],
       "level": "normal"
+    },
+    {
+      "id": "cho-비녀",
+      "answer": "비녀",
+      "definition": "여자의 쪽 찐 머리가 풀어지지 않도록 꽂는 장신구.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=437022&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-수수깡",
+      "answer": "수수깡",
+      "definition": "수수의 줄기.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=200269&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-뭉게뭉게",
+      "answer": "뭉게뭉게",
+      "definition": "연기나 구름 따위가 크게 둥근 모양을 이루면서 잇따라 나오는 모양.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=129031&searchKeywordTo=3",
+      "pos": "부사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-사랑",
+      "answer": "사랑",
+      "definition": "어떤 사람이나 존재를 몹시 아끼고 귀중히 여기는 마음. 또는 그런 일.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=435977&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [
+        "사람",
+        "사랑",
+        "서리",
+        "수레"
+      ],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-실타래",
+      "answer": "실타래",
+      "definition": "실을 쉽게 풀어 쓸 수 있도록 한데 뭉치거나 감아 놓은 것.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=452380&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-반짝반짝",
+      "answer": "반짝반짝",
+      "definition": "작은 빛이 잠깐 잇따라 나타났다가 사라지는 모양.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=427340&searchKeywordTo=3",
+      "pos": "부사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-새싹",
+      "answer": "새싹",
+      "definition": "새로 돋아나는 싹.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=446032&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-싸리문",
+      "answer": "싸리문",
+      "definition": "싸릿가지를 엮어 만든 문.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=212938&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-보슬보슬",
+      "answer": "보슬보슬",
+      "definition": "눈이나 비가 가늘고 성기게 조용히 내리는 모양.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=144791&searchKeywordTo=3",
+      "pos": "부사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-썰매",
+      "answer": "썰매",
+      "definition": "얼음판이나 눈 위에서 사람이나 물건을 싣고 끄는 기구.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=454524&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-윷놀이",
+      "answer": "윷놀이",
+      "definition": "편을 갈라 윷으로 승부를 겨루는 놀이. 둘 또는 두 편 이상의 사람이 교대로 윷을 던져서 도·개·걸·윷·모의 끗수를 가리며, 그에 따라 윷판 위에 네 개의 말을 움직여 모든 말이 먼저 최종점을 통과하는 편이 이긴다.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=256657&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-살랑살랑",
+      "answer": "살랑살랑",
+      "definition": "조금 사늘한 바람이 가볍게 자꾸 부는 모양.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=446419&searchKeywordTo=3",
+      "pos": "부사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
     }
   ]
 }

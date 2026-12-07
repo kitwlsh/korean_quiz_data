@@ -531,9 +531,9 @@
       "answer": "바다",
       "choices": [
         "그늘",
-        "기와",
         "바다",
-        "살림"
+        "사랑",
+        "썰매"
       ],
       "definition": "지구 위에서 육지를 제외한 부분으로 짠물이 괴어 하나로 이어진 넓고 큰 부분. 지구 표면적의 약 70.8%를 차지하는데, 이는 육지 면적의 2.43배이다.",
       "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=430018&searchKeywordTo=3",
@@ -767,7 +767,7 @@
         "기와",
         "꽃잎",
         "수레",
-        "종이"
+        "썰매"
       ],
       "definition": "바퀴를 달아서 굴러가게 만든 기구. 사람이 타거나 짐을 싣는다.",
       "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=447785&searchKeywordTo=3",
@@ -4473,8 +4473,8 @@
       "answer": "강아지",
       "choices": [
         "강아지",
+        "돌멩이",
         "봉숭아",
-        "진달래",
         "할미꽃"
       ],
       "definition": "개의 새끼.",
@@ -5307,6 +5307,222 @@
       ],
       "definition": "터무니없는 거짓말 같은 일이라는 말.",
       "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=519648&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
+    },
+    {
+      "id": "gen-def-끈기",
+      "kind": "definition",
+      "question": "다음 뜻풀이에 해당하는 낱말은?",
+      "prompt": "물건의 끈끈한 기운.",
+      "answer": "끈기",
+      "choices": [
+        "끈기",
+        "담장",
+        "봇짐",
+        "연못"
+      ],
+      "definition": "물건의 끈끈한 기운.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=56170&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
+    },
+    {
+      "id": "gen-def-돌다리",
+      "kind": "definition",
+      "question": "다음 뜻풀이에 해당하는 낱말은?",
+      "prompt": "돌로 만든 다리.",
+      "answer": "돌다리",
+      "choices": [
+        "눈사람",
+        "돌다리",
+        "발자취",
+        "사다리"
+      ],
+      "definition": "돌로 만든 다리.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=89288&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
+    },
+    {
+      "id": "gen-def-구불구불",
+      "kind": "definition",
+      "question": "다음 뜻풀이에 해당하는 낱말은?",
+      "prompt": "이리로 저리로 구부러지는 모양.",
+      "answer": "구불구불",
+      "choices": [
+        "가만가만",
+        "구불구불",
+        "두근두근",
+        "콩닥콩닥"
+      ],
+      "definition": "이리로 저리로 구부러지는 모양.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=397228&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
+    },
+    {
+      "id": "gen-def-용기",
+      "kind": "definition",
+      "question": "다음 뜻풀이에 해당하는 낱말은?",
+      "prompt": "씩씩하고 굳센 기운. 또는 사물을 겁내지 아니하는 기개.",
+      "answer": "용기",
+      "choices": [
+        "기억",
+        "병풍",
+        "용기",
+        "지혜"
+      ],
+      "definition": "씩씩하고 굳센 기운. 또는 사물을 겁내지 아니하는 기개.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=468084&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
+    },
+    {
+      "id": "gen-def-두꺼비",
+      "kind": "definition",
+      "question": "다음 뜻풀이에 해당하는 낱말은?",
+      "prompt": "두꺼빗과의 양서류. 모양은 개구리와 비슷하나 크기는 그보다 크며 몸은 어두운 갈색 또는 황갈색에 짙은 얼룩무늬가 있다. 등에는 많은 융기가 있으며 적을 만나면 흰색의 독액을 분비한다. 한국, 일본, 중국, 러시아 등지에 분포한다.",
+      "answer": "두꺼비",
+      "choices": [
+        "두꺼비",
+        "새끼줄",
+        "종달새",
+        "할미꽃"
+      ],
+      "definition": "두꺼빗과의 양서류. 모양은 개구리와 비슷하나 크기는 그보다 크며 몸은 어두운 갈색 또는 황갈색에 짙은 얼룩무늬가 있다. 등에는 많은 융기가 있으며 적을 만나면 흰색의 독액을 분비한다. 한국, 일본, 중국, 러시아 등지에 분포한다.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=414595&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
+    },
+    {
+      "id": "gen-def-꾸벅꾸벅",
+      "kind": "definition",
+      "question": "다음 뜻풀이에 해당하는 낱말은?",
+      "prompt": "머리나 몸을 앞으로 자꾸 많이 숙였다가 드는 모양.",
+      "answer": "꾸벅꾸벅",
+      "choices": [
+        "구불구불",
+        "꾸벅꾸벅",
+        "나풀나풀",
+        "뒤죽박죽"
+      ],
+      "definition": "머리나 몸을 앞으로 자꾸 많이 숙였다가 드는 모양.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=57366&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
+    },
+    {
+      "id": "gen-idiom-침",
+      "kind": "idiom",
+      "question": "다음 뜻의 관용구는?",
+      "prompt": "아주 치사스럽게 생각하거나 더럽게 여기어 돌아보지도 아니하고 멸시하다.",
+      "answer": "침(을) 뱉다",
+      "choices": [
+        "침 발라 놓다",
+        "침(을) 뱉다",
+        "침(을) 삼키다[흘리다]",
+        "침이 마르다"
+      ],
+      "definition": "아주 치사스럽게 생각하거나 더럽게 여기어 돌아보지도 아니하고 멸시하다.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=524494&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
+    },
+    {
+      "id": "gen-idiom-닭",
+      "kind": "idiom",
+      "question": "다음 뜻의 관용구는?",
+      "prompt": "무슨 일이든 그 내용도 모르고 건성으로 넘기는 모양을 비유적으로 이르는 말.",
+      "answer": "닭 물 먹듯",
+      "choices": [
+        "닭 물 먹듯",
+        "닭 발 그리듯",
+        "닭 싸우듯",
+        "닭이 헤집어 놓은 것 같다"
+      ],
+      "definition": "무슨 일이든 그 내용도 모르고 건성으로 넘기는 모양을 비유적으로 이르는 말.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=526881&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
+    },
+    {
+      "id": "gen-idiom-떡",
+      "kind": "idiom",
+      "question": "다음 뜻의 관용구는?",
+      "prompt": "크게 곤욕을 당하거나 매를 많이 맞다.",
+      "answer": "떡(이) 되다",
+      "choices": [
+        "떡 먹듯",
+        "떡(이) 되다",
+        "떡을 치다",
+        "떡이 생기다"
+      ],
+      "definition": "크게 곤욕을 당하거나 매를 많이 맞다.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=521049&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
+    },
+    {
+      "id": "gen-proverb-떡",
+      "kind": "proverb",
+      "question": "다음 뜻의 속담은?",
+      "prompt": "시어머니 모르게 며느리가 딴 주머니를 차는 경우를 비유적으로 이르는 말로, 사람은 누구나 남의 눈을 속여 자기의 실속을 차리는 성향이 있다는 말.",
+      "answer": "떡 다 건지는 며느리 없다",
+      "choices": [
+        "떡 다 건지는 며느리 없다",
+        "떡도 떡 같지 않은 옥수수떡이 뱃속을 괴롭힌다",
+        "떡도 떡같이 못 해 먹고 생떡국으로 망한다",
+        "떡도 떡같이 못 해 먹고 찹쌀 한 섬만 다 없어졌다"
+      ],
+      "definition": "시어머니 모르게 며느리가 딴 주머니를 차는 경우를 비유적으로 이르는 말로, 사람은 누구나 남의 눈을 속여 자기의 실속을 차리는 성향이 있다는 말.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=521019&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
+    },
+    {
+      "id": "gen-proverb-술",
+      "kind": "proverb",
+      "question": "다음 뜻의 속담은?",
+      "prompt": "술을 즐기는 사람은 술을 보면 안 먹고는 못 배긴다는 말.",
+      "answer": "술과 안주를 보면 맹세도 잊는다",
+      "choices": [
+        "술 담배 참아 소 샀더니 호랑이가 물어 갔다",
+        "술 먹여 놓고 해장 가자 부른다",
+        "술 먹은 개",
+        "술과 안주를 보면 맹세도 잊는다"
+      ],
+      "definition": "술을 즐기는 사람은 술을 보면 안 먹고는 못 배긴다는 말.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=522685&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
+    },
+    {
+      "id": "gen-proverb-칼",
+      "kind": "proverb",
+      "question": "다음 뜻의 속담은?",
+      "prompt": "입에 칼이 꽂혀 죽을 놈이란 뜻으로, 못된 짓을 한 사람을 욕하는 말.",
+      "answer": "칼(을) 물고 뒈질 녀석",
+      "choices": [
+        "칼 물고[놓고/짚고] 뜀뛰기",
+        "칼(을) 물고 뒈질 녀석",
+        "칼도 날이 서야 쓴다",
+        "칼로 물 베기"
+      ],
+      "definition": "입에 칼이 꽂혀 죽을 놈이란 뜻으로, 못된 짓을 한 사람을 욕하는 말.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=532364&searchKeywordTo=3",
       "rule": "",
       "note": "",
       "level": "normal"
