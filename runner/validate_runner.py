@@ -88,6 +88,14 @@ def check(item):
         easy = [s for s in ox if isinstance(s, dict) and s.get('easy')]
         if len(easy) > 1 or any(s.get('answer') != 'X' for s in easy):
             p.append('easy 표시는 X 문장 하나에만')
+    # 🔑 «오답 보기의 정체»(K줄달음 doc/11) — 오답 보기에만, 빈 말 없이
+    why = item.get('oxWhy')
+    if why is not None:
+        mc = item.get('mc') or {}
+        if not isinstance(why, dict) or not all(isinstance(k, str) and isinstance(v, str) and v.strip() for k, v in why.items()):
+            p.append('oxWhy는 {보기: 글} 이어야 한다')
+        elif mc and any(k not in mc.get('options', []) or k == mc.get('answer') for k in why):
+            p.append('oxWhy는 오답 보기에만')
     return p
 
 

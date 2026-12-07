@@ -24,6 +24,7 @@ import hashlib
 import io
 import json
 import os
+import re
 import sys
 
 if hasattr(sys.stdout, 'reconfigure'):
@@ -251,6 +252,37 @@ def pair_sources():
 
 # ── 항목 만들기 ────────────────────────────────────────────────────────────
 
+# 🔑 «오답 보기의 정체» (K줄달음 doc/11, 2026-12-07) — 「'노래' — 이 뜻에 맞는 낱말이다」가 X면
+#    «그럼 노래는?»을 보여 준다. 사전 뜻풀이 오답은 K달인이 이미 받아 둔 표준국어대사전 뜻풀이(원문 그대로)로 — AI 없음.
+#    항목에 oxWhy: {오답 보기: 뜻풀이}. 출처 표기는 항목 credit이 이미 같은 사전이다.
+NIKL_CACHE = os.path.join(ROOT, 'kdalin', 'nikl_cache.json')
+_NIKL_DEFS = None
+
+
+def nikl_defs():
+    global _NIKL_DEFS
+    if _NIKL_DEFS is None:
+        _NIKL_DEFS = load(NIKL_CACHE, {}).get('defs', {}) if os.path.exists(NIKL_CACHE) else {}
+    return _NIKL_DEFS
+
+
+def ox_why(src):
+    """사전 뜻풀이 문항의 오답 보기마다 뜻풀이(원문). 관용구·속담은 아직 없다 → {}."""
+    if src.get('via') != 'definition':
+        return {}
+    defs = nikl_defs()
+    return {o: defs[o] for o in src['options']
+            if o != src['answer'] and isinstance(defs.get(o), str) and defs[o].strip()}
+
+
+# 🔑 부정 틀(«{X}(은)는 … 아니다»)은 OX로 내지 않는다 (K줄달음 doc/11 §5, 2026-12-07) — O·X가 뒤집혀 읽히고
+#    «돕기 위해는»처럼 조사가 어색하다. 4지(«아닌 것은?»)로는 그대로 낸다.
+NEGATIVE_TEMPLATE = re.compile(r'아니(?:다|었다|였다)\.?$')
+
+
+def negative_template(template):
+    return bool(template) and bool(NEGATIVE_TEMPLATE.search(template.strip()))
+
 def fixed_ox(src):
     """AI 없이 만드는 OX 문장. 🔴 조사가 필요 없는 꼴로 쓴다(따옴표 뒤 «—»)."""
     via = src['via']
@@ -293,12 +325,18 @@ def make_item(src, conv, easy=None):
         'mc': mc, 'ox': [], 'explanation': src['explanation'], 'credit': src['credit'],
     }
     if src['via'] == 'gen':
-        item.update(level='easy', grade='elem', tier=src['tier'], oxTemplate=src['template'],
-                    ox=ox_template.statements(src['template'], options, answer))
+        item.update(level='easy', grade='elem', tier=src['tier'], oxTemplate=src['template'])
+        if negative_template(src['template']):
+            item['oxSkip'] = '부정 틀'
+            return item
+        item['ox'] = ox_template.statements(src['template'], options, answer)
         mark_easy(item, src, easy.get(src['id']))
         return item
     if src['via'] != 'ai':
         item['ox'] = fixed_ox(src)
+        why = ox_why(src)
+        if why:
+            item['oxWhy'] = why
         return item
     c = conv.get(src['id'])
     if c and c.get('oxKey') == ox_key(src['question'], options, answer):
@@ -308,6 +346,8 @@ def make_item(src, conv, easy=None):
         item['oxKey'] = c['oxKey']
         if c.get('oxSkip'):
             item['oxSkip'] = c['oxSkip']
+        elif negative_template(c.get('oxTemplate')):
+            item['oxSkip'] = '부정 틀'
         elif c.get('oxTemplate'):
             item['oxTemplate'] = c['oxTemplate']
             item['ox'] = ox_template.statements(c['oxTemplate'], options, answer)
@@ -597,6 +637,15 @@ def selftest():
     assert 'oxEasy' not in by_id['sp-며칠']
     assert 'oxEasy' not in by_id[gen[0]['id']], '오늘 새로 만든 문항은 내일 묻는다'
     assert all(it['credit'] == CREDIT for it in items if it['category'] == '우리말 사전')
+    # 🔑 doc/11 — 부정 틀은 OX를 안 낸다 · 사전 뜻풀이 오답엔 뜻풀이가 붙는다(정답·관용구엔 없다)
+    assert negative_template('{X}(은)는 세종대왕이 한글을 창제한 목적이 아니다.')
+    assert not negative_template('{X}(은)는 아니다 싶은 말이다 하는 것이다.')
+    assert not negative_template('태양계에서 가장 큰 행성은 {X}(이)다.')
+    for it in items:
+        why = it.get('oxWhy') or {}
+        assert all(k in ((it.get('mc') or {}).get('options') or []) for k in why), it['id']
+        assert (it.get('mc') or {}).get('answer') not in why, it['id']
+        assert not why or it['id'].startswith('gen-def-'), it['id']
     print('요약', summary)
     print('✅ selftest 통과')
 
