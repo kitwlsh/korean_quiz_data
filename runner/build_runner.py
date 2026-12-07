@@ -45,6 +45,10 @@ OUT = os.path.join(ROOT, 'runner_2026.json')
 CALLS_PER_RUN = int(os.environ.get('RUNNER_CALLS_PER_RUN') or 2)
 BATCH = int(os.environ.get('RUNNER_BATCH') or 30)   # 2회 × 30 = 하루 60문항 → 약 790문항이 2주 남짓
 
+# 🔑 «쉬운 X» 고르기 (K줄달음 doc/09 §9, 2026-12-07) — 변환·다시 매기기가 남긴 호출로만.
+#    응답이 «id + 보기 하나»라 짧다 → 한 번에 많이 묻는다. 2회 × 100 = 하루 200문항, 초등부터.
+EASY_BATCH = int(os.environ.get('RUNNER_EASY_BATCH') or 100)
+
 # 🔑 초등 문항 새로 만들기 (K줄달음 doc/03 2026-10-26) — 1단계가 7판쯤이면 겹친다.
 #    하루 1회 × 20문항, 초등(OX 있는 것)이 목표 수에 닿으면 멈춘다. 0이면 만들지 않는다.
 GEN_CALLS_PER_RUN = int(os.environ.get('RUNNER_GEN_CALLS') or 1)
@@ -260,7 +264,25 @@ def fixed_ox(src):
             for o in ordered]
 
 
-def make_item(src, conv):
+def easy_choice(src, value):
+    """«쉬운 X»로 고른 보기가 지금 보기에서 쓸 수 있으면 그 값, 아니면 None."""
+    if isinstance(value, str) and value in src['options'] and value != src['answer']:
+        return value
+    return None
+
+
+def mark_easy(item, src, value):
+    """틀로 만든 OX에 «쉬운 X» 표시를 단다. 🔴 statements()의 순서 = [정답] + 보기 순서대로 오답."""
+    value = easy_choice(src, value)
+    if not value or len(item['ox']) != len(src['options']):
+        return
+    wrong = [o for o in src['options'] if o != src['answer']]
+    item['oxEasy'] = value
+    item['ox'][1 + wrong.index(value)]['easy'] = True
+
+
+def make_item(src, conv, easy=None):
+    easy = easy or {}
     options, answer = src['options'], src['answer']
     mc = None
     if all(len(o) <= MC_MAX_OPTION_CHARS for o in options):
@@ -273,6 +295,7 @@ def make_item(src, conv):
     if src['via'] == 'gen':
         item.update(level='easy', grade='elem', tier=src['tier'], oxTemplate=src['template'],
                     ox=ox_template.statements(src['template'], options, answer))
+        mark_easy(item, src, easy.get(src['id']))
         return item
     if src['via'] != 'ai':
         item['ox'] = fixed_ox(src)
@@ -288,6 +311,7 @@ def make_item(src, conv):
         elif c.get('oxTemplate'):
             item['oxTemplate'] = c['oxTemplate']
             item['ox'] = ox_template.statements(c['oxTemplate'], options, answer)
+            mark_easy(item, src, easy.get(src['id']))
     return item
 
 
@@ -322,15 +346,17 @@ def all_sources(gen=()):
     return legacy_sources() + kquiz_sources() + general_sources() + pair_sources() + gen_sources(gen)
 
 
-def build(ask, use_ai=True, ask_grades=None, ask_new=None):
+def build(ask, use_ai=True, ask_grades=None, ask_new=None, ask_easy=None):
     """ask(batch) → {id: row}. 반환: (items, 요약, 새로 만든 초등 문항 전체).
 
     🔑 ask_grades가 있으면 변환 대기가 다 끝난 뒤 남는 호출로 «수준 없는» 옛 변환을 다시 매긴다
        (수준 도입 전 240문항 — K줄달음 doc/03 2026-10-20). 틀은 건드리지 않는다.
     🔑 ask_new(count, avoid)가 있으면 초등 문항을 새로 받는다 — 변환이 한도에 막히지 않았을 때만.
+    🔑 ask_easy(batch)가 있으면 남은 호출로 «쉬운 X»(K줄달음 1단계용 오답 문장)를 고른다 — 초등부터.
     """
     existing = load(OUT, {}).get('items', [])
     conv = {it['id']: it for it in existing if it.get('oxKey')}
+    easy = {it['id']: it['oxEasy'] for it in existing if it.get('oxEasy')}
     gen = list(load(GEN_FILE, {}).get('items', []))
     sources = all_sources(gen)
 
@@ -367,6 +393,7 @@ def build(ask, use_ai=True, ask_grades=None, ask_new=None):
     print('출처 %d문항 · OX 변환 대기 %d' % (len(sources), len(pending)))
 
     converted, regraded, calls, blocked = 0, 0, 0, False
+    regrade_failed = False
     if use_ai and pending:
         for n in range(CALLS_PER_RUN):
             batch = pending[n * BATCH:(n + 1) * BATCH]
@@ -395,15 +422,49 @@ def build(ask, use_ai=True, ask_grades=None, ask_new=None):
             batch = regrade[n * BATCH:(n + 1) * BATCH]
             if not batch:
                 break
+            calls += 1
             print('  🤖 수준 다시 매기기 — %d문항' % len(batch))
             rows = ask_grades(batch)
             if not rows:
+                regrade_failed = True
                 break
             for s in batch:
                 graded = grading(rows.get(s['id']) or {})
                 if graded:
                     conv[s['id']] = dict(conv[s['id']], **graded)
                     regraded += 1
+
+    # 🔑 «쉬운 X» — 틀이 있는(=OX 문장이 보기 수만큼인) 문항만, 초등부터. 남은 호출로만
+    def has_template(s):
+        if s['via'] == 'gen':
+            return True
+        c = conv.get(s['id'], {})
+        return s['via'] == 'ai' and bool(c.get('oxTemplate')) and c.get('oxKey') == ox_key(
+            s['question'], s['options'], s['answer'])
+
+    def grade_rank(s):
+        g = 'elem' if s['via'] == 'gen' else conv.get(s['id'], {}).get('grade')
+        order = [GRADES[k] for k in sorted(GRADES)]
+        return order.index(g) if g in order else len(order)
+
+    easy_wait = sorted((s for s in sources if has_template(s) and len(s['options']) == 4
+                        and not easy_choice(s, easy.get(s['id']))), key=grade_rank)
+    picked = 0
+    if use_ai and ask_easy and not blocked and not regrade_failed and still_pending == 0 and easy_wait:
+        for n in range(CALLS_PER_RUN - calls):
+            batch = easy_wait[n * EASY_BATCH:(n + 1) * EASY_BATCH]
+            if not batch:
+                break
+            calls += 1
+            print('  🤖 쉬운 X 고르기 — %d문항' % len(batch))
+            rows = ask_easy(batch)
+            if not rows:
+                break
+            for s in batch:
+                value = easy_choice(s, (rows.get(s['id']) or {}).get('easy'))
+                if value:
+                    easy[s['id']] = value
+                    picked += 1
 
     # 🔑 초등이 목표에 못 미치면 새로 만든다 — 변환과 별도 호출 수(GEN_CALLS_PER_RUN)
     elem = sum(1 for c in conv.values() if c.get('grade') == 'elem' and c.get('oxTemplate')) + len(gen)
@@ -429,7 +490,7 @@ def build(ask, use_ai=True, ask_grades=None, ask_new=None):
             print('  ↪ 버린 것 %d: %s' % (len(rejected), ' / '.join(rejected[:5])))
         sources = all_sources(gen)
 
-    items = [make_item(s, conv) for s in sources]
+    items = [make_item(s, conv, easy) for s in sources]
     items.sort(key=lambda it: (CATEGORY_ORDER.index(it['category']), it['id']))
 
     summary = {
@@ -447,6 +508,9 @@ def build(ask, use_ai=True, ask_grades=None, ask_new=None):
         'generated': len(gen),
         'generatedThisRun': made,
         'generatedRejected': len(rejected),
+        'oxEasy': sum(1 for it in items if it.get('oxEasy')),
+        'oxEasyPending': len(easy_wait) - picked,
+        'oxEasyThisRun': picked,
     }
     return items, summary, gen
 
@@ -500,10 +564,15 @@ def selftest():
                 dict(good, question='목성은?', answer='목성', options=['목성', '화성', '금성', '토성']),
                 dict(good, question='물이 얼면 무엇이 되나요?')]   # 정답이 겹친다
 
-    global CALLS_PER_RUN, BATCH, GEN_FILE
-    CALLS_PER_RUN, BATCH = 2, 2000
+    def fake_easy(batch):
+        # 마지막 오답을 고른다 · q-30004만 정답을 «잘못» 돌려준다(받지 않아야 한다)
+        return {s['id']: {'id': s['id'], 'easy': s['answer'] if s['id'] == 'q-30004'
+                          else [o for o in s['options'] if o != s['answer']][-1]} for s in batch}
+
+    global CALLS_PER_RUN, BATCH, GEN_FILE, EASY_BATCH
+    CALLS_PER_RUN, BATCH, EASY_BATCH = 3, 2000, 2000
     GEN_FILE = os.path.join(HERE, '__selftest_none__.json')
-    items, summary, gen = build(fake_ask, ask_grades=fake_grades, ask_new=fake_new)
+    items, summary, gen = build(fake_ask, ask_grades=fake_grades, ask_new=fake_new, ask_easy=fake_easy)
     by_id = {it['id']: it for it in items}
     # 🔑 새 초등 문항 — 틀 그대로 OX가 되고, 이미 있는 정답·겹치는 정답은 버린다
     assert [g['answer'] for g in gen] == ['얼음'], gen
@@ -519,6 +588,14 @@ def selftest():
     assert by_id['q-30004']['ox'], '다시 매겨도 OX 문장은 그대로'
     assert 'oxSkip' in by_id['q-30067']
     assert by_id['sp-며칠']['ox'][0]['answer'] == 'O'
+    # 🔑 쉬운 X — 고른 오답 문장 하나에만 표시 · 정답을 돌려주면 받지 않는다 · 짝 문항(틀 없음)은 묻지 않는다
+    marked = [s for s in jupiter['ox'] if s.get('easy')]
+    last_wrong = [o for o in jupiter['mc']['options'] if o != '목성'][-1]
+    assert len(marked) == 1 and marked[0]['answer'] == 'X' and jupiter['oxEasy'] == last_wrong, jupiter
+    assert last_wrong in marked[0]['text'], marked
+    assert 'oxEasy' not in by_id['q-30004'] and not any(s.get('easy') for s in by_id['q-30004']['ox'])
+    assert 'oxEasy' not in by_id['sp-며칠']
+    assert 'oxEasy' not in by_id[gen[0]['id']], '오늘 새로 만든 문항은 내일 묻는다'
     assert all(it['credit'] == CREDIT for it in items if it['category'] == '우리말 사전')
     print('요약', summary)
     print('✅ selftest 통과')
@@ -531,7 +608,8 @@ def main():
         return 0
     use_ai = '--no-ai' not in args
     items, summary, gen = build(ox_template.ask, use_ai=use_ai, ask_grades=ox_template.ask_grades,
-                                ask_new=ox_template.ask_new if GEN_CALLS_PER_RUN > 0 else None)
+                                ask_new=ox_template.ask_new if GEN_CALLS_PER_RUN > 0 else None,
+                                ask_easy=ox_template.ask_easy)
     if summary['generatedThisRun']:
         with io.open(GEN_FILE, 'w', encoding='utf-8', newline='\n') as f:
             f.write('{"version":1,"items":[\n' + ',\n'.join(

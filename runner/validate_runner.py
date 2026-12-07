@@ -84,6 +84,10 @@ def check(item):
             p.append('ox에 O가 정확히 하나가 아니다')
         if len({s.get('text') for s in ox if isinstance(s, dict)}) != len(ox):
             p.append('ox 문장이 겹친다')
+        # 🔑 «쉬운 X» 표시(K줄달음 1단계용, 2026-12-07) — X 문장에만, 하나까지
+        easy = [s for s in ox if isinstance(s, dict) and s.get('easy')]
+        if len(easy) > 1 or any(s.get('answer') != 'X' for s in easy):
+            p.append('easy 표시는 X 문장 하나에만')
     return p
 
 
