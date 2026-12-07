@@ -7,6 +7,7 @@
 
    ① `noun`  — 낱말이 명사로 실려 있나 (③ 어휘력 보기에서 「못하고」「처지거」 같은 조각을 거른다)
    ② `word`  — {pos, type(한자어·고유어·혼종어·외래어), syn(비슷한말·동의어)}
+   ③ `defs`  — 표제어 풀의 첫 뜻풀이(③ 어휘력 «이웃 낱말»을 찾는 말뭉치 · `build_dalin.near_answers`)
               (② 뜻풀이 보기를 같은 종류로 · 🔴 비슷한말은 «정답이 둘»이 되므로 보기에서 뺀다)
 
 🔴 API 오류는 기억하지 않는다 — 잠깐 실패를 «명사 아님»으로 굳히면 영영 못 쓴다.
@@ -35,12 +36,14 @@ def load():
             cache = {}
     cache.setdefault('noun', {})
     cache.setdefault('word', {})
+    cache.setdefault('defs', {})
     return cache
 
 
 def save(cache):
     out = {'noun': dict(sorted(cache['noun'].items())),
-           'word': dict(sorted(cache['word'].items()))}
+           'word': dict(sorted(cache['word'].items())),
+           'defs': dict(sorted(cache.get('defs', {}).items()))}
     with io.open(PATH, 'w', encoding='utf-8', newline='\n') as f:
         json.dump(out, f, ensure_ascii=False, indent=0, sort_keys=False)
         f.write('\n')

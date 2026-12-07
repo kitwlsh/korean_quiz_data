@@ -81,12 +81,15 @@ VOCAB_PARTICLES = ('으로서', '으로써', '에서의', '에게서', '으로',
                    '에는', '와의', '과의', '의', '를', '을', '이', '가', '은', '는',
                    '에', '와', '과', '로', '도', '만', '나')
 VOCAB_VERBAL_ENDINGS = ('고', '며', '서', '게', '지', '다', '면', '니', '여', '어', '아',
-                        '은', '는', '을', '던', '된', '한', '할', '될', '운', '울', '인', '일', '든')
+                        '은', '는', '을', '던', '된', '한', '할', '될', '운', '울', '인', '일', '든',
+                        '러', '려')
 VOCAB_BAD_SUFFIXES = ('도록', '하게', '하여', '으며', '면서', '지만', '거나', '어서')
 # 「물이」「말이」 = 한 글자 명사 + 이/가 (사전에 우연히 같은 꼴 표제어가 있어 명사로 통과했다)
 VOCAB_ONE_CHAR_NOUNS = frozenset('물말돌산점일천길집땅몸눈손발등배코귀입뼈피살털꽃잎풀해달별불빛소개새쥐차옷밥떡술돈힘뜻때곳것수줄알씨쌀콩벼실끈칼활책글값')
 # 동사 활용형인데 사전에 같은 꼴 명사가 있는 것(떡을 «치기» · «변치» 않는 · «보이»는)
-VOCAB_NOT_NOUN = frozenset(['변치', '치기', '보이', '쓰기', '받기', '생기', '하기', '되기', '말이'])
+VOCAB_NOT_NOUN = frozenset(['변치', '치기', '보이', '쓰기', '받기', '생기', '하기', '되기', '말이',
+                            # 2026-12-07 전체 재생성에서 본 것 — 부사·활용형·명사+조사
+                            '자꾸', '한데', '울리', '말리', '쌍이', '남이', '건너질러'])
 
 
 def spacing_of(text):
@@ -164,6 +167,77 @@ def definition_nouns(key, cache, text):
     return out
 
 
+# ③ 어휘력 «이웃 낱말» — 표제어 풀의 첫 뜻풀이 속 명사를 말뭉치로 쓴다.
+# 🔑 너무 흔한 명사(여러 뜻풀이에 두루 나오는 「사람」「물건」)는 «이웃»의 근거도, 정답도 되지 못한다.
+VOCAB_NEAR_DF_MAX = 12
+VOCAB_NEAR_MIN_SCORE = 0.25
+# 재는 말·세는 말 — 뜻풀이에 흔하지만 정답으로는 뜻과 상관없이 튄다
+VOCAB_NEAR_SKIP = frozenset(['길이', '마리', '미터', '가로', '세로', '크기', '종류', '부분', '무게', '높이',
+                             '넓이', '두께', '색깔', '모양', '정도', '센티미터', '킬로미터', '개체'])
+_CORPUS = None
+
+
+def _corpus(key, cache):
+    """[(표제어, {명사})] + 명사별 등장 수. 처음 한 번은 사전을 훑는다(이후 nikl_cache.json)."""
+    global _CORPUS
+    if _CORPUS is not None:
+        return _CORPUS
+    rows = []
+    for word, _sense in wordlist.entries():
+        d = cache['defs'].get(word)
+        if d is None:
+            try:
+                got, _ = nikl.senses(key, word, homograph=wordlist.HOMOGRAPH.get(word))
+            except nikl.NiklError:
+                continue                       # 🔴 기억하지 않는다
+            d = got[0]['definition'] if got else ''
+            cache['defs'][word] = d
+        if d:
+            rows.append((word, set(definition_nouns(key, cache, d))))
+    df = {}
+    for word, nouns in rows:
+        for n in nouns | {word}:
+            df[n] = df.get(n, 0) + 1
+    _CORPUS = (rows, df)
+    return _CORPUS
+
+
+def near_answers(key, cache, headword, definition):
+    """정답 후보 — 이 뜻풀이와 «핵심 명사»를 나눠 가진 이웃 낱말의 표제어·명사. 가까운 순.
+
+    🔑 기준은 여전히 «이 뜻풀이에 글자 그대로 있느냐»라 정답은 하나다. 이웃에서 가져오는 건
+       «그럴듯함»을 위해서다(방송 3단계도 뜻과 어울리지만 뜻풀이엔 없는 말을 낸다).
+    """
+    rows, df = _corpus(key, cache)
+    mine = {n for n in definition_nouns(key, cache, definition)
+            if df.get(n, 0) <= VOCAB_NEAR_DF_MAX and n not in VOCAB_COMMON}
+    if not mine:
+        return []
+    heads = {w for w, _ in rows}
+    score = {}
+    for word, nouns in rows:
+        if word == headword:
+            continue
+        # 🔑 드문 명사를 나눠 가질수록 가깝다 — 「음식」 하나 겹친 이웃(수제비 ↔ 두꺼비)보다
+        #    「곡식」「절굿공이」를 겹친 이웃(절구 ↔ 맷돌)이 앞선다
+        shared = sum(1.0 / df[m] for m in mine & nouns)
+        if not shared:
+            continue
+        for n in nouns | {word}:
+            if (n in mine or n in VOCAB_COMMON or n in VOCAB_NEAR_SKIP or n == headword
+                    or not 2 <= len(n) <= 5 or df.get(n, 0) > VOCAB_NEAR_DF_MAX or n in definition):
+                continue
+            # 🔴 표제어 풀(사람이 고른 낱말)이 아니면 뜻풀이 «두 곳 이상»에 나온 명사만 —
+            #    한 번만 나온 말은 「올린」「두기」「가배」 같은 드문 꼴이 섞인다(2026-12-07 실측)
+            if n not in heads and df.get(n, 0) < 2:
+                continue
+            score[n] = score.get(n, 0) + shared
+    # 🔑 표제어 풀의 낱말을 먼저(절구 → 맷돌), 그다음 명사
+    # 🔑 이웃이 약하면(드문 명사를 하나도 못 나눔) 쓰지 않는다 → 흔한 명사로 물러난다
+    return sorted((n for n in score if score[n] >= VOCAB_NEAR_MIN_SCORE),
+                  key=lambda n: (n not in heads, -score[n], n))
+
+
 def build_vocab(key, headword, distractor_from=0, cache=None):
     """③ 어휘력 — 뜻풀이에 «있는» 명사 4개 + «없는» 명사 1개. 못 만들면 None.
 
@@ -192,6 +266,21 @@ def build_vocab(key, headword, distractor_from=0, cache=None):
                 and not any(w in p or p in w for p in present))
 
     rng = random.Random('vocab|%s|%d' % (headword, distractor_from))
+    lo, hi = min(map(len, present)), max(map(len, present))
+    # 🔑 2026-12-07 첫째 후보: «이웃 낱말»에서 — 이 뜻풀이와 핵심 명사를 나눠 가진 낱말(절구 ↔ 맷돌)의
+    #    표제어·뜻풀이 명사. 「절구 → 능력」처럼 추상어가 혼자 튀던 것을 «뜻을 알아야 가려지는» 말로.
+    near_pool = [w for w in near_answers(key, cache, headword, definition) if absent(w)]
+    near_pool = [w for w in near_pool if lo <= len(w) <= hi] or near_pool
+    if near_pool:
+        answer = rng.choice(near_pool[:3])
+        return {
+            'headword': headword,
+            'definition': definition,       # 🔴 원문 그대로
+            'link': link,
+            'choices': sorted(present + [answer]),
+            'answer': answer,
+            'note': '',
+        }
     # 🔑 정답은 «흔한 명사»에서만 고른다 — 다른 뜻풀이 속 명사를 그대로 쓰면 「수와」「됨됨」 같은
     #    드문 표제어가 끼어든다(2026-12-04 실측). 같은 표제어의 다른 뜻풀이에 나오는 흔한 명사를 먼저.
     other = ' '.join(s['definition'] for s in got[1:])
@@ -199,7 +288,6 @@ def build_vocab(key, headword, distractor_from=0, cache=None):
     rng.shuffle(common)
     near = [w for w in common if w in other]
     # 🔑 보기 길이가 혼자 튀지 않게 — 있는 말들의 길이 범위 안에서 고른다
-    lo, hi = min(map(len, present)), max(map(len, present))
     pool = [w for w in near + common if lo <= len(w) <= hi] or near + common
     answer = pool[0] if pool else None
     if answer is None:

@@ -188,12 +188,12 @@
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=435980&searchKeywordTo=3",
         "choices": [
           "가로줄",
+          "고슴도치",
           "동남아시아",
           "두견과",
-          "아프리카",
-          "테두리"
+          "아프리카"
         ],
-        "answer": "테두리",
+        "answer": "고슴도치",
         "note": ""
       }
     },
@@ -420,10 +420,10 @@
           "가운데",
           "가장",
           "구성원",
-          "생활",
+          "여름",
           "집단"
         ],
-        "answer": "생활",
+        "answer": "여름",
         "note": ""
       }
     },
@@ -649,11 +649,11 @@
         "choices": [
           "가죽",
           "고리",
-          "사정",
+          "비닐",
           "손잡이",
           "쇠고리"
         ],
-        "answer": "사정",
+        "answer": "비닐",
         "note": ""
       }
     },
@@ -851,10 +851,10 @@
           "보통",
           "부모",
           "사람",
-          "언어",
+          "수준",
           "혈육"
         ],
-        "answer": "언어",
+        "answer": "수준",
         "note": ""
       }
     },
@@ -1084,12 +1084,12 @@
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=465222&searchKeywordTo=3",
         "choices": [
           "밭머리",
-          "생활",
           "수박",
           "오이",
-          "참외"
+          "참외",
+          "호박꽃"
         ],
-        "answer": "생활",
+        "answer": "호박꽃",
         "note": ""
       }
     },
@@ -1319,12 +1319,12 @@
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=508867&searchKeywordTo=3",
         "choices": [
           "그릇",
+          "도구",
           "사기",
           "석유",
-          "유리",
-          "의지"
+          "유리"
         ],
-        "answer": "의지",
+        "answer": "도구",
         "note": ""
       }
     },
@@ -1513,12 +1513,12 @@
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=302892&searchKeywordTo=3",
         "choices": [
           "가로무늬",
-          "가장자리",
           "검은색",
           "뒷머리",
-          "종다릿과"
+          "종다릿과",
+          "포유류"
         ],
-        "answer": "가장자리",
+        "answer": "포유류",
         "note": ""
       }
     },
@@ -1740,13 +1740,13 @@
         "definition": "필기도구의 하나. 흑연과 점토의 혼합물을 구워 만든 가느다란 심을 속에 넣고, 겉은 나무로 둘러싸서 만든다. 1565년에 영국에서 처음으로 만들었다.",
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=458796&searchKeywordTo=3",
         "choices": [
-          "솜씨",
           "점토",
           "필기도구",
+          "현상",
           "혼합물",
           "흑연"
         ],
-        "answer": "솜씨",
+        "answer": "현상",
         "note": ""
       }
     },
@@ -1968,13 +1968,13 @@
         "definition": "소금에 절인 배추나 무 따위를 고춧가루, 파, 마늘 따위의 양념에 버무린 뒤 발효를 시킨 음식. 재료와 조리 방법에 따라 많은 종류가 있다.",
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=52827&searchKeywordTo=3",
         "choices": [
+          "감나무",
           "고춧가루",
           "마늘",
-          "말씨",
           "배추",
           "소금"
         ],
-        "answer": "말씨",
+        "answer": "감나무",
         "note": ""
       }
     },
@@ -2138,13 +2138,13 @@
         "definition": "뽕나무밭이 변하여 푸른 바다가 된다는 뜻으로, 세상일의 변천이 심함을 비유적으로 이르는 말.",
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=179920&searchKeywordTo=3",
         "choices": [
+          "규칙",
           "바다",
           "변천",
           "비유적",
-          "상태",
           "세상일"
         ],
-        "answer": "상태",
+        "answer": "규칙",
         "note": ""
       }
     },
@@ -2343,12 +2343,12 @@
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=502875&searchKeywordTo=3",
         "choices": [
           "높이",
+          "도라지",
           "아무르",
           "우수리강",
-          "이치",
           "자주색"
         ],
-        "answer": "이치",
+        "answer": "도라지",
         "note": ""
       }
     },
@@ -2546,13 +2546,13 @@
         "definition": "광대 한 사람이 고수(鼓手)의 북장단에 맞추어 서사적(敍事的)인 이야기를 소리와 아니리로 엮어 발림을 곁들이며 구연(口演)하는 우리 고유의 민속악. 조선 숙종 말기에서 영조 초기에 걸쳐 충청도, 전라도를 중심으로 발달하여 왔으며, 지역에 따라 동편제, 서편제, 중고제로 나뉜다. 2003년에 유네스코 세계 무형유산으로 지정되었다. 우리나라 국가 무형유산이다.",
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=498825&searchKeywordTo=3",
         "choices": [
-          "마무리",
           "무형유산",
+          "봉숭아",
           "북장단",
           "우리나라",
           "유네스코"
         ],
-        "answer": "마무리",
+        "answer": "봉숭아",
         "note": ""
       }
     },
@@ -2749,10 +2749,10 @@
           "경중",
           "사물",
           "위치",
-          "이치",
-          "주인"
+          "주인",
+          "토끼"
         ],
-        "answer": "이치",
+        "answer": "토끼",
         "note": ""
       }
     },
@@ -2983,10 +2983,10 @@
           "고향",
           "비단옷",
           "비유적",
-          "의견",
+          "시간",
           "출세"
         ],
-        "answer": "의견",
+        "answer": "시간",
         "note": ""
       }
     },
@@ -3215,12 +3215,12 @@
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=498825&searchKeywordTo=3",
         "choices": [
           "무형유산",
+          "봉숭아",
           "북장단",
-          "실마리",
           "우리나라",
           "유네스코"
         ],
-        "answer": "실마리",
+        "answer": "봉숭아",
         "note": ""
       }
     },
@@ -3436,12 +3436,12 @@
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=406561&searchKeywordTo=3",
         "choices": [
           "건축물",
+          "담장",
           "도리",
-          "의지",
           "주춧돌",
           "콘크리트"
         ],
-        "answer": "의지",
+        "answer": "담장",
         "note": ""
       }
     },
@@ -3692,11 +3692,11 @@
         "choices": [
           "노랫소리",
           "도움",
-          "울타리",
+          "지팡이",
           "초나라",
           "한나라"
         ],
-        "answer": "울타리",
+        "answer": "지팡이",
         "note": ""
       }
     },
@@ -3945,13 +3945,13 @@
         "definition": "혈육으로 볼 때 가까운 사람. 보통 부모와 자식의 관계에서 쓴다.",
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=501319&searchKeywordTo=3",
         "choices": [
-          "기운",
           "보통",
           "부모",
           "사람",
+          "수준",
           "혈육"
         ],
-        "answer": "기운",
+        "answer": "수준",
         "note": ""
       }
     },
@@ -4159,12 +4159,12 @@
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=435980&searchKeywordTo=3",
         "choices": [
           "가로줄",
+          "겨울잠",
           "동남아시아",
           "두견과",
-          "아프리카",
-          "테두리"
+          "아프리카"
         ],
-        "answer": "테두리",
+        "answer": "겨울잠",
         "note": ""
       }
     },
@@ -4388,13 +4388,13 @@
         "definition": "옷 따위의 두 폭이나 두 짝을 한데 붙였다 떼었다 하는 물건. 옷고름이나 끈 대신 사용한다. 한쪽에 달아 구멍에 끼우거나 수단추를 암단추에 끼우는 형태가 있다.",
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=413485&searchKeywordTo=3",
         "choices": [
-          "모양",
+          "물건",
           "수단추",
           "암단추",
           "옷고름",
-          "한데"
+          "팽이"
         ],
-        "answer": "모양",
+        "answer": "팽이",
         "note": ""
       }
     },
@@ -4619,12 +4619,12 @@
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=73407&searchKeywordTo=3",
         "choices": [
           "나라",
-          "얼굴",
+          "바늘",
           "장수",
           "중국",
           "한신"
         ],
-        "answer": "얼굴",
+        "answer": "바늘",
         "note": ""
       }
     },
@@ -4805,13 +4805,13 @@
         "definition": "메뚜깃과의 곤충. 몸의 길이는 수컷이 4~5cm, 암컷이 7.5cm 정도이며 초록색 또는 회색에 머리끝이 뾰족하다. 뒷다리가 매우 크고 길어서 끝을 손으로 쥐면 방아처럼 끄덕거린다. 여름철 풀밭에 많은데 한국, 일본, 중국, 유럽 등지에 분포한다.",
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=432544&searchKeywordTo=3",
         "choices": [
+          "겨울잠",
           "뒷다리",
           "머리끝",
           "메뚜깃과",
-          "초록색",
-          "테두리"
+          "초록색"
         ],
-        "answer": "테두리",
+        "answer": "겨울잠",
         "note": ""
       }
     },
@@ -5028,11 +5028,11 @@
         "choices": [
           "도요새",
           "무명조개",
-          "실마리",
+          "우렁이",
           "이해관계",
           "조가비"
         ],
-        "answer": "실마리",
+        "answer": "우렁이",
         "note": ""
       }
     },
@@ -5247,13 +5247,13 @@
         "definition": "우비(雨備)의 하나. 펴고 접을 수 있어 비가 올 때에 펴서 손에 들고 머리 위를 가린다. 박쥐우산, 비닐우산, 지우산 따위가 있다.",
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=251182&searchKeywordTo=3",
         "choices": [
-          "과정",
           "박쥐우산",
+          "보슬보슬",
           "비닐우산",
           "우비",
           "지우산"
         ],
-        "answer": "과정",
+        "answer": "보슬보슬",
         "note": ""
       }
     },
@@ -5437,10 +5437,10 @@
           "가장자리",
           "겉귀",
           "귓구멍",
-          "모습",
-          "부분"
+          "부분",
+          "사이"
         ],
-        "answer": "모습",
+        "answer": "사이",
         "note": ""
       }
     },
@@ -5656,12 +5656,12 @@
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=406561&searchKeywordTo=3",
         "choices": [
           "건축물",
+          "담장",
           "도리",
-          "물건",
           "주춧돌",
           "콘크리트"
         ],
-        "answer": "물건",
+        "answer": "담장",
         "note": ""
       }
     },
@@ -5877,12 +5877,12 @@
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=498825&searchKeywordTo=3",
         "choices": [
           "무형유산",
+          "봉숭아",
           "북장단",
-          "실마리",
           "우리나라",
           "유네스코"
         ],
-        "answer": "실마리",
+        "answer": "봉숭아",
         "note": ""
       }
     },
@@ -6075,10 +6075,10 @@
           "고둥",
           "껍데기",
           "무논",
-          "웅덩이",
-          "이치"
+          "소라",
+          "웅덩이"
         ],
-        "answer": "이치",
+        "answer": "소라",
         "note": ""
       }
     },
@@ -6303,12 +6303,12 @@
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=497117&searchKeywordTo=3",
         "choices": [
           "가운데",
+          "가을",
           "가장",
           "구성원",
-          "말씨",
           "집단"
         ],
-        "answer": "말씨",
+        "answer": "가을",
         "note": ""
       }
     },
@@ -6532,13 +6532,13 @@
         "definition": "진달랫과의 낙엽 활엽 관목. 높이는 2~3미터이며 잎은 어긋나고 긴 타원형 또는 거꾸로 된 피침 모양이다. 4월에 분홍색 꽃이 잎보다 먼저 가지 끝에 피고 열매는 삭과(蒴果)로 10월에 익는다. 정원수·관상용으로 재배하기도 한다. 산간 양지에서 자라는데 한국, 일본, 중국, 몽골 등지에 분포한다.",
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=480268&searchKeywordTo=3",
         "choices": [
+          "골짜기",
           "분홍색",
-          "언저리",
           "정원수",
           "진달랫과",
           "타원형"
         ],
-        "answer": "언저리",
+        "answer": "골짜기",
         "note": ""
       }
     },
@@ -6730,13 +6730,13 @@
         "definition": "국화과의 여러해살이풀. 높이는 60~90cm이고 흰색의 잔털이 있으며, 잎은 어긋난다. 9~10월에 노란 꽃이 두상(頭狀) 화서로 핀다. 꽃은 약용하거나 식용하고 애순은 식용한다. 산과 들에 나는데 한국, 일본 등지에 분포한다.",
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=93502&searchKeywordTo=3",
         "choices": [
+          "가을",
           "국화",
           "높이",
-          "방향",
           "잔털",
           "흰색"
         ],
-        "answer": "방향",
+        "answer": "가을",
         "note": ""
       }
     },
@@ -6962,13 +6962,13 @@
         "definition": "바람을 막거나 무엇을 가리거나 또는 장식용으로 방 안에 치는 물건. 직사각형으로 짠 나무틀에 종이를 바르고 그림이나 글씨를 붙이기도 하며 소(素)로 꾸미기도 한다. 두 폭으로부터 짝수로 열두 폭까지 한데 잇따라 접었다 폈다 하게 되어 있다.",
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=433783&searchKeywordTo=3",
         "choices": [
+          "가마니",
           "꾸미기",
           "나무틀",
           "바람",
-          "사회",
           "직사각형"
         ],
-        "answer": "사회",
+        "answer": "가마니",
         "note": ""
       }
     },
@@ -7384,13 +7384,13 @@
         "definition": "지구 위에서 육지를 제외한 부분으로 짠물이 괴어 하나로 이어진 넓고 큰 부분. 지구 표면적의 약 70.8%를 차지하는데, 이는 육지 면적의 2.43배이다.",
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=430018&searchKeywordTo=3",
         "choices": [
-          "모임",
           "부분",
           "육지",
+          "자리",
           "지구",
           "표면적"
         ],
-        "answer": "모임",
+        "answer": "자리",
         "note": ""
       }
     },
@@ -7608,13 +7608,13 @@
         "definition": "석유를 담아 불을 켜는 데에 쓰는 그릇. 사기나 유리 또는 양철 따위로 작은 병 모양으로 만드는데, 아래에는 석유를 담을 수 있도록 둥글게 하고 위 뚜껑에는 심지를 해 박아 불을 켤 수 있도록 작은 구멍을 낸다.",
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=508867&searchKeywordTo=3",
         "choices": [
+          "거울",
           "그릇",
-          "범위",
           "사기",
           "석유",
           "유리"
         ],
-        "answer": "범위",
+        "answer": "거울",
         "note": ""
       }
     },
@@ -7833,12 +7833,12 @@
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=488401&searchKeywordTo=3",
         "choices": [
           "권학편",
+          "노력",
           "물감",
           "비유적",
-          "장소",
           "제자"
         ],
-        "answer": "장소",
+        "answer": "노력",
         "note": ""
       }
     },
@@ -8041,11 +8041,11 @@
         "choices": [
           "겨울잠",
           "고슴도칫과",
+          "뻐꾸기",
           "아프리카",
-          "울타리",
           "주둥이"
         ],
-        "answer": "울타리",
+        "answer": "뻐꾸기",
         "note": ""
       }
     },
@@ -8281,12 +8281,12 @@
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=306734&searchKeywordTo=3",
         "choices": [
           "경중",
-          "물건",
           "사물",
           "위치",
-          "주인"
+          "주인",
+          "토끼"
         ],
-        "answer": "물건",
+        "answer": "토끼",
         "note": ""
       }
     },
@@ -8523,11 +8523,11 @@
         "choices": [
           "나무람",
           "도둑",
-          "부분",
           "사람",
-          "아무"
+          "아무",
+          "허심탄회"
         ],
-        "answer": "부분",
+        "answer": "허심탄회",
         "note": ""
       }
     },
@@ -8716,13 +8716,13 @@
         "definition": "포도과의 낙엽 활엽 덩굴나무. 줄기에 덩굴손이 있어 담이나 나무에 달라붙어 올라가며 심장 모양의 잎은 끝이 세 쪽으로 갈라지고 톱니가 있다. 6~7월에 황록색 꽃이 잎겨드랑이에서 취산(聚繖) 화서로 피고 열매는 장과(漿果)로 가을에 자주색으로 익는다. 흔히 담장이나 벽 밑에 심는데 한국, 일본, 대만 등지에 분포한다.",
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=77484&searchKeywordTo=3",
         "choices": [
+          "골짜기",
           "덩굴나무",
           "덩굴손",
-          "목소리",
           "잎겨드랑이",
           "황록색"
         ],
-        "answer": "목소리",
+        "answer": "골짜기",
         "note": ""
       }
     },
@@ -8945,13 +8945,13 @@
         "definition": "메뚜깃과의 곤충. 몸의 길이는 수컷이 4~5cm, 암컷이 7.5cm 정도이며 초록색 또는 회색에 머리끝이 뾰족하다. 뒷다리가 매우 크고 길어서 끝을 손으로 쥐면 방아처럼 끄덕거린다. 여름철 풀밭에 많은데 한국, 일본, 중국, 유럽 등지에 분포한다.",
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=432544&searchKeywordTo=3",
         "choices": [
+          "겨울잠",
           "뒷다리",
           "머리끝",
           "메뚜깃과",
-          "언저리",
           "초록색"
         ],
-        "answer": "언저리",
+        "answer": "겨울잠",
         "note": ""
       }
     },
@@ -9174,13 +9174,13 @@
         "definition": "얇은 물체가 바람에 날리어 자꾸 가볍게 움직이는 모양. ‘나불나불’보다 거센 느낌을 준다.",
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=58810&searchKeywordTo=3",
         "choices": [
+          "느낌",
           "모양",
-          "무리",
           "물체",
           "바람",
-          "자꾸"
+          "처지"
         ],
-        "answer": "무리",
+        "answer": "처지",
         "note": ""
       }
     },
@@ -9381,10 +9381,10 @@
           "가운데",
           "가장",
           "구성원",
-          "사정",
+          "여름",
           "집단"
         ],
-        "answer": "사정",
+        "answer": "여름",
         "note": ""
       }
     },
@@ -9618,11 +9618,11 @@
         "choices": [
           "곡식",
           "기구",
-          "능력",
+          "이삭",
           "절굿공이",
           "통나무"
         ],
-        "answer": "능력",
+        "answer": "이삭",
         "note": ""
       }
     },
@@ -9856,11 +9856,11 @@
         "choices": [
           "가죽",
           "고리",
+          "비닐",
           "손잡이",
-          "쇠고리",
-          "언어"
+          "쇠고리"
         ],
-        "answer": "언어",
+        "answer": "비닐",
         "note": ""
       }
     },
@@ -10051,13 +10051,13 @@
         "definition": "매미의 애벌레나 꽃무지, 풍뎅이와 같은 딱정벌레목의 애벌레. 주로 땅속에 살며, 몸통이 굵고 다리가 짧아 동작이 느리다.",
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=41042&searchKeywordTo=3",
         "choices": [
+          "고슴도치",
           "딱정벌레목",
           "매미",
-          "사물",
           "애벌레",
           "풍뎅이"
         ],
-        "answer": "사물",
+        "answer": "고슴도치",
         "note": ""
       }
     },
@@ -10284,11 +10284,11 @@
         "choices": [
           "겨울잠",
           "고슴도칫과",
+          "너구리",
           "아프리카",
-          "울타리",
           "주둥이"
         ],
-        "answer": "울타리",
+        "answer": "너구리",
         "note": ""
       }
     },
@@ -10516,10 +10516,10 @@
           "곡식",
           "기구",
           "나무",
-          "단계",
-          "바퀴"
+          "바퀴",
+          "수레"
         ],
-        "answer": "단계",
+        "answer": "수레",
         "note": ""
       }
     },
@@ -10711,13 +10711,13 @@
         "definition": "도로나 계곡 따위를 건너질러 공중에 걸쳐 놓은 다리.",
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=36649&searchKeywordTo=3",
         "choices": [
-          "건너질러",
           "계곡",
           "공중",
-          "관계",
-          "도로"
+          "다리",
+          "도로",
+          "몸통"
         ],
-        "answer": "관계",
+        "answer": "몸통",
         "note": ""
       }
     },
@@ -10945,11 +10945,11 @@
         "choices": [
           "경금속",
           "광택",
-          "날씨",
+          "단추",
           "성질",
           "전기"
         ],
-        "answer": "날씨",
+        "answer": "단추",
         "note": ""
       }
     },
@@ -11176,12 +11176,12 @@
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=36385&searchKeywordTo=3",
         "choices": [
           "공기",
-          "근거",
           "덩어리",
+          "무지개",
           "물방울",
           "수분"
         ],
-        "answer": "근거",
+        "answer": "무지개",
         "note": ""
       }
     },
@@ -11388,10 +11388,10 @@
           "가시",
           "갈래",
           "겉껍데기",
-          "밤알",
-          "버릇"
+          "고슴도치",
+          "밤알"
         ],
-        "answer": "버릇",
+        "answer": "고슴도치",
         "note": ""
       }
     },
@@ -11630,12 +11630,12 @@
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=435980&searchKeywordTo=3",
         "choices": [
           "가로줄",
+          "겨울잠",
           "동남아시아",
           "두견과",
-          "마무리",
           "아프리카"
         ],
-        "answer": "마무리",
+        "answer": "겨울잠",
         "note": ""
       }
     },
@@ -11873,13 +11873,13 @@
         "definition": "식물성 섬유를 원료로 하여 만든 얇은 물건. 주로 글을 쓰거나 그림을 그리거나 인쇄를 하는 데 쓴다.",
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=486086&searchKeywordTo=3",
         "choices": [
-          "동작",
           "물건",
           "섬유",
+          "솜사탕",
           "식물성",
           "원료"
         ],
-        "answer": "동작",
+        "answer": "솜사탕",
         "note": ""
       }
     },
@@ -12038,12 +12038,12 @@
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=93502&searchKeywordTo=3",
         "choices": [
           "국화",
+          "꽃잎",
           "높이",
           "잔털",
-          "차례",
           "흰색"
         ],
-        "answer": "차례",
+        "answer": "꽃잎",
         "note": ""
       }
     },
@@ -12238,10 +12238,10 @@
           "공기",
           "덩어리",
           "물방울",
-          "상황",
-          "수분"
+          "수분",
+          "햇빛"
         ],
-        "answer": "상황",
+        "answer": "햇빛",
         "note": ""
       }
     },
@@ -12434,12 +12434,12 @@
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=435980&searchKeywordTo=3",
         "choices": [
           "가로줄",
+          "겨울잠",
           "동남아시아",
           "두견과",
-          "아프리카",
-          "울타리"
+          "아프리카"
         ],
-        "answer": "울타리",
+        "answer": "겨울잠",
         "note": ""
       }
     },
@@ -12645,10 +12645,10 @@
           "모양",
           "밀가루",
           "반죽",
-          "얼굴",
+          "음식",
           "팥소"
         ],
-        "answer": "얼굴",
+        "answer": "음식",
         "note": ""
       }
     },
@@ -12885,13 +12885,13 @@
         "definition": "매미의 애벌레나 꽃무지, 풍뎅이와 같은 딱정벌레목의 애벌레. 주로 땅속에 살며, 몸통이 굵고 다리가 짧아 동작이 느리다.",
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=41042&searchKeywordTo=3",
         "choices": [
+          "고슴도치",
           "딱정벌레목",
           "매미",
-          "사물",
           "애벌레",
           "풍뎅이"
         ],
-        "answer": "사물",
+        "answer": "고슴도치",
         "note": ""
       }
     },
@@ -13129,12 +13129,12 @@
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=406561&searchKeywordTo=3",
         "choices": [
           "건축물",
+          "담장",
           "도리",
-          "물건",
           "주춧돌",
           "콘크리트"
         ],
-        "answer": "물건",
+        "answer": "담장",
         "note": ""
       }
     },
@@ -13318,13 +13318,13 @@
         "definition": "포도과의 낙엽 활엽 덩굴나무. 줄기에 덩굴손이 있어 담이나 나무에 달라붙어 올라가며 심장 모양의 잎은 끝이 세 쪽으로 갈라지고 톱니가 있다. 6~7월에 황록색 꽃이 잎겨드랑이에서 취산(聚繖) 화서로 피고 열매는 장과(漿果)로 가을에 자주색으로 익는다. 흔히 담장이나 벽 밑에 심는데 한국, 일본, 대만 등지에 분포한다.",
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=77484&searchKeywordTo=3",
         "choices": [
+          "감나무",
           "덩굴나무",
           "덩굴손",
-          "울타리",
           "잎겨드랑이",
           "황록색"
         ],
-        "answer": "울타리",
+        "answer": "감나무",
         "note": ""
       }
     },
@@ -13543,12 +13543,12 @@
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=461107&searchKeywordTo=3",
         "choices": [
           "도요새",
-          "마무리",
           "무명조개",
+          "연체동물",
           "이해관계",
           "조가비"
         ],
-        "answer": "마무리",
+        "answer": "연체동물",
         "note": ""
       }
     },
@@ -13767,12 +13767,12 @@
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=404765&searchKeywordTo=3",
         "choices": [
           "목질",
+          "삭과",
           "식물",
-          "언어",
           "여러해살이",
           "줄기"
         ],
-        "answer": "언어",
+        "answer": "삭과",
         "note": ""
       }
     },
@@ -13953,12 +13953,12 @@
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=461107&searchKeywordTo=3",
         "choices": [
           "도요새",
-          "목소리",
           "무명조개",
+          "연체동물",
           "이해관계",
           "조가비"
         ],
-        "answer": "목소리",
+        "answer": "연체동물",
         "note": ""
       }
     },
@@ -14172,13 +14172,13 @@
         "definition": "도둑이 도리어 매를 든다는 뜻으로, 잘못한 사람이 아무 잘못도 없는 사람을 나무람을 이르는 말.",
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=473798&searchKeywordTo=3",
         "choices": [
+          "개과천선",
           "나무람",
           "도둑",
           "사람",
-          "아무",
-          "현상"
+          "아무"
         ],
-        "answer": "현상",
+        "answer": "개과천선",
         "note": ""
       }
     },
@@ -14395,10 +14395,10 @@
           "가로무늬",
           "검은색",
           "뒷머리",
-          "울타리",
+          "물방울",
           "종다릿과"
         ],
-        "answer": "울타리",
+        "answer": "물방울",
         "note": ""
       }
     },
@@ -14600,13 +14600,13 @@
         "definition": "옷 따위의 두 폭이나 두 짝을 한데 붙였다 떼었다 하는 물건. 옷고름이나 끈 대신 사용한다. 한쪽에 달아 구멍에 끼우거나 수단추를 암단추에 끼우는 형태가 있다.",
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=413485&searchKeywordTo=3",
         "choices": [
-          "모양",
+          "물건",
+          "바늘",
           "수단추",
           "암단추",
-          "옷고름",
-          "한데"
+          "옷고름"
         ],
-        "answer": "모양",
+        "answer": "바늘",
         "note": ""
       }
     },
@@ -14845,10 +14845,10 @@
           "골무",
           "바느질",
           "바늘",
-          "헝겊",
-          "형태"
+          "신발",
+          "헝겊"
         ],
-        "answer": "형태",
+        "answer": "신발",
         "note": ""
       }
     },
@@ -15087,10 +15087,10 @@
           "개구리",
           "고슴도치",
           "다람쥐",
-          "언저리",
+          "두꺼비",
           "포유류"
         ],
-        "answer": "언저리",
+        "answer": "두꺼비",
         "note": ""
       }
     },
@@ -15278,12 +15278,12 @@
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=508867&searchKeywordTo=3",
         "choices": [
           "그릇",
+          "꽃잎",
           "사기",
-          "생각",
           "석유",
           "유리"
         ],
-        "answer": "생각",
+        "answer": "꽃잎",
         "note": ""
       }
     },
@@ -15504,13 +15504,13 @@
         "definition": "호박 덩굴에 피는 꽃. 오렌지빛의 큰 통꽃으로 수꽃과 암꽃이 있다.",
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=504973&searchKeywordTo=3",
         "choices": [
+          "교목",
           "덩굴",
           "수꽃",
-          "처지",
           "통꽃",
           "호박"
         ],
-        "answer": "처지",
+        "answer": "교목",
         "note": ""
       }
     },
@@ -15734,10 +15734,10 @@
           "개구리",
           "고슴도치",
           "다람쥐",
-          "울타리",
+          "두꺼비",
           "포유류"
         ],
-        "answer": "울타리",
+        "answer": "두꺼비",
         "note": ""
       }
     },
@@ -15920,11 +15920,11 @@
         "choices": [
           "가운데",
           "가장",
+          "겨울",
           "구성원",
-          "목소리",
           "집단"
         ],
-        "answer": "목소리",
+        "answer": "겨울",
         "note": ""
       }
     },
@@ -16140,12 +16140,12 @@
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=247049&searchKeywordTo=3",
         "choices": [
           "괴로움",
+          "산전수전",
           "십팔사략",
           "어려움",
-          "울타리",
           "장작더미"
         ],
-        "answer": "울타리",
+        "answer": "산전수전",
         "note": ""
       }
     },
@@ -16360,13 +16360,13 @@
         "definition": "메뚜깃과의 곤충. 몸의 길이는 수컷이 4~5cm, 암컷이 7.5cm 정도이며 초록색 또는 회색에 머리끝이 뾰족하다. 뒷다리가 매우 크고 길어서 끝을 손으로 쥐면 방아처럼 끄덕거린다. 여름철 풀밭에 많은데 한국, 일본, 중국, 유럽 등지에 분포한다.",
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=432544&searchKeywordTo=3",
         "choices": [
-          "가장자리",
+          "겨울잠",
           "뒷다리",
           "머리끝",
           "메뚜깃과",
           "초록색"
         ],
-        "answer": "가장자리",
+        "answer": "겨울잠",
         "note": ""
       }
     },
@@ -16556,11 +16556,11 @@
         "choices": [
           "덩굴나무",
           "덩굴손",
-          "목소리",
           "잎겨드랑이",
+          "팽나무",
           "황록색"
         ],
-        "answer": "목소리",
+        "answer": "팽나무",
         "note": ""
       }
     },
@@ -16786,9 +16786,9 @@
           "도둑",
           "사람",
           "아무",
-          "의견"
+          "허심탄회"
         ],
-        "answer": "의견",
+        "answer": "허심탄회",
         "note": ""
       }
     },
@@ -17010,13 +17010,13 @@
         "definition": "소금에 절인 배추나 무 따위를 고춧가루, 파, 마늘 따위의 양념에 버무린 뒤 발효를 시킨 음식. 재료와 조리 방법에 따라 많은 종류가 있다.",
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=52827&searchKeywordTo=3",
         "choices": [
+          "감나무",
           "고춧가루",
           "마늘",
           "배추",
-          "사회",
           "소금"
         ],
-        "answer": "사회",
+        "answer": "감나무",
         "note": ""
       }
     },
@@ -17207,13 +17207,13 @@
         "definition": "진달랫과의 낙엽 활엽 관목. 높이는 2~3미터이며 잎은 어긋나고 긴 타원형 또는 거꾸로 된 피침 모양이다. 4월에 분홍색 꽃이 잎보다 먼저 가지 끝에 피고 열매는 삭과(蒴果)로 10월에 익는다. 정원수·관상용으로 재배하기도 한다. 산간 양지에서 자라는데 한국, 일본, 중국, 몽골 등지에 분포한다.",
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=480268&searchKeywordTo=3",
         "choices": [
+          "봉숭아",
           "분홍색",
-          "언저리",
           "정원수",
           "진달랫과",
           "타원형"
         ],
-        "answer": "언저리",
+        "answer": "봉숭아",
         "note": ""
       }
     },
@@ -17438,13 +17438,13 @@
         "definition": "토끼가 죽으면 토끼를 잡던 사냥개도 필요 없게 되어 주인에게 삶아 먹히게 된다는 뜻으로, 필요할 때는 쓰고 필요 없을 때는 야박하게 버리는 경우를 이르는 말.",
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=349104&searchKeywordTo=3",
         "choices": [
-          "범위",
           "사냥개",
+          "위치",
           "주인",
           "토끼",
           "필요"
         ],
-        "answer": "범위",
+        "answer": "위치",
         "note": ""
       }
     },
@@ -17671,11 +17671,11 @@
         "choices": [
           "단세포",
           "무성",
-          "문자",
           "생식",
-          "식물"
+          "식물",
+          "태도"
         ],
-        "answer": "문자",
+        "answer": "태도",
         "note": ""
       }
     },
@@ -18460,13 +18460,13 @@
         "definition": "광대 한 사람이 고수(鼓手)의 북장단에 맞추어 서사적(敍事的)인 이야기를 소리와 아니리로 엮어 발림을 곁들이며 구연(口演)하는 우리 고유의 민속악. 조선 숙종 말기에서 영조 초기에 걸쳐 충청도, 전라도를 중심으로 발달하여 왔으며, 지역에 따라 동편제, 서편제, 중고제로 나뉜다. 2003년에 유네스코 세계 무형유산으로 지정되었다. 우리나라 국가 무형유산이다.",
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=498825&searchKeywordTo=3",
         "choices": [
-          "가장자리",
           "무형유산",
+          "봉숭아",
           "북장단",
           "우리나라",
           "유네스코"
         ],
-        "answer": "가장자리",
+        "answer": "봉숭아",
         "note": ""
       }
     },
@@ -19251,13 +19251,13 @@
         "definition": "적은 양의 액체나 기름 따위가 걸쭉하게 잦아들면서 자꾸 세게 끓는 소리. 또는 그 모양.",
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=481667&searchKeywordTo=3",
         "choices": [
+          "각지",
           "기름",
-          "마음",
+          "모양",
           "소리",
-          "액체",
-          "자꾸"
+          "액체"
         ],
-        "answer": "마음",
+        "answer": "각지",
         "note": ""
       }
     },
@@ -20042,13 +20042,13 @@
         "definition": "우리나라 명절의 하나. 음력 팔월 보름날이다. 신라의 가배(嘉俳)에서 유래하였다고 하며, 햅쌀로 송편을 빚고 햇과일 따위의 음식을 장만하여 차례를 지낸다.",
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=363294&searchKeywordTo=3",
         "choices": [
+          "달빛",
           "명절",
-          "목소리",
           "우리나라",
           "음력",
           "팔월"
         ],
-        "answer": "목소리",
+        "answer": "달빛",
         "note": ""
       }
     },
@@ -20233,13 +20233,13 @@
         "definition": "불편한 섶에 몸을 눕히고 쓸개를 맛본다는 뜻으로, 원수를 갚거나 마음먹은 일을 이루기 위하여 온갖 어려움과 괴로움을 참고 견딤을 비유적으로 이르는 말. ≪사기≫의 <월세가(越世家)>와 ≪십팔사략≫ 등에 나오는 이야기로, 중국 춘추 시대 오나라의 왕 부차(夫差)가 아버지의 원수를 갚기 위하여 장작더미 위에서 잠을 자며 월나라의 왕 구천(句踐)에게 복수할 것을 맹세하였고, 그에게 패배한 월나라의 왕 구천이 쓸개를 핥으면서 복수를 다짐한 데서 유래한다.",
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=247049&searchKeywordTo=3",
         "choices": [
-          "가장자리",
           "괴로움",
+          "산전수전",
           "십팔사략",
           "어려움",
           "장작더미"
         ],
-        "answer": "가장자리",
+        "answer": "산전수전",
         "note": ""
       }
     },
@@ -20460,11 +20460,11 @@
         "choices": [
           "가죽",
           "고리",
-          "단계",
+          "비닐",
           "손잡이",
           "쇠고리"
         ],
-        "answer": "단계",
+        "answer": "비닐",
         "note": ""
       }
     },
@@ -20683,13 +20683,13 @@
         "definition": "마음과 마음으로 서로 뜻이 통함. ≪전등록≫에 나오는 말로 원래는 불교의 법통을 계승할 때에 쓰였다.",
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=469328&searchKeywordTo=3",
         "choices": [
-          "감정",
           "마음",
           "불교",
           "원래",
-          "전등록"
+          "전등록",
+          "현상"
         ],
-        "answer": "감정",
+        "answer": "현상",
         "note": ""
       }
     },
@@ -20893,10 +20893,10 @@
           "사람",
           "심부름",
           "이성계",
-          "조선",
-          "테두리"
+          "이야기",
+          "조선"
         ],
-        "answer": "테두리",
+        "answer": "이야기",
         "note": ""
       }
     },
@@ -21135,9 +21135,9 @@
           "도둑",
           "사람",
           "아무",
-          "현상"
+          "허심탄회"
         ],
-        "answer": "현상",
+        "answer": "허심탄회",
         "note": ""
       }
     },
@@ -21372,13 +21372,13 @@
         "definition": "혈육으로 볼 때 가까운 사람. 보통 부모와 자식의 관계에서 쓴다.",
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=501319&searchKeywordTo=3",
         "choices": [
+          "기운",
           "보통",
           "부모",
           "사람",
-          "상태",
           "혈육"
         ],
-        "answer": "상태",
+        "answer": "기운",
         "note": ""
       }
     },
@@ -21567,11 +21567,11 @@
         "choices": [
           "개구리",
           "고슴도치",
+          "굼벵이",
           "다람쥐",
-          "테두리",
           "포유류"
         ],
-        "answer": "테두리",
+        "answer": "굼벵이",
         "note": ""
       }
     },
@@ -21795,10 +21795,10 @@
           "개구리",
           "고슴도치",
           "다람쥐",
-          "울타리",
+          "두꺼비",
           "포유류"
         ],
-        "answer": "울타리",
+        "answer": "두꺼비",
         "note": ""
       }
     },
@@ -22020,12 +22020,12 @@
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=488401&searchKeywordTo=3",
         "choices": [
           "권학편",
-          "단계",
+          "근거",
           "물감",
           "비유적",
           "제자"
         ],
-        "answer": "단계",
+        "answer": "근거",
         "note": ""
       }
     },
@@ -22197,13 +22197,13 @@
         "definition": "혈육으로 볼 때 가까운 사람. 보통 부모와 자식의 관계에서 쓴다.",
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=501319&searchKeywordTo=3",
         "choices": [
-          "기운",
+          "범위",
           "보통",
           "부모",
           "사람",
           "혈육"
         ],
-        "answer": "기운",
+        "answer": "범위",
         "note": ""
       }
     },
@@ -22410,12 +22410,12 @@
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=406561&searchKeywordTo=3",
         "choices": [
           "건축물",
+          "담장",
           "도리",
-          "물건",
           "주춧돌",
           "콘크리트"
         ],
-        "answer": "물건",
+        "answer": "담장",
         "note": ""
       }
     },
@@ -22621,13 +22621,13 @@
         "definition": "죽은 뒤에라도 은혜를 잊지 않고 갚음을 이르는 말. 중국 춘추 시대에, 진나라의 위과(魏顆)가 아버지가 세상을 떠난 후에 서모를 개가시켜 순사(殉死)하지 않게 하였더니, 그 뒤 싸움터에서 그 서모 아버지의 혼이 적군의 앞길에 풀을 묶어 적을 넘어뜨려 위과가 공을 세울 수 있도록 하였다는 고사에서 유래한다.",
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=392913&searchKeywordTo=3",
         "choices": [
-          "마음",
           "싸움터",
           "아버지",
           "은혜",
+          "이야기",
           "진나라"
         ],
-        "answer": "마음",
+        "answer": "이야기",
         "note": ""
       }
     },
@@ -22813,13 +22813,13 @@
         "definition": "포도과의 낙엽 활엽 덩굴나무. 줄기에 덩굴손이 있어 담이나 나무에 달라붙어 올라가며 심장 모양의 잎은 끝이 세 쪽으로 갈라지고 톱니가 있다. 6~7월에 황록색 꽃이 잎겨드랑이에서 취산(聚繖) 화서로 피고 열매는 장과(漿果)로 가을에 자주색으로 익는다. 흔히 담장이나 벽 밑에 심는데 한국, 일본, 대만 등지에 분포한다.",
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=77484&searchKeywordTo=3",
         "choices": [
+          "골짜기",
           "덩굴나무",
           "덩굴손",
-          "언저리",
           "잎겨드랑이",
           "황록색"
         ],
-        "answer": "언저리",
+        "answer": "골짜기",
         "note": ""
       }
     },
@@ -23041,11 +23041,11 @@
         "choices": [
           "경금속",
           "광택",
+          "바다",
           "성질",
-          "언어",
           "전기"
         ],
-        "answer": "언어",
+        "answer": "바다",
         "note": ""
       }
     },
@@ -23265,13 +23265,13 @@
         "definition": "매미의 애벌레나 꽃무지, 풍뎅이와 같은 딱정벌레목의 애벌레. 주로 땅속에 살며, 몸통이 굵고 다리가 짧아 동작이 느리다.",
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=41042&searchKeywordTo=3",
         "choices": [
+          "고슴도치",
           "딱정벌레목",
           "매미",
-          "사물",
           "애벌레",
           "풍뎅이"
         ],
-        "answer": "사물",
+        "answer": "고슴도치",
         "note": ""
       }
     },
@@ -23468,12 +23468,12 @@
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=406561&searchKeywordTo=3",
         "choices": [
           "건축물",
+          "담장",
           "도리",
-          "물건",
           "주춧돌",
           "콘크리트"
         ],
-        "answer": "물건",
+        "answer": "담장",
         "note": ""
       }
     },
@@ -23707,9 +23707,9 @@
           "기온",
           "물체",
           "수증기",
-          "실마리"
+          "표면"
         ],
-        "answer": "실마리",
+        "answer": "표면",
         "note": ""
       }
     },
@@ -24125,13 +24125,13 @@
         "definition": "매미의 애벌레나 꽃무지, 풍뎅이와 같은 딱정벌레목의 애벌레. 주로 땅속에 살며, 몸통이 굵고 다리가 짧아 동작이 느리다.",
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=41042&searchKeywordTo=3",
         "choices": [
+          "고슴도치",
           "딱정벌레목",
           "매미",
-          "사물",
           "애벌레",
           "풍뎅이"
         ],
-        "answer": "사물",
+        "answer": "고슴도치",
         "note": ""
       }
     },
@@ -24329,12 +24329,12 @@
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=475154&searchKeywordTo=3",
         "choices": [
           "가죽",
-          "눈길",
+          "모자",
           "물건",
           "추위",
           "털실"
         ],
-        "answer": "눈길",
+        "answer": "모자",
         "note": ""
       }
     },
@@ -24532,12 +24532,12 @@
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=413968&searchKeywordTo=3",
         "choices": [
           "기둥",
+          "기초",
           "들보",
-          "문자",
           "사이",
           "하중"
         ],
-        "answer": "문자",
+        "answer": "기초",
         "note": ""
       }
     },
@@ -24743,13 +24743,13 @@
         "definition": "전(煎)의 하나. 녹두를 물에 불려 껍질을 벗긴 후 맷돌에 갈아 나물, 쇠고기나 돼지고기 따위를 넣고 번철이나 프라이팬 따위에 부쳐 만든다.",
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=162657&searchKeywordTo=3",
         "choices": [
+          "그늘",
           "녹두",
           "돼지고기",
-          "모습",
           "쇠고기",
           "프라이팬"
         ],
-        "answer": "모습",
+        "answer": "그늘",
         "note": ""
       }
     },
@@ -24989,13 +24989,13 @@
         "definition": "음력 정월 대보름날 또는 팔월 보름날 저녁에 산이나 들에 나가 달이 뜨기를 기다려 맞이하는 일. 달을 보고 소원을 빌기도 하고, 달빛에 따라 1년 농사를 미리 점치기도 한다.",
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=77575&searchKeywordTo=3",
         "choices": [
-          "경험",
           "대보름날",
           "보름날",
+          "선견지명",
           "음력",
           "점치기"
         ],
-        "answer": "경험",
+        "answer": "선견지명",
         "note": ""
       }
     },
@@ -25235,13 +25235,13 @@
         "definition": "호박 덩굴에 피는 꽃. 오렌지빛의 큰 통꽃으로 수꽃과 암꽃이 있다.",
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=504973&searchKeywordTo=3",
         "choices": [
+          "가을",
           "덩굴",
           "수꽃",
-          "언어",
           "통꽃",
           "호박"
         ],
-        "answer": "언어",
+        "answer": "가을",
         "note": ""
       }
     },
@@ -25433,12 +25433,12 @@
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=497117&searchKeywordTo=3",
         "choices": [
           "가운데",
+          "가을",
           "가장",
           "구성원",
-          "의견",
           "집단"
         ],
-        "answer": "의견",
+        "answer": "가을",
         "note": ""
       }
     },
@@ -25663,13 +25663,13 @@
         "definition": "도둑이 도리어 매를 든다는 뜻으로, 잘못한 사람이 아무 잘못도 없는 사람을 나무람을 이르는 말.",
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=473798&searchKeywordTo=3",
         "choices": [
+          "개과천선",
           "나무람",
           "도둑",
           "사람",
-          "아무",
-          "장소"
+          "아무"
         ],
-        "answer": "장소",
+        "answer": "개과천선",
         "note": ""
       }
     },
@@ -25896,11 +25896,11 @@
         "choices": [
           "개구리",
           "고슴도치",
+          "굼벵이",
           "다람쥐",
-          "언저리",
           "포유류"
         ],
-        "answer": "언저리",
+        "answer": "굼벵이",
         "note": ""
       }
     },
@@ -26090,13 +26090,13 @@
         "definition": "공중에 떠 있는 물방울이 햇빛을 받아 나타나는, 반원 모양의 일곱 빛깔의 줄. 흔히 비가 그친 뒤 태양의 반대쪽에서 나타난다. 보통 바깥쪽에서부터 빨강, 주황, 노랑, 초록, 파랑, 남색, 보라의 차례이다.",
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=424333&searchKeywordTo=3",
         "choices": [
-          "공간",
           "공중",
+          "막걸리",
           "물방울",
           "반대쪽",
           "태양의"
         ],
-        "answer": "공간",
+        "answer": "막걸리",
         "note": ""
       }
     },
@@ -26323,10 +26323,10 @@
           "모양",
           "밀가루",
           "반죽",
-          "얼굴",
+          "음식",
           "팥소"
         ],
-        "answer": "얼굴",
+        "answer": "음식",
         "note": ""
       }
     },
@@ -26550,13 +26550,13 @@
         "definition": "메뚜깃과의 곤충. 몸의 길이는 수컷이 4~5cm, 암컷이 7.5cm 정도이며 초록색 또는 회색에 머리끝이 뾰족하다. 뒷다리가 매우 크고 길어서 끝을 손으로 쥐면 방아처럼 끄덕거린다. 여름철 풀밭에 많은데 한국, 일본, 중국, 유럽 등지에 분포한다.",
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=432544&searchKeywordTo=3",
         "choices": [
+          "겨울잠",
           "뒷다리",
           "머리끝",
           "메뚜깃과",
-          "언저리",
           "초록색"
         ],
-        "answer": "언저리",
+        "answer": "겨울잠",
         "note": ""
       }
     },
@@ -26761,13 +26761,13 @@
         "definition": "항공, 항해 따위에 쓰는 지리적인 방향 지시 계기. 자침(磁針)이 남북을 가리키는 특성을 이용하여 만든다.",
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=58616&searchKeywordTo=3",
         "choices": [
+          "바탕",
           "방향",
           "지시",
-          "표현",
           "항공",
           "항해"
         ],
-        "answer": "표현",
+        "answer": "바탕",
         "note": ""
       }
     },
@@ -27007,12 +27007,12 @@
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=406561&searchKeywordTo=3",
         "choices": [
           "건축물",
+          "담장",
           "도리",
-          "물건",
           "주춧돌",
           "콘크리트"
         ],
-        "answer": "물건",
+        "answer": "담장",
         "note": ""
       }
     },
@@ -27251,13 +27251,13 @@
         "definition": "도둑이 도리어 매를 든다는 뜻으로, 잘못한 사람이 아무 잘못도 없는 사람을 나무람을 이르는 말.",
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=473798&searchKeywordTo=3",
         "choices": [
+          "개과천선",
           "나무람",
           "도둑",
           "사람",
-          "아무",
-          "지식"
+          "아무"
         ],
-        "answer": "지식",
+        "answer": "개과천선",
         "note": ""
       }
     },
@@ -27440,13 +27440,13 @@
         "definition": "솜 모양으로 만든 사탕의 하나. 설탕을 불에 녹인 후 빙빙 돌아가는 기계의 작은 구멍으로 밀어 내면 바깥 공기에 닿아서 섬유 모양으로 굳어지는데, 이것을 막대기에 감아 솜 모양으로 만든다.",
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=195331&searchKeywordTo=3",
         "choices": [
-          "경험",
           "막대기",
           "모양",
+          "물레",
           "사탕",
           "설탕"
         ],
-        "answer": "경험",
+        "answer": "물레",
         "note": ""
       }
     },
@@ -27664,12 +27664,12 @@
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=497117&searchKeywordTo=3",
         "choices": [
           "가운데",
+          "가을",
           "가장",
           "구성원",
-          "생활",
           "집단"
         ],
-        "answer": "생활",
+        "answer": "가을",
         "note": ""
       }
     },
@@ -27888,11 +27888,11 @@
         "choices": [
           "나무람",
           "도둑",
-          "마무리",
           "사람",
-          "아무"
+          "아무",
+          "허심탄회"
         ],
-        "answer": "마무리",
+        "answer": "허심탄회",
         "note": ""
       }
     },
@@ -28079,12 +28079,12 @@
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=446587&searchKeywordTo=3",
         "choices": [
           "길흉화복",
-          "언저리",
+          "산울림",
           "오랑캐",
           "이야기",
           "회남자"
         ],
-        "answer": "언저리",
+        "answer": "산울림",
         "note": ""
       }
     },
@@ -28304,13 +28304,13 @@
         "definition": "노끈이나 실, 쇠줄 따위로 여러 코의 구멍이 나게 얽은 물건. 날짐승이나 물고기 따위를 잡는 데 쓴다.",
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=403389&searchKeywordTo=3",
         "choices": [
+          "낚싯대",
           "날짐승",
           "노끈",
           "물고기",
-          "방법",
           "쇠줄"
         ],
-        "answer": "방법",
+        "answer": "낚싯대",
         "note": ""
       }
     },
@@ -28531,12 +28531,12 @@
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=481667&searchKeywordTo=3",
         "choices": [
           "기름",
-          "마음",
+          "모양",
+          "방울",
           "소리",
-          "액체",
-          "자꾸"
+          "액체"
         ],
-        "answer": "마음",
+        "answer": "방울",
         "note": ""
       }
     },
@@ -28717,12 +28717,12 @@
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=388324&searchKeywordTo=3",
         "choices": [
           "계속",
-          "기준",
           "노래",
           "소리",
-          "입속"
+          "입속",
+          "자장가"
         ],
-        "answer": "기준",
+        "answer": "자장가",
         "note": ""
       }
     },
@@ -28936,13 +28936,13 @@
         "definition": "포도과의 낙엽 활엽 덩굴나무. 줄기에 덩굴손이 있어 담이나 나무에 달라붙어 올라가며 심장 모양의 잎은 끝이 세 쪽으로 갈라지고 톱니가 있다. 6~7월에 황록색 꽃이 잎겨드랑이에서 취산(聚繖) 화서로 피고 열매는 장과(漿果)로 가을에 자주색으로 익는다. 흔히 담장이나 벽 밑에 심는데 한국, 일본, 대만 등지에 분포한다.",
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=77484&searchKeywordTo=3",
         "choices": [
-          "가장자리",
+          "골짜기",
           "덩굴나무",
           "덩굴손",
           "잎겨드랑이",
           "황록색"
         ],
-        "answer": "가장자리",
+        "answer": "골짜기",
         "note": ""
       }
     },
@@ -29157,12 +29157,12 @@
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=413968&searchKeywordTo=3",
         "choices": [
           "기둥",
+          "기초",
           "들보",
           "사이",
-          "사정",
           "하중"
         ],
-        "answer": "사정",
+        "answer": "기초",
         "note": ""
       }
     },
@@ -29348,13 +29348,13 @@
         "definition": "얇은 물체가 바람에 날리어 자꾸 가볍게 움직이는 모양. ‘나불나불’보다 거센 느낌을 준다.",
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=58810&searchKeywordTo=3",
         "choices": [
-          "기억",
+          "근거",
+          "느낌",
           "모양",
           "물체",
-          "바람",
-          "자꾸"
+          "바람"
         ],
-        "answer": "기억",
+        "answer": "근거",
         "note": ""
       }
     },
@@ -29575,12 +29575,12 @@
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=461107&searchKeywordTo=3",
         "choices": [
           "도요새",
-          "목소리",
           "무명조개",
           "이해관계",
+          "일거양득",
           "조가비"
         ],
-        "answer": "목소리",
+        "answer": "일거양득",
         "note": ""
       }
     },
@@ -29801,12 +29801,12 @@
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=435980&searchKeywordTo=3",
         "choices": [
           "가로줄",
+          "고슴도치",
           "동남아시아",
           "두견과",
-          "아프리카",
-          "테두리"
+          "아프리카"
         ],
-        "answer": "테두리",
+        "answer": "고슴도치",
         "note": ""
       }
     },
@@ -30226,13 +30226,13 @@
         "definition": "다른 산의 나쁜 돌이라도 자기 산의 옥돌을 가는 데에 쓸모가 있다는 뜻으로, 남의 하찮은 말이나 행동도 자신을 수양하는 데에 도움이 될 수 있음을 비유적으로 이르는 말. ≪시경≫ <소아(小雅)>에 나오는 말이다.",
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=497648&searchKeywordTo=3",
         "choices": [
-          "근거",
+          "바늘",
           "비유적",
           "쓸모",
           "옥돌",
           "자기"
         ],
-        "answer": "근거",
+        "answer": "바늘",
         "note": ""
       }
     },
@@ -30452,17 +30452,17 @@
         }
       ],
       "vocab": {
-        "headword": "두근두근",
-        "definition": "몹시 놀라거나 불안하여 자꾸 가슴이 뛰는 소리. 또는 그 모양.",
-        "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=90406&searchKeywordTo=3",
+        "headword": "알쏭달쏭",
+        "definition": "여러 가지 빛깔로 된 점이나 줄이 고르지 않게 뒤섞여 무늬를 이룬 모양.",
+        "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=217133&searchKeywordTo=3",
         "choices": [
-          "가슴",
+          "겨울",
           "모양",
-          "소리",
-          "자꾸",
-          "집단"
+          "무늬",
+          "빛깔",
+          "점이"
         ],
-        "answer": "집단",
+        "answer": "겨울",
         "note": ""
       }
     },
@@ -30643,13 +30643,13 @@
         "definition": "포도과의 낙엽 활엽 덩굴나무. 줄기에 덩굴손이 있어 담이나 나무에 달라붙어 올라가며 심장 모양의 잎은 끝이 세 쪽으로 갈라지고 톱니가 있다. 6~7월에 황록색 꽃이 잎겨드랑이에서 취산(聚繖) 화서로 피고 열매는 장과(漿果)로 가을에 자주색으로 익는다. 흔히 담장이나 벽 밑에 심는데 한국, 일본, 대만 등지에 분포한다.",
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=77484&searchKeywordTo=3",
         "choices": [
-          "가장자리",
+          "골짜기",
           "덩굴나무",
           "덩굴손",
           "잎겨드랑이",
           "황록색"
         ],
-        "answer": "가장자리",
+        "answer": "골짜기",
         "note": ""
       }
     },
@@ -30866,11 +30866,11 @@
         "choices": [
           "국화",
           "꽃줄기",
-          "마무리",
           "뿌리",
-          "원줄기"
+          "원줄기",
+          "할미꽃"
         ],
-        "answer": "마무리",
+        "answer": "할미꽃",
         "note": ""
       }
     },
@@ -31086,12 +31086,12 @@
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=128360&searchKeywordTo=3",
         "choices": [
           "곡식",
-          "규칙",
           "기구",
           "나무",
-          "바퀴"
+          "바퀴",
+          "수레"
         ],
-        "answer": "규칙",
+        "answer": "수레",
         "note": ""
       }
     },
@@ -31274,9 +31274,9 @@
           "덩어리",
           "물방울",
           "수분",
-          "차례"
+          "햇빛"
         ],
-        "answer": "차례",
+        "answer": "햇빛",
         "note": ""
       }
     },
@@ -31485,17 +31485,17 @@
         }
       ],
       "vocab": {
-        "headword": "살랑살랑",
-        "definition": "조금 사늘한 바람이 가볍게 자꾸 부는 모양.",
-        "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=446419&searchKeywordTo=3",
+        "headword": "송골송골",
+        "definition": "땀이나 소름, 물방울 따위가 살갗이나 표면에 잘게 많이 돋아나 있는 모양.",
+        "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=191630&searchKeywordTo=3",
         "choices": [
+          "눈알",
           "모양",
-          "바람",
-          "자꾸",
-          "조금",
-          "처음"
+          "살갗",
+          "소름",
+          "표면"
         ],
-        "answer": "처음",
+        "answer": "눈알",
         "note": ""
       }
     },
@@ -31712,9 +31712,9 @@
           "도둑",
           "사람",
           "아무",
-          "장소"
+          "허심탄회"
         ],
-        "answer": "장소",
+        "answer": "허심탄회",
         "note": ""
       }
     },
@@ -31909,12 +31909,12 @@
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=435980&searchKeywordTo=3",
         "choices": [
           "가로줄",
+          "고슴도치",
           "동남아시아",
           "두견과",
-          "마무리",
           "아프리카"
         ],
-        "answer": "마무리",
+        "answer": "고슴도치",
         "note": ""
       }
     },
@@ -32143,12 +32143,12 @@
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=435980&searchKeywordTo=3",
         "choices": [
           "가로줄",
+          "겨울잠",
           "동남아시아",
           "두견과",
-          "마무리",
           "아프리카"
         ],
-        "answer": "마무리",
+        "answer": "겨울잠",
         "note": ""
       }
     },
@@ -32376,13 +32376,13 @@
         "definition": "마음과 마음으로 서로 뜻이 통함. ≪전등록≫에 나오는 말로 원래는 불교의 법통을 계승할 때에 쓰였다.",
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=469328&searchKeywordTo=3",
         "choices": [
+          "기준",
           "마음",
           "불교",
           "원래",
-          "전등록",
-          "형태"
+          "전등록"
         ],
-        "answer": "형태",
+        "answer": "기준",
         "note": ""
       }
     },
@@ -32571,10 +32571,10 @@
           "경중",
           "사물",
           "위치",
-          "이치",
-          "주인"
+          "주인",
+          "토끼"
         ],
-        "answer": "이치",
+        "answer": "토끼",
         "note": ""
       }
     },
@@ -32795,12 +32795,12 @@
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=406561&searchKeywordTo=3",
         "choices": [
           "건축물",
+          "담장",
           "도리",
-          "의지",
           "주춧돌",
           "콘크리트"
         ],
-        "answer": "의지",
+        "answer": "담장",
         "note": ""
       }
     },
@@ -33023,10 +33023,10 @@
           "모양",
           "무명",
           "물건",
-          "버릇",
+          "베틀",
           "종아리"
         ],
-        "answer": "버릇",
+        "answer": "베틀",
         "note": ""
       }
     },
@@ -33207,12 +33207,12 @@
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=36385&searchKeywordTo=3",
         "choices": [
           "공기",
-          "기운",
           "덩어리",
+          "무지개",
           "물방울",
           "수분"
         ],
-        "answer": "기운",
+        "answer": "무지개",
         "note": ""
       }
     },
@@ -33426,13 +33426,13 @@
         "definition": "바람 앞의 등불이라는 뜻으로, 사물이 매우 위태로운 처지에 놓여 있음을 비유적으로 이르는 말.",
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=363618&searchKeywordTo=3",
         "choices": [
-          "느낌",
+          "관계",
           "매우",
           "바람",
           "비유적",
           "사물"
         ],
-        "answer": "느낌",
+        "answer": "관계",
         "note": ""
       }
     },
@@ -33646,13 +33646,13 @@
         "definition": "식물성 섬유를 원료로 하여 만든 얇은 물건. 주로 글을 쓰거나 그림을 그리거나 인쇄를 하는 데 쓴다.",
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=486086&searchKeywordTo=3",
         "choices": [
-          "동작",
           "물건",
+          "병풍",
           "섬유",
           "식물성",
           "원료"
         ],
-        "answer": "동작",
+        "answer": "병풍",
         "note": ""
       }
     },
@@ -33842,13 +33842,13 @@
         "definition": "지구 위에서 육지를 제외한 부분으로 짠물이 괴어 하나로 이어진 넓고 큰 부분. 지구 표면적의 약 70.8%를 차지하는데, 이는 육지 면적의 2.43배이다.",
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=430018&searchKeywordTo=3",
         "choices": [
+          "모양",
           "부분",
-          "생각",
           "육지",
           "지구",
           "표면적"
         ],
-        "answer": "생각",
+        "answer": "모양",
         "note": ""
       }
     },
@@ -34073,12 +34073,12 @@
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=299622&searchKeywordTo=3",
         "choices": [
           "껍데기",
-          "실마리",
           "연체동물",
           "외투막",
-          "이매패강"
+          "이매패강",
+          "콧방울"
         ],
-        "answer": "실마리",
+        "answer": "콧방울",
         "note": ""
       }
     },
@@ -34304,11 +34304,11 @@
         "choices": [
           "감나뭇과",
           "과실나무",
-          "마무리",
+          "담쟁이",
           "붉은색",
           "주황색"
         ],
-        "answer": "마무리",
+        "answer": "담쟁이",
         "note": ""
       }
     },
@@ -34501,13 +34501,13 @@
         "definition": "아이들 놀이의 하나. 정하여진 순서에 따라 여러 방법으로 짤막한 나무토막을 긴 막대기로 쳐서 날아간 거리를 재어 승부를 정한다.",
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=280461&searchKeywordTo=3",
         "choices": [
-          "기억",
           "나무토막",
           "놀이",
           "막대기",
+          "먼저",
           "순서"
         ],
-        "answer": "기억",
+        "answer": "먼저",
         "note": ""
       }
     },
@@ -34734,13 +34734,13 @@
         "definition": "진달랫과의 낙엽 활엽 관목. 높이는 2~3미터이며 잎은 어긋나고 긴 타원형 또는 거꾸로 된 피침 모양이다. 4월에 분홍색 꽃이 잎보다 먼저 가지 끝에 피고 열매는 삭과(蒴果)로 10월에 익는다. 정원수·관상용으로 재배하기도 한다. 산간 양지에서 자라는데 한국, 일본, 중국, 몽골 등지에 분포한다.",
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=480268&searchKeywordTo=3",
         "choices": [
+          "봉숭아",
           "분홍색",
-          "울타리",
           "정원수",
           "진달랫과",
           "타원형"
         ],
-        "answer": "울타리",
+        "answer": "봉숭아",
         "note": ""
       }
     },
@@ -34968,12 +34968,12 @@
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=424333&searchKeywordTo=3",
         "choices": [
           "공중",
+          "막걸리",
           "물방울",
           "반대쪽",
-          "사정",
           "태양의"
         ],
-        "answer": "사정",
+        "answer": "막걸리",
         "note": ""
       }
     },
@@ -35164,13 +35164,13 @@
         "definition": "포도과의 낙엽 활엽 덩굴나무. 줄기에 덩굴손이 있어 담이나 나무에 달라붙어 올라가며 심장 모양의 잎은 끝이 세 쪽으로 갈라지고 톱니가 있다. 6~7월에 황록색 꽃이 잎겨드랑이에서 취산(聚繖) 화서로 피고 열매는 장과(漿果)로 가을에 자주색으로 익는다. 흔히 담장이나 벽 밑에 심는데 한국, 일본, 대만 등지에 분포한다.",
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=77484&searchKeywordTo=3",
         "choices": [
+          "골짜기",
           "덩굴나무",
           "덩굴손",
-          "목소리",
           "잎겨드랑이",
           "황록색"
         ],
-        "answer": "목소리",
+        "answer": "골짜기",
         "note": ""
       }
     },
@@ -35395,13 +35395,13 @@
         "definition": "메뚜깃과의 곤충. 몸의 길이는 수컷이 4~5cm, 암컷이 7.5cm 정도이며 초록색 또는 회색에 머리끝이 뾰족하다. 뒷다리가 매우 크고 길어서 끝을 손으로 쥐면 방아처럼 끄덕거린다. 여름철 풀밭에 많은데 한국, 일본, 중국, 유럽 등지에 분포한다.",
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=432544&searchKeywordTo=3",
         "choices": [
+          "겨울잠",
           "뒷다리",
           "머리끝",
           "메뚜깃과",
-          "실마리",
           "초록색"
         ],
-        "answer": "실마리",
+        "answer": "겨울잠",
         "note": ""
       }
     },
@@ -35626,13 +35626,13 @@
         "definition": "호박 덩굴에 피는 꽃. 오렌지빛의 큰 통꽃으로 수꽃과 암꽃이 있다.",
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=504973&searchKeywordTo=3",
         "choices": [
+          "교목",
           "덩굴",
           "수꽃",
-          "언어",
           "통꽃",
           "호박"
         ],
-        "answer": "언어",
+        "answer": "교목",
         "note": ""
       }
     },
@@ -35831,13 +35831,13 @@
         "definition": "지붕을 이는 데에 쓰기 위하여 흙을 굽거나 시멘트 따위를 굳혀서 만든 건축 자재. 우리나라에는 수키와와 암키와의 구별이 있다.",
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=405253&searchKeywordTo=3",
         "choices": [
-          "가장자리",
+          "골짜기",
           "수키와",
           "시멘트",
           "암키와",
           "우리나라"
         ],
-        "answer": "가장자리",
+        "answer": "골짜기",
         "note": ""
       }
     },
@@ -36072,11 +36072,11 @@
         "choices": [
           "덩굴나무",
           "덩굴손",
-          "실마리",
           "잎겨드랑이",
+          "팽나무",
           "황록색"
         ],
-        "answer": "실마리",
+        "answer": "팽나무",
         "note": ""
       }
     },
@@ -36305,17 +36305,17 @@
         }
       ],
       "vocab": {
-        "headword": "두근두근",
-        "definition": "몹시 놀라거나 불안하여 자꾸 가슴이 뛰는 소리. 또는 그 모양.",
-        "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=90406&searchKeywordTo=3",
+        "headword": "알쏭달쏭",
+        "definition": "여러 가지 빛깔로 된 점이나 줄이 고르지 않게 뒤섞여 무늬를 이룬 모양.",
+        "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=217133&searchKeywordTo=3",
         "choices": [
-          "가슴",
+          "겨울",
           "모양",
-          "소리",
-          "자꾸",
-          "조건"
+          "무늬",
+          "빛깔",
+          "점이"
         ],
-        "answer": "조건",
+        "answer": "겨울",
         "note": ""
       }
     },
@@ -36524,13 +36524,13 @@
         "definition": "소나무 열매의 송이. 공처럼 둥그스름한 모양으로 여러 개의 잔비늘 같은 조각이 겹겹이 달려 있고 그 사이에 씨가 들어 있다.",
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=192214&searchKeywordTo=3",
         "choices": [
+          "꽃잎",
           "모양",
           "소나무",
           "송이",
-          "열매",
-          "집단"
+          "열매"
         ],
-        "answer": "집단",
+        "answer": "꽃잎",
         "note": ""
       }
     },
@@ -36773,13 +36773,13 @@
         "definition": "지구 위에서 육지를 제외한 부분으로 짠물이 괴어 하나로 이어진 넓고 큰 부분. 지구 표면적의 약 70.8%를 차지하는데, 이는 육지 면적의 2.43배이다.",
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=430018&searchKeywordTo=3",
         "choices": [
-          "기술",
           "부분",
           "육지",
+          "자리",
           "지구",
           "표면적"
         ],
-        "answer": "기술",
+        "answer": "자리",
         "note": ""
       }
     },
@@ -37209,12 +37209,12 @@
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=406561&searchKeywordTo=3",
         "choices": [
           "건축물",
+          "담장",
           "도리",
-          "의지",
           "주춧돌",
           "콘크리트"
         ],
-        "answer": "의지",
+        "answer": "담장",
         "note": ""
       }
     },
@@ -37428,13 +37428,13 @@
         "definition": "의견이나 일의 성질, 형편, 상태 따위가 어떻게 되어 있든.",
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=453114&searchKeywordTo=3",
         "choices": [
+          "기분",
           "상태",
           "성질",
-          "순서",
           "의견",
           "형편"
         ],
-        "answer": "순서",
+        "answer": "기분",
         "note": ""
       }
     },
@@ -37648,13 +37648,13 @@
         "definition": "의견이나 일의 성질, 형편, 상태 따위가 어떻게 되어 있든.",
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=453114&searchKeywordTo=3",
         "choices": [
-          "결과",
           "상태",
           "성질",
+          "수준",
           "의견",
           "형편"
         ],
-        "answer": "결과",
+        "answer": "수준",
         "note": ""
       }
     },
@@ -37861,11 +37861,11 @@
         "choices": [
           "곡식",
           "기구",
+          "보리",
           "절굿공이",
-          "차례",
           "통나무"
         ],
-        "answer": "차례",
+        "answer": "보리",
         "note": ""
       }
     },
@@ -38104,13 +38104,13 @@
         "definition": "메뚜깃과의 곤충. 몸의 길이는 수컷이 4~5cm, 암컷이 7.5cm 정도이며 초록색 또는 회색에 머리끝이 뾰족하다. 뒷다리가 매우 크고 길어서 끝을 손으로 쥐면 방아처럼 끄덕거린다. 여름철 풀밭에 많은데 한국, 일본, 중국, 유럽 등지에 분포한다.",
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=432544&searchKeywordTo=3",
         "choices": [
+          "고슴도치",
           "뒷다리",
           "머리끝",
           "메뚜깃과",
-          "초록색",
-          "테두리"
+          "초록색"
         ],
-        "answer": "테두리",
+        "answer": "고슴도치",
         "note": ""
       }
     },
@@ -38349,13 +38349,13 @@
         "definition": "옷이나 천 따위의 주름이나 구김을 펴고 줄을 세우는 데 쓰는 도구. 쇠붙이로 만들며 바닥이 판판하고 매끄럽게 되어 있는데, 숯불이나 전기 따위로 바닥을 뜨겁게 달구어 쓴다.",
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=68541&searchKeywordTo=3",
         "choices": [
-          "계절",
           "구김",
           "세우",
           "쇠붙이",
-          "주름"
+          "주름",
+          "화로"
         ],
-        "answer": "계절",
+        "answer": "화로",
         "note": ""
       }
     },
@@ -38541,9 +38541,9 @@
           "바람",
           "비유적",
           "사물",
-          "시기"
+          "얼굴"
         ],
-        "answer": "시기",
+        "answer": "얼굴",
         "note": ""
       }
     },
@@ -38759,13 +38759,13 @@
         "definition": "호박 덩굴에 피는 꽃. 오렌지빛의 큰 통꽃으로 수꽃과 암꽃이 있다.",
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=504973&searchKeywordTo=3",
         "choices": [
+          "가을",
           "덩굴",
           "수꽃",
-          "처음",
           "통꽃",
           "호박"
         ],
-        "answer": "처음",
+        "answer": "가을",
         "note": ""
       }
     },
@@ -38983,11 +38983,11 @@
         "choices": [
           "가운데",
           "가장",
+          "겨울",
           "구성원",
-          "생활",
           "집단"
         ],
-        "answer": "생활",
+        "answer": "겨울",
         "note": ""
       }
     },
@@ -39178,13 +39178,13 @@
         "definition": "어떤 사람이나 존재를 몹시 아끼고 귀중히 여기는 마음. 또는 그런 일.",
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=435977&searchKeywordTo=3",
         "choices": [
-          "대상",
           "마음",
+          "매우",
           "사람",
           "여기",
           "존재"
         ],
-        "answer": "대상",
+        "answer": "매우",
         "note": ""
       }
     },
@@ -39409,13 +39409,13 @@
         "definition": "둥글고 짧은 나무의 한쪽 끝을 뾰족하게 깎아서 쇠구슬 따위의 심을 박아 만든 아이들의 장난감. 주로 채로 치거나 끈을 몸통에 감았다가 끈을 잡아당겨 돌린다.",
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=499194&searchKeywordTo=3",
         "choices": [
-          "공간",
           "나무",
+          "바늘",
           "쇠구슬",
           "장난감",
           "한쪽"
         ],
-        "answer": "공간",
+        "answer": "바늘",
         "note": ""
       }
     },
@@ -39641,12 +39641,12 @@
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=7104&searchKeywordTo=3",
         "choices": [
           "감나뭇과",
+          "골짜기",
           "과실나무",
-          "목소리",
           "붉은색",
           "주황색"
         ],
-        "answer": "목소리",
+        "answer": "골짜기",
         "note": ""
       }
     },
@@ -39830,10 +39830,10 @@
           "가운데",
           "가장",
           "구성원",
-          "말씨",
+          "여름",
           "집단"
         ],
-        "answer": "말씨",
+        "answer": "여름",
         "note": ""
       }
     },
@@ -40049,12 +40049,12 @@
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=465222&searchKeywordTo=3",
         "choices": [
           "밭머리",
-          "생활",
           "수박",
           "오이",
-          "참외"
+          "참외",
+          "호박꽃"
         ],
-        "answer": "생활",
+        "answer": "호박꽃",
         "note": ""
       }
     },
@@ -40269,13 +40269,13 @@
         "definition": "소나무 열매의 송이. 공처럼 둥그스름한 모양으로 여러 개의 잔비늘 같은 조각이 겹겹이 달려 있고 그 사이에 씨가 들어 있다.",
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=192214&searchKeywordTo=3",
         "choices": [
+          "꽃잎",
           "모양",
           "소나무",
           "송이",
-          "열매",
-          "의미"
+          "열매"
         ],
-        "answer": "의미",
+        "answer": "꽃잎",
         "note": ""
       }
     },
@@ -40463,13 +40463,13 @@
         "definition": "아무에게도 도움을 받지 못하는, 외롭고 곤란한 지경에 빠진 형편을 이르는 말. 초나라 항우가 사면을 둘러싼 한나라 군사 쪽에서 들려오는 초나라의 노랫소리를 듣고 초나라 군사가 이미 항복한 줄 알고 놀랐다는 데서 유래한다. ≪사기≫의 <항우본기(項羽本紀)>에 나오는 말이다.",
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=440307&searchKeywordTo=3",
         "choices": [
-          "기분",
           "노랫소리",
           "도움",
           "초나라",
+          "타산지석",
           "한나라"
         ],
-        "answer": "기분",
+        "answer": "타산지석",
         "note": ""
       }
     },
@@ -40693,11 +40693,11 @@
         "choices": [
           "곡식",
           "깔개",
-          "말리",
-          "범위",
-          "새끼"
+          "꼬리",
+          "새끼",
+          "큰일"
         ],
-        "answer": "범위",
+        "answer": "꼬리",
         "note": ""
       }
     },
@@ -40919,13 +40919,13 @@
         "definition": "생각을 하고 언어를 사용하며, 도구를 만들어 쓰고 사회를 이루어 사는 동물.",
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=439972&searchKeywordTo=3",
         "choices": [
+          "곤충",
           "도구",
           "사회",
           "생각",
-          "성질",
           "언어"
         ],
-        "answer": "성질",
+        "answer": "곤충",
         "note": ""
       }
     },
@@ -41123,12 +41123,12 @@
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=417248&searchKeywordTo=3",
         "choices": [
           "기름",
+          "달걀",
           "들깨",
           "등잔",
-          "물건",
-          "시간"
+          "물건"
         ],
-        "answer": "시간",
+        "answer": "달걀",
         "note": ""
       }
     },
@@ -41355,17 +41355,17 @@
         }
       ],
       "vocab": {
-        "headword": "깡충깡충",
-        "definition": "짧은 다리를 모으고 자꾸 힘 있게 솟구쳐 뛰는 모양. ‘강중강중’보다 세고 거센 느낌을 준다.",
-        "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=53176&searchKeywordTo=3",
+        "headword": "도시락",
+        "definition": "밥을 담는 작은 그릇. 플라스틱이나 얇은 나무판자, 알루미늄 따위로 만든다. 흔히 점심밥을 담아 가지고 다니는 데 쓴다.",
+        "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=416483&searchKeywordTo=3",
         "choices": [
-          "느낌",
-          "다리",
-          "모양",
-          "자꾸",
-          "처음"
+          "나무판자",
+          "바가지",
+          "알루미늄",
+          "점심밥",
+          "플라스틱"
         ],
-        "answer": "처음",
+        "answer": "바가지",
         "note": ""
       }
     },
@@ -41592,17 +41592,17 @@
         }
       ],
       "vocab": {
-        "headword": "깡충깡충",
-        "definition": "짧은 다리를 모으고 자꾸 힘 있게 솟구쳐 뛰는 모양. ‘강중강중’보다 세고 거센 느낌을 준다.",
-        "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=53176&searchKeywordTo=3",
+        "headword": "대들보",
+        "definition": "작은 들보의 하중을 받기 위하여 기둥과 기둥 사이에 건너지른 큰 들보.",
+        "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=413968&searchKeywordTo=3",
         "choices": [
-          "느낌",
-          "다리",
-          "대상",
-          "모양",
-          "자꾸"
+          "기둥",
+          "기초",
+          "들보",
+          "사이",
+          "하중"
         ],
-        "answer": "대상",
+        "answer": "기초",
         "note": ""
       }
     },
@@ -41801,10 +41801,10 @@
           "국화",
           "꽃줄기",
           "뿌리",
-          "원줄기",
-          "이유"
+          "여름",
+          "원줄기"
         ],
-        "answer": "이유",
+        "answer": "여름",
         "note": ""
       }
     },
@@ -42037,10 +42037,10 @@
           "가운데",
           "가장",
           "구성원",
-          "원인",
+          "여름",
           "집단"
         ],
-        "answer": "원인",
+        "answer": "여름",
         "note": ""
       }
     },
@@ -42274,9 +42274,9 @@
           "곤충",
           "그물주머니",
           "매미",
-          "부분"
+          "바람개비"
         ],
-        "answer": "부분",
+        "answer": "바람개비",
         "note": ""
       }
     },
@@ -42470,12 +42470,12 @@
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=375060&searchKeywordTo=3",
         "choices": [
           "단세포",
+          "무렵",
           "무성",
           "생식",
-          "식물",
-          "표현"
+          "식물"
         ],
-        "answer": "표현",
+        "answer": "무렵",
         "note": ""
       }
     },
@@ -42704,11 +42704,11 @@
         "choices": [
           "도구",
           "바가지",
-          "범위",
+          "사기",
           "우물물",
           "판자"
         ],
-        "answer": "범위",
+        "answer": "사기",
         "note": ""
       }
     },
@@ -42935,13 +42935,13 @@
         "definition": "광대 한 사람이 고수(鼓手)의 북장단에 맞추어 서사적(敍事的)인 이야기를 소리와 아니리로 엮어 발림을 곁들이며 구연(口演)하는 우리 고유의 민속악. 조선 숙종 말기에서 영조 초기에 걸쳐 충청도, 전라도를 중심으로 발달하여 왔으며, 지역에 따라 동편제, 서편제, 중고제로 나뉜다. 2003년에 유네스코 세계 무형유산으로 지정되었다. 우리나라 국가 무형유산이다.",
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=498825&searchKeywordTo=3",
         "choices": [
-          "마무리",
           "무형유산",
           "북장단",
           "우리나라",
-          "유네스코"
+          "유네스코",
+          "함흥차사"
         ],
-        "answer": "마무리",
+        "answer": "함흥차사",
         "note": ""
       }
     },
@@ -43154,13 +43154,13 @@
         "definition": "지구 위에서 육지를 제외한 부분으로 짠물이 괴어 하나로 이어진 넓고 큰 부분. 지구 표면적의 약 70.8%를 차지하는데, 이는 육지 면적의 2.43배이다.",
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=430018&searchKeywordTo=3",
         "choices": [
-          "기술",
           "부분",
+          "원인",
           "육지",
           "지구",
           "표면적"
         ],
-        "answer": "기술",
+        "answer": "원인",
         "note": ""
       }
     },
@@ -43408,12 +43408,12 @@
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=406561&searchKeywordTo=3",
         "choices": [
           "건축물",
+          "담장",
           "도리",
-          "의지",
           "주춧돌",
           "콘크리트"
         ],
-        "answer": "의지",
+        "answer": "담장",
         "note": ""
       }
     },
@@ -43661,12 +43661,12 @@
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=435980&searchKeywordTo=3",
         "choices": [
           "가로줄",
+          "겨울잠",
           "동남아시아",
           "두견과",
-          "아프리카",
-          "테두리"
+          "아프리카"
         ],
-        "answer": "테두리",
+        "answer": "겨울잠",
         "note": ""
       }
     },
@@ -43871,12 +43871,12 @@
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=413968&searchKeywordTo=3",
         "choices": [
           "기둥",
+          "기초",
           "들보",
           "사이",
-          "원인",
           "하중"
         ],
-        "answer": "원인",
+        "answer": "기초",
         "note": ""
       }
     },
@@ -44115,12 +44115,12 @@
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=247049&searchKeywordTo=3",
         "choices": [
           "괴로움",
+          "산전수전",
           "십팔사략",
           "어려움",
-          "언저리",
           "장작더미"
         ],
-        "answer": "언저리",
+        "answer": "산전수전",
         "note": ""
       }
     },
@@ -44362,9 +44362,9 @@
           "도둑",
           "사람",
           "아무",
-          "지식"
+          "허심탄회"
         ],
-        "answer": "지식",
+        "answer": "허심탄회",
         "note": ""
       }
     },
@@ -44567,12 +44567,12 @@
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=446587&searchKeywordTo=3",
         "choices": [
           "길흉화복",
-          "언저리",
           "오랑캐",
+          "와신상담",
           "이야기",
           "회남자"
         ],
-        "answer": "언저리",
+        "answer": "와신상담",
         "note": ""
       }
     },
@@ -44808,13 +44808,13 @@
         "definition": "의견이나 일의 성질, 형편, 상태 따위가 어떻게 되어 있든.",
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=453114&searchKeywordTo=3",
         "choices": [
-          "결과",
           "상태",
           "성질",
+          "수준",
           "의견",
           "형편"
         ],
-        "answer": "결과",
+        "answer": "수준",
         "note": ""
       }
     },
@@ -45050,13 +45050,13 @@
         "definition": "의견이나 일의 성질, 형편, 상태 따위가 어떻게 되어 있든.",
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=453114&searchKeywordTo=3",
         "choices": [
+          "물건",
           "상태",
           "성질",
-          "시간",
           "의견",
           "형편"
         ],
-        "answer": "시간",
+        "answer": "물건",
         "note": ""
       }
     },
@@ -45239,12 +45239,12 @@
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=306734&searchKeywordTo=3",
         "choices": [
           "경중",
-          "물건",
           "사물",
           "위치",
-          "주인"
+          "주인",
+          "토끼"
         ],
-        "answer": "물건",
+        "answer": "토끼",
         "note": ""
       }
     },
@@ -45463,10 +45463,10 @@
           "기회",
           "먹이",
           "모양",
-          "용기",
+          "저녁",
           "형세"
         ],
-        "answer": "용기",
+        "answer": "저녁",
         "note": ""
       }
     },
@@ -45682,13 +45682,13 @@
         "definition": "편을 갈라 윷으로 승부를 겨루는 놀이. 둘 또는 두 편 이상의 사람이 교대로 윷을 던져서 도·개·걸·윷·모의 끗수를 가리며, 그에 따라 윷판 위에 네 개의 말을 움직여 모든 말이 먼저 최종점을 통과하는 편이 이긴다.",
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=256657&searchKeywordTo=3",
         "choices": [
+          "낙엽",
           "놀이",
-          "마음",
           "승부",
           "이상",
           "최종점"
         ],
-        "answer": "마음",
+        "answer": "낙엽",
         "note": ""
       }
     },
@@ -45879,11 +45879,11 @@
         "choices": [
           "밭머리",
           "수박",
-          "언어",
           "오이",
-          "참외"
+          "참외",
+          "호박꽃"
         ],
-        "answer": "언어",
+        "answer": "호박꽃",
         "note": ""
       }
     },
@@ -46106,13 +46106,13 @@
         "definition": "의견이나 일의 성질, 형편, 상태 따위가 어떻게 되어 있든.",
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=227216&searchKeywordTo=3",
         "choices": [
-          "부분",
           "상태",
           "성질",
           "의견",
+          "처지",
           "형편"
         ],
-        "answer": "부분",
+        "answer": "처지",
         "note": ""
       }
     },
@@ -46335,13 +46335,13 @@
         "definition": "의견이나 일의 성질, 형편, 상태 따위가 어떻게 되어 있든.",
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=227216&searchKeywordTo=3",
         "choices": [
-          "부분",
           "상태",
           "성질",
           "의견",
+          "처지",
           "형편"
         ],
-        "answer": "부분",
+        "answer": "처지",
         "note": ""
       }
     },
@@ -46530,13 +46530,13 @@
         "definition": "맑게 갠 하늘에서 치는 날벼락이라는 뜻으로, 뜻밖에 일어난 큰 변고나 사건을 비유적으로 이르는 말.",
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=489769&searchKeywordTo=3",
         "choices": [
+          "구름",
           "뜻밖",
-          "바람",
           "변고",
           "비유적",
           "하늘"
         ],
-        "answer": "바람",
+        "answer": "구름",
         "note": ""
       }
     },
@@ -46759,13 +46759,13 @@
         "definition": "메뚜깃과의 곤충. 몸의 길이는 수컷이 4~5cm, 암컷이 7.5cm 정도이며 초록색 또는 회색에 머리끝이 뾰족하다. 뒷다리가 매우 크고 길어서 끝을 손으로 쥐면 방아처럼 끄덕거린다. 여름철 풀밭에 많은데 한국, 일본, 중국, 유럽 등지에 분포한다.",
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=432544&searchKeywordTo=3",
         "choices": [
+          "고슴도치",
           "뒷다리",
           "머리끝",
           "메뚜깃과",
-          "실마리",
           "초록색"
         ],
-        "answer": "실마리",
+        "answer": "고슴도치",
         "note": ""
       }
     },
@@ -46989,12 +46989,12 @@
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=465222&searchKeywordTo=3",
         "choices": [
           "밭머리",
-          "상황",
           "수박",
           "오이",
-          "참외"
+          "참외",
+          "호박꽃"
         ],
-        "answer": "상황",
+        "answer": "호박꽃",
         "note": ""
       }
     },
@@ -47184,13 +47184,13 @@
         "definition": "진달랫과의 낙엽 활엽 관목. 높이는 2~3미터이며 잎은 어긋나고 긴 타원형 또는 거꾸로 된 피침 모양이다. 4월에 분홍색 꽃이 잎보다 먼저 가지 끝에 피고 열매는 삭과(蒴果)로 10월에 익는다. 정원수·관상용으로 재배하기도 한다. 산간 양지에서 자라는데 한국, 일본, 중국, 몽골 등지에 분포한다.",
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=480268&searchKeywordTo=3",
         "choices": [
+          "골짜기",
           "분홍색",
-          "언저리",
           "정원수",
           "진달랫과",
           "타원형"
         ],
-        "answer": "언저리",
+        "answer": "골짜기",
         "note": ""
       }
     },
@@ -47414,13 +47414,13 @@
         "definition": "맑게 갠 하늘에서 치는 날벼락이라는 뜻으로, 뜻밖에 일어난 큰 변고나 사건을 비유적으로 이르는 말.",
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=489769&searchKeywordTo=3",
         "choices": [
+          "구름",
           "뜻밖",
           "변고",
           "비유적",
-          "처음",
           "하늘"
         ],
-        "answer": "처음",
+        "answer": "구름",
         "note": ""
       }
     },
@@ -47644,13 +47644,13 @@
         "definition": "죽은 뒤에라도 은혜를 잊지 않고 갚음을 이르는 말. 중국 춘추 시대에, 진나라의 위과(魏顆)가 아버지가 세상을 떠난 후에 서모를 개가시켜 순사(殉死)하지 않게 하였더니, 그 뒤 싸움터에서 그 서모 아버지의 혼이 적군의 앞길에 풀을 묶어 적을 넘어뜨려 위과가 공을 세울 수 있도록 하였다는 고사에서 유래한다.",
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=392913&searchKeywordTo=3",
         "choices": [
-          "수준",
           "싸움터",
           "아버지",
+          "엽전",
           "은혜",
           "진나라"
         ],
-        "answer": "수준",
+        "answer": "엽전",
         "note": ""
       }
     },
@@ -47836,13 +47836,13 @@
         "definition": "호박 덩굴에 피는 꽃. 오렌지빛의 큰 통꽃으로 수꽃과 암꽃이 있다.",
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=504973&searchKeywordTo=3",
         "choices": [
-          "기운",
+          "교목",
           "덩굴",
           "수꽃",
           "통꽃",
           "호박"
         ],
-        "answer": "기운",
+        "answer": "교목",
         "note": ""
       }
     },
@@ -48058,17 +48058,17 @@
         }
       ],
       "vocab": {
-        "headword": "너울너울",
-        "definition": "물결이나 늘어진 천, 나뭇잎 따위가 부드럽고 느릿하게 굽이져 자꾸 움직이는 모양.",
-        "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=403449&searchKeywordTo=3",
+        "headword": "뒤죽박죽",
+        "definition": "여럿이 마구 뒤섞여 엉망이 된 모양. 또는 그 상태.",
+        "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=93366&searchKeywordTo=3",
         "choices": [
-          "나뭇잎",
+          "놀이",
+          "마구",
           "모양",
-          "물결",
-          "성질",
-          "자꾸"
+          "엉망",
+          "여럿"
         ],
-        "answer": "성질",
+        "answer": "놀이",
         "note": ""
       }
     },
@@ -48289,12 +48289,12 @@
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=406561&searchKeywordTo=3",
         "choices": [
           "건축물",
+          "담장",
           "도리",
-          "물건",
           "주춧돌",
           "콘크리트"
         ],
-        "answer": "물건",
+        "answer": "담장",
         "note": ""
       }
     },
@@ -48485,10 +48485,10 @@
           "국화",
           "꽃줄기",
           "뿌리",
-          "사회",
+          "여름",
           "원줄기"
         ],
-        "answer": "사회",
+        "answer": "여름",
         "note": ""
       }
     },
@@ -48706,17 +48706,17 @@
         }
       ],
       "vocab": {
-        "headword": "산울림",
-        "definition": "땅속의 변화로 산이 울리는 일. 또는 그런 소리.",
-        "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=440153&searchKeywordTo=3",
+        "headword": "미꾸라지",
+        "definition": "미꾸릿과의 민물고기. 몸의 길이는 10~20cm이고 등은 푸른빛을 띤 검은색이며, 배는 흰색이고 검은 점이 많다. 몸은 가늘고 길며 몹시 미끄럽고 수염이 길다. 논, 개천, 못 따위의 흙 속에 사는데 가끔 수면에 떠올라 공기 호흡을 한다. 한국, 대만, 중국 등지에 분포한다.",
+        "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=126299&searchKeywordTo=3",
         "choices": [
-          "결과",
-          "땅속",
-          "변화",
-          "소리",
-          "울리"
+          "길이",
+          "미꾸릿과",
+          "민물고기",
+          "유럽",
+          "푸른빛"
         ],
-        "answer": "결과",
+        "answer": "유럽",
         "note": ""
       }
     },
@@ -48938,13 +48938,13 @@
         "definition": "도로나 계곡 따위를 건너질러 공중에 걸쳐 놓은 다리.",
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=36649&searchKeywordTo=3",
         "choices": [
-          "건너질러",
           "계곡",
           "공중",
+          "다리",
           "도로",
-          "세상"
+          "몸통"
         ],
-        "answer": "세상",
+        "answer": "몸통",
         "note": ""
       }
     },
@@ -49134,12 +49134,12 @@
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=488401&searchKeywordTo=3",
         "choices": [
           "권학편",
-          "단계",
+          "근거",
           "물감",
           "비유적",
           "제자"
         ],
-        "answer": "단계",
+        "answer": "근거",
         "note": ""
       }
     },
@@ -49363,12 +49363,12 @@
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=272132&searchKeywordTo=3",
         "choices": [
           "고물",
-          "관계",
+          "내용",
           "다음",
           "떡메",
           "찹쌀"
         ],
-        "answer": "관계",
+        "answer": "내용",
         "note": ""
       }
     },
@@ -49592,12 +49592,12 @@
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=406561&searchKeywordTo=3",
         "choices": [
           "건축물",
+          "담장",
           "도리",
-          "의지",
           "주춧돌",
           "콘크리트"
         ],
-        "answer": "의지",
+        "answer": "담장",
         "note": ""
       }
     },
@@ -49810,9 +49810,9 @@
           "도둑",
           "사람",
           "아무",
-          "지식"
+          "허심탄회"
         ],
-        "answer": "지식",
+        "answer": "허심탄회",
         "note": ""
       }
     },
@@ -50055,13 +50055,13 @@
         "definition": "도둑이 도리어 매를 든다는 뜻으로, 잘못한 사람이 아무 잘못도 없는 사람을 나무람을 이르는 말.",
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=473798&searchKeywordTo=3",
         "choices": [
+          "개과천선",
           "나무람",
           "도둑",
           "사람",
-          "아무",
-          "지식"
+          "아무"
         ],
-        "answer": "지식",
+        "answer": "개과천선",
         "note": ""
       }
     },
@@ -50306,11 +50306,11 @@
         "choices": [
           "놋쇠",
           "무악",
-          "방향",
+          "주걱",
           "타악기",
           "풍물놀이"
         ],
-        "answer": "방향",
+        "answer": "주걱",
         "note": ""
       }
     },
@@ -50508,13 +50508,13 @@
         "definition": "포도과의 낙엽 활엽 덩굴나무. 줄기에 덩굴손이 있어 담이나 나무에 달라붙어 올라가며 심장 모양의 잎은 끝이 세 쪽으로 갈라지고 톱니가 있다. 6~7월에 황록색 꽃이 잎겨드랑이에서 취산(聚繖) 화서로 피고 열매는 장과(漿果)로 가을에 자주색으로 익는다. 흔히 담장이나 벽 밑에 심는데 한국, 일본, 대만 등지에 분포한다.",
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=77484&searchKeywordTo=3",
         "choices": [
-          "가장자리",
+          "골짜기",
           "덩굴나무",
           "덩굴손",
           "잎겨드랑이",
           "황록색"
         ],
-        "answer": "가장자리",
+        "answer": "골짜기",
         "note": ""
       }
     },
@@ -50746,13 +50746,13 @@
         "definition": "편을 갈라 윷으로 승부를 겨루는 놀이. 둘 또는 두 편 이상의 사람이 교대로 윷을 던져서 도·개·걸·윷·모의 끗수를 가리며, 그에 따라 윷판 위에 네 개의 말을 움직여 모든 말이 먼저 최종점을 통과하는 편이 이긴다.",
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=256657&searchKeywordTo=3",
         "choices": [
+          "낙엽",
           "놀이",
-          "문자",
           "승부",
           "이상",
           "최종점"
         ],
-        "answer": "문자",
+        "answer": "낙엽",
         "note": ""
       }
     },
@@ -50984,13 +50984,13 @@
         "definition": "범이 눈을 부릅뜨고 먹이를 노려본다는 뜻으로, 남의 것을 빼앗기 위하여 형세를 살피며 가만히 기회를 엿봄. 또는 그런 모양. ≪주역≫의 <이괘편(頥卦篇)>에 나오는 말이다.",
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=504797&searchKeywordTo=3",
         "choices": [
-          "결과",
           "기회",
           "먹이",
           "모양",
+          "아침",
           "형세"
         ],
-        "answer": "결과",
+        "answer": "아침",
         "note": ""
       }
     },
@@ -51208,13 +51208,13 @@
         "definition": "소금에 절인 배추나 무 따위를 고춧가루, 파, 마늘 따위의 양념에 버무린 뒤 발효를 시킨 음식. 재료와 조리 방법에 따라 많은 종류가 있다.",
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=52827&searchKeywordTo=3",
         "choices": [
+          "가을",
           "고춧가루",
-          "느낌",
           "마늘",
           "배추",
           "소금"
         ],
-        "answer": "느낌",
+        "answer": "가을",
         "note": ""
       }
     },
@@ -51467,12 +51467,12 @@
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=414595&searchKeywordTo=3",
         "choices": [
           "개구리",
+          "겨울잠",
           "두꺼빗과",
           "양서류",
-          "얼룩무늬",
-          "울타리"
+          "얼룩무늬"
         ],
-        "answer": "울타리",
+        "answer": "겨울잠",
         "note": ""
       }
     },
@@ -51720,17 +51720,17 @@
         }
       ],
       "vocab": {
-        "headword": "다듬이",
-        "definition": "다듬이질을 할 때 쓰는 방망이. 두 개가 한 쌍이 되도록 나무로 만든다.",
-        "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=410826&searchKeywordTo=3",
+        "headword": "겨울잠",
+        "definition": "겨울이 되면 동물이 활동을 중단하고 땅속 따위에서 겨울을 보내는 일. 박쥐, 고슴도치, 다람쥐 따위의 포유류에서 볼 수 있으나 넓은 의미로는 곤충, 개구리, 뱀 따위의 변온 동물의 월동도 포함한다.",
+        "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=16868&searchKeywordTo=3",
         "choices": [
-          "나무",
-          "다듬이질",
-          "대답",
-          "방망이",
-          "쌍이"
+          "개구리",
+          "고슴도치",
+          "다람쥐",
+          "두꺼비",
+          "포유류"
         ],
-        "answer": "대답",
+        "answer": "두꺼비",
         "note": ""
       }
     },
@@ -51926,12 +51926,12 @@
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=413968&searchKeywordTo=3",
         "choices": [
           "기둥",
+          "기초",
           "들보",
           "사이",
-          "처지",
           "하중"
         ],
-        "answer": "처지",
+        "answer": "기초",
         "note": ""
       }
     },
@@ -52162,11 +52162,11 @@
         "choices": [
           "겨울잠",
           "고슴도칫과",
-          "마무리",
+          "너구리",
           "아프리카",
           "주둥이"
         ],
-        "answer": "마무리",
+        "answer": "너구리",
         "note": ""
       }
     },
@@ -52396,12 +52396,12 @@
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=147904&searchKeywordTo=3",
         "choices": [
           "동남아시아",
-          "목소리",
           "봉선화",
           "잎겨드랑이",
-          "한해살이풀"
+          "한해살이풀",
+          "해바라기"
         ],
-        "answer": "목소리",
+        "answer": "해바라기",
         "note": ""
       }
     },
@@ -52594,13 +52594,13 @@
         "definition": "삼베, 무명, 명주 따위의 피륙을 짜는 틀.",
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=432249&searchKeywordTo=3",
         "choices": [
-          "공간",
           "명주",
           "무명",
+          "빨래",
           "삼베",
           "피륙"
         ],
-        "answer": "공간",
+        "answer": "빨래",
         "note": ""
       }
     },
@@ -52810,13 +52810,13 @@
         "definition": "빈모강의 환형동물을 통틀어 이르는 말. 몸의 길이는 작은 종류가 2~3mm, 큰 종류는 2미터 정도이고 긴 원통형으로 가늘며, 많은 마디로 이루어져 있다. 암수한몸으로 재생력이 강하고 흙 속이나 부식토에서 산다.",
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=484469&searchKeywordTo=3",
         "choices": [
+          "바구니",
           "빈모강",
           "암수한몸",
-          "언저리",
           "원통형",
           "환형동물"
         ],
-        "answer": "언저리",
+        "answer": "바구니",
         "note": ""
       }
     },
@@ -53026,13 +53026,13 @@
         "definition": "아무에게도 도움을 받지 못하는, 외롭고 곤란한 지경에 빠진 형편을 이르는 말. 초나라 항우가 사면을 둘러싼 한나라 군사 쪽에서 들려오는 초나라의 노랫소리를 듣고 초나라 군사가 이미 항복한 줄 알고 놀랐다는 데서 유래한다. ≪사기≫의 <항우본기(項羽本紀)>에 나오는 말이다.",
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=440307&searchKeywordTo=3",
         "choices": [
+          "각주구검",
           "노랫소리",
           "도움",
-          "목소리",
           "초나라",
           "한나라"
         ],
-        "answer": "목소리",
+        "answer": "각주구검",
         "note": ""
       }
     },
@@ -53249,13 +53249,13 @@
         "definition": "혈육으로 볼 때 가까운 사람. 보통 부모와 자식의 관계에서 쓴다.",
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=501319&searchKeywordTo=3",
         "choices": [
-          "기운",
+          "몸짓",
           "보통",
           "부모",
           "사람",
           "혈육"
         ],
-        "answer": "기운",
+        "answer": "몸짓",
         "note": ""
       }
     },
@@ -53506,13 +53506,13 @@
         "definition": "흥에 겨워 입속으로 계속 노래를 부르는 소리. 또는 그 모양.",
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=388324&searchKeywordTo=3",
         "choices": [
-          "감정",
           "계속",
           "노래",
           "소리",
-          "입속"
+          "입속",
+          "자장가"
         ],
-        "answer": "감정",
+        "answer": "자장가",
         "note": ""
       }
     },
@@ -53759,17 +53759,17 @@
         }
       ],
       "vocab": {
-        "headword": "산울림",
-        "definition": "땅속의 변화로 산이 울리는 일. 또는 그런 소리.",
-        "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=440153&searchKeywordTo=3",
+        "headword": "미꾸라지",
+        "definition": "미꾸릿과의 민물고기. 몸의 길이는 10~20cm이고 등은 푸른빛을 띤 검은색이며, 배는 흰색이고 검은 점이 많다. 몸은 가늘고 길며 몹시 미끄럽고 수염이 길다. 논, 개천, 못 따위의 흙 속에 사는데 가끔 수면에 떠올라 공기 호흡을 한다. 한국, 대만, 중국 등지에 분포한다.",
+        "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=126299&searchKeywordTo=3",
         "choices": [
-          "날씨",
-          "땅속",
-          "변화",
-          "소리",
-          "울리"
+          "공중",
+          "길이",
+          "미꾸릿과",
+          "민물고기",
+          "푸른빛"
         ],
-        "answer": "날씨",
+        "answer": "공중",
         "note": ""
       }
     },
@@ -53969,10 +53969,10 @@
           "가장자리",
           "겉귀",
           "귓구멍",
-          "부분",
-          "생각"
+          "무렵",
+          "부분"
         ],
-        "answer": "생각",
+        "answer": "무렵",
         "note": ""
       }
     },
@@ -54206,10 +54206,10 @@
           "맑은장국",
           "미역국",
           "밀가루",
-          "방향",
+          "붕어빵",
           "크기"
         ],
-        "answer": "방향",
+        "answer": "붕어빵",
         "note": ""
       }
     },
@@ -54436,17 +54436,17 @@
         }
       ],
       "vocab": {
-        "headword": "너울너울",
-        "definition": "물결이나 늘어진 천, 나뭇잎 따위가 부드럽고 느릿하게 굽이져 자꾸 움직이는 모양.",
-        "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=403449&searchKeywordTo=3",
+        "headword": "뒤죽박죽",
+        "definition": "여럿이 마구 뒤섞여 엉망이 된 모양. 또는 그 상태.",
+        "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=93366&searchKeywordTo=3",
         "choices": [
-          "감정",
-          "나뭇잎",
+          "마구",
           "모양",
-          "물결",
-          "자꾸"
+          "아이",
+          "엉망",
+          "여럿"
         ],
-        "answer": "감정",
+        "answer": "아이",
         "note": ""
       }
     },
@@ -54637,12 +54637,12 @@
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=306734&searchKeywordTo=3",
         "choices": [
           "경중",
+          "물속",
           "사물",
           "위치",
-          "이치",
           "주인"
         ],
-        "answer": "이치",
+        "answer": "물속",
         "note": ""
       }
     },
@@ -54866,13 +54866,13 @@
         "definition": "지구 위에서 육지를 제외한 부분으로 짠물이 괴어 하나로 이어진 넓고 큰 부분. 지구 표면적의 약 70.8%를 차지하는데, 이는 육지 면적의 2.43배이다.",
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=430018&searchKeywordTo=3",
         "choices": [
-          "방법",
           "부분",
           "육지",
+          "장소",
           "지구",
           "표면적"
         ],
-        "answer": "방법",
+        "answer": "장소",
         "note": ""
       }
     },
@@ -55099,10 +55099,10 @@
           "가죽",
           "물건",
           "비닐",
-          "용구",
-          "질서"
+          "신발",
+          "용구"
         ],
-        "answer": "질서",
+        "answer": "신발",
         "note": ""
       }
     },
@@ -55295,13 +55295,13 @@
         "definition": "융통성 없이 현실에 맞지 않는 낡은 생각을 고집하는 어리석음을 이르는 말. 초나라 사람이 배에서 칼을 물속에 떨어뜨리고 그 위치를 뱃전에 표시하였다가 나중에 배가 움직인 것을 생각하지 않고 칼을 찾았다는 데서 유래한다. ≪여씨춘추≫의 <찰금편(察今篇)>에 나오는 말이다.",
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=390663&searchKeywordTo=3",
         "choices": [
-          "마무리",
           "여씨춘추",
           "융통성",
+          "주객전도",
           "초나라",
           "현실"
         ],
-        "answer": "마무리",
+        "answer": "주객전도",
         "note": ""
       }
     },
@@ -55529,12 +55529,12 @@
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=440307&searchKeywordTo=3",
         "choices": [
           "노랫소리",
-          "대답",
           "도움",
           "초나라",
+          "타산지석",
           "한나라"
         ],
-        "answer": "대답",
+        "answer": "타산지석",
         "note": ""
       }
     },
@@ -55762,12 +55762,12 @@
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=306734&searchKeywordTo=3",
         "choices": [
           "경중",
-          "물건",
           "사물",
           "위치",
-          "주인"
+          "주인",
+          "토끼"
         ],
-        "answer": "물건",
+        "answer": "토끼",
         "note": ""
       }
     },
@@ -55947,13 +55947,13 @@
         "definition": "종자식물의 수술의 화분낭 속에 들어 있는 꽃의 가루. 바람, 물, 곤충 따위를 매개로 암술머리에 운반된다.",
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=55403&searchKeywordTo=3",
         "choices": [
-          "가장자리",
+          "뒷다리",
           "수술의",
           "암술머리",
           "종자식물",
           "화분낭"
         ],
-        "answer": "가장자리",
+        "answer": "뒷다리",
         "note": ""
       }
     },
@@ -56168,12 +56168,12 @@
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=486086&searchKeywordTo=3",
         "choices": [
           "물건",
+          "물레",
           "섬유",
           "식물성",
-          "원료",
-          "처지"
+          "원료"
         ],
-        "answer": "처지",
+        "answer": "물레",
         "note": ""
       }
     },
@@ -56387,13 +56387,13 @@
         "definition": "빈모강의 환형동물을 통틀어 이르는 말. 몸의 길이는 작은 종류가 2~3mm, 큰 종류는 2미터 정도이고 긴 원통형으로 가늘며, 많은 마디로 이루어져 있다. 암수한몸으로 재생력이 강하고 흙 속이나 부식토에서 산다.",
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=484469&searchKeywordTo=3",
         "choices": [
+          "봉숭아",
           "빈모강",
           "암수한몸",
-          "울타리",
           "원통형",
           "환형동물"
         ],
-        "answer": "울타리",
+        "answer": "봉숭아",
         "note": ""
       }
     },
@@ -56579,12 +56579,12 @@
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=247049&searchKeywordTo=3",
         "choices": [
           "괴로움",
-          "마무리",
+          "산전수전",
           "십팔사략",
           "어려움",
           "장작더미"
         ],
-        "answer": "마무리",
+        "answer": "산전수전",
         "note": ""
       }
     },
@@ -56804,12 +56804,12 @@
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=404765&searchKeywordTo=3",
         "choices": [
           "목질",
+          "뿌리",
           "식물",
           "여러해살이",
-          "줄기",
-          "질서"
+          "줄기"
         ],
-        "answer": "질서",
+        "answer": "뿌리",
         "note": ""
       }
     },
@@ -57030,11 +57030,11 @@
         "choices": [
           "개구리",
           "고슴도치",
+          "굼벵이",
           "다람쥐",
-          "마무리",
           "포유류"
         ],
-        "answer": "마무리",
+        "answer": "굼벵이",
         "note": ""
       }
     },
@@ -57230,12 +57230,12 @@
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=401953&searchKeywordTo=3",
         "choices": [
           "고향",
-          "부분",
           "비단옷",
           "비유적",
+          "상황",
           "출세"
         ],
-        "answer": "부분",
+        "answer": "상황",
         "note": ""
       }
     },
@@ -57465,12 +57465,12 @@
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=475154&searchKeywordTo=3",
         "choices": [
           "가죽",
+          "모자",
           "물건",
-          "범위",
           "추위",
           "털실"
         ],
-        "answer": "범위",
+        "answer": "모자",
         "note": ""
       }
     },
@@ -57703,9 +57703,9 @@
           "노래",
           "소리",
           "입속",
-          "행동"
+          "자장가"
         ],
-        "answer": "행동",
+        "answer": "자장가",
         "note": ""
       }
     },
@@ -57898,17 +57898,17 @@
         }
       ],
       "vocab": {
-        "headword": "깡충깡충",
-        "definition": "짧은 다리를 모으고 자꾸 힘 있게 솟구쳐 뛰는 모양. ‘강중강중’보다 세고 거센 느낌을 준다.",
-        "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=53176&searchKeywordTo=3",
+        "headword": "울타리",
+        "definition": "풀이나 나무 따위를 얽거나 엮어서 담 대신에 경계를 지어 막는 물건.",
+        "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=250791&searchKeywordTo=3",
         "choices": [
-          "느낌",
-          "다리",
-          "모양",
-          "자꾸",
-          "처음"
+          "겨울",
+          "경계",
+          "나무",
+          "대신",
+          "풀이"
         ],
-        "answer": "처음",
+        "answer": "겨울",
         "note": ""
       }
     },
@@ -58135,17 +58135,17 @@
         }
       ],
       "vocab": {
-        "headword": "깡충깡충",
-        "definition": "짧은 다리를 모으고 자꾸 힘 있게 솟구쳐 뛰는 모양. ‘강중강중’보다 세고 거센 느낌을 준다.",
-        "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=53176&searchKeywordTo=3",
+        "headword": "그물",
+        "definition": "노끈이나 실, 쇠줄 따위로 여러 코의 구멍이 나게 얽은 물건. 날짐승이나 물고기 따위를 잡는 데 쓴다.",
+        "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=403389&searchKeywordTo=3",
         "choices": [
-          "날씨",
-          "느낌",
-          "다리",
-          "모양",
-          "자꾸"
+          "날짐승",
+          "노끈",
+          "물고기",
+          "쇠줄",
+          "한쪽"
         ],
-        "answer": "날씨",
+        "answer": "한쪽",
         "note": ""
       }
     },
@@ -58372,17 +58372,17 @@
         }
       ],
       "vocab": {
-        "headword": "깡충깡충",
-        "definition": "짧은 다리를 모으고 자꾸 힘 있게 솟구쳐 뛰는 모양. ‘강중강중’보다 세고 거센 느낌을 준다.",
-        "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=53176&searchKeywordTo=3",
+        "headword": "도라지",
+        "definition": "초롱꽃과의 여러해살이풀. 높이는 40~100cm이며, 잎은 어긋나고 타원형이다. 뿌리는 통통하고 줄기는 한 대 또는 여러 대가 뭉쳐난다. 7~8월에 흰색이나 하늘색 꽃이 피고 열매는 삭과(蒴果)이다. 뿌리는 식용하거나 거담이나 진해의 약재로 쓴다. 산이나 들에 저절로 나는데 재배하기도 한다. 한국, 일본, 중국 등지에 분포한다.",
+        "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=416283&searchKeywordTo=3",
         "choices": [
-          "느낌",
-          "다리",
-          "모양",
-          "의지",
-          "자꾸"
+          "높이",
+          "뿌리",
+          "양지",
+          "초롱꽃",
+          "하늘색"
         ],
-        "answer": "의지",
+        "answer": "양지",
         "note": ""
       }
     },
@@ -58588,11 +58588,11 @@
         "choices": [
           "곡식",
           "깔개",
-          "말리",
+          "바닥",
           "새끼",
-          "솜씨"
+          "큰일"
         ],
-        "answer": "솜씨",
+        "answer": "바닥",
         "note": ""
       }
     },
@@ -58831,12 +58831,12 @@
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=306734&searchKeywordTo=3",
         "choices": [
           "경중",
+          "물속",
           "사물",
           "위치",
-          "주인",
-          "지식"
+          "주인"
         ],
-        "answer": "지식",
+        "answer": "물속",
         "note": ""
       }
     },
@@ -59074,13 +59074,13 @@
         "definition": "음식이나 물건 따위를 담는 기구를 통틀어 이르는 말. 세는 단위는 개, 벌, 죽 따위가 있다.",
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=400597&searchKeywordTo=3",
         "choices": [
+          "곡식",
           "기구",
-          "능력",
           "단위",
           "물건",
           "음식"
         ],
-        "answer": "능력",
+        "answer": "곡식",
         "note": ""
       }
     },
@@ -59266,17 +59266,17 @@
         }
       ],
       "vocab": {
-        "headword": "깡충깡충",
-        "definition": "짧은 다리를 모으고 자꾸 힘 있게 솟구쳐 뛰는 모양. ‘강중강중’보다 세고 거센 느낌을 준다.",
-        "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=53176&searchKeywordTo=3",
+        "headword": "주걱",
+        "definition": "밥을 푸는 도구. 나무, 놋쇠, 스테인리스강, 플라스틱 따위로 만들며 숟가락과 모양이 비슷하나 더 크다.",
+        "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=307607&searchKeywordTo=3",
         "choices": [
-          "기억",
-          "느낌",
-          "다리",
-          "모양",
-          "자꾸"
+          "꽹과리",
+          "나무",
+          "도구",
+          "숟가락",
+          "플라스틱"
         ],
-        "answer": "기억",
+        "answer": "꽹과리",
         "note": ""
       }
     },
@@ -59496,17 +59496,17 @@
         }
       ],
       "vocab": {
-        "headword": "깡충깡충",
-        "definition": "짧은 다리를 모으고 자꾸 힘 있게 솟구쳐 뛰는 모양. ‘강중강중’보다 세고 거센 느낌을 준다.",
-        "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=53176&searchKeywordTo=3",
+        "headword": "토닥토닥",
+        "definition": "잘 울리지 아니하는 물체를 잇따라 가볍게 두드리는 소리. 또는 그 모양. ‘도닥도닥’보다 거센 느낌을 준다.",
+        "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=496177&searchKeywordTo=3",
         "choices": [
+          "눈길",
           "느낌",
-          "다리",
-          "대상",
           "모양",
-          "자꾸"
+          "물체",
+          "소리"
         ],
-        "answer": "대상",
+        "answer": "눈길",
         "note": ""
       }
     },
@@ -59726,17 +59726,17 @@
         }
       ],
       "vocab": {
-        "headword": "깡충깡충",
-        "definition": "짧은 다리를 모으고 자꾸 힘 있게 솟구쳐 뛰는 모양. ‘강중강중’보다 세고 거센 느낌을 준다.",
-        "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=53176&searchKeywordTo=3",
+        "headword": "소나기",
+        "definition": "갑자기 세차게 쏟아지다가 곧 그치는 비. 특히 여름에 많으며 번개나 천둥, 강풍 따위를 동반한다.",
+        "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=443981&searchKeywordTo=3",
         "choices": [
-          "느낌",
-          "다리",
-          "모양",
-          "의지",
-          "자꾸"
+          "강풍",
+          "겨울",
+          "번개",
+          "여름",
+          "천둥"
         ],
-        "answer": "의지",
+        "answer": "겨울",
         "note": ""
       }
     },
@@ -59932,13 +59932,13 @@
         "definition": "초가집의 지붕이나 담을 이기 위하여 짚이나 새 따위로 엮은 물건.",
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=470232&searchKeywordTo=3",
         "choices": [
+          "갈대",
           "물건",
-          "상태",
           "이기",
           "지붕",
           "초가집"
         ],
-        "answer": "상태",
+        "answer": "갈대",
         "note": ""
       }
     },
@@ -60170,11 +60170,11 @@
         "choices": [
           "개구리",
           "고슴도치",
+          "굼벵이",
           "다람쥐",
-          "울타리",
           "포유류"
         ],
-        "answer": "울타리",
+        "answer": "굼벵이",
         "note": ""
       }
     },
@@ -60404,13 +60404,13 @@
         "definition": "어떤 현상이나 실체가 없어졌거나 지나간 뒤에 남은 자국이나 자취.",
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=504507&searchKeywordTo=3",
         "choices": [
+          "물체",
           "실체",
           "자국",
           "자취",
-          "처음",
           "현상"
         ],
-        "answer": "처음",
+        "answer": "물체",
         "note": ""
       }
     },
@@ -60597,11 +60597,11 @@
         "choices": [
           "막대기",
           "모양",
-          "목적",
+          "물레",
           "사탕",
           "설탕"
         ],
-        "answer": "목적",
+        "answer": "물레",
         "note": ""
       }
     },
@@ -60820,13 +60820,13 @@
         "definition": "의견이나 일의 성질, 형편, 상태 따위가 어떻게 되어 있든.",
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=227216&searchKeywordTo=3",
         "choices": [
+          "경험",
           "상태",
           "성질",
           "의견",
-          "처지",
           "형편"
         ],
-        "answer": "처지",
+        "answer": "경험",
         "note": ""
       }
     },
@@ -61045,13 +61045,13 @@
         "definition": "의견이나 일의 성질, 형편, 상태 따위가 어떻게 되어 있든.",
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=227216&searchKeywordTo=3",
         "choices": [
-          "기준",
+          "까닭",
           "상태",
           "성질",
           "의견",
           "형편"
         ],
-        "answer": "기준",
+        "answer": "까닭",
         "note": ""
       }
     },
@@ -61249,13 +61249,13 @@
         "definition": "손바닥과 손가락을 합친 전체 바닥.",
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=448220&searchKeywordTo=3",
         "choices": [
-          "걱정",
+          "바늘",
           "바닥",
           "손가락",
           "손바닥",
           "전체"
         ],
-        "answer": "걱정",
+        "answer": "바늘",
         "note": ""
       }
     },
@@ -61483,17 +61483,17 @@
         }
       ],
       "vocab": {
-        "headword": "두근두근",
-        "definition": "몹시 놀라거나 불안하여 자꾸 가슴이 뛰는 소리. 또는 그 모양.",
-        "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=90406&searchKeywordTo=3",
+        "headword": "알쏭달쏭",
+        "definition": "여러 가지 빛깔로 된 점이나 줄이 고르지 않게 뒤섞여 무늬를 이룬 모양.",
+        "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=217133&searchKeywordTo=3",
         "choices": [
-          "가슴",
+          "겨울",
           "모양",
-          "소리",
-          "자꾸",
-          "조건"
+          "무늬",
+          "빛깔",
+          "점이"
         ],
-        "answer": "조건",
+        "answer": "겨울",
         "note": ""
       }
     },
@@ -61728,10 +61728,10 @@
           "모양",
           "밀가루",
           "반죽",
-          "얼굴",
+          "수제비",
           "팥소"
         ],
-        "answer": "얼굴",
+        "answer": "수제비",
         "note": ""
       }
     },
@@ -61917,13 +61917,13 @@
         "definition": "불편한 섶에 몸을 눕히고 쓸개를 맛본다는 뜻으로, 원수를 갚거나 마음먹은 일을 이루기 위하여 온갖 어려움과 괴로움을 참고 견딤을 비유적으로 이르는 말. ≪사기≫의 <월세가(越世家)>와 ≪십팔사략≫ 등에 나오는 이야기로, 중국 춘추 시대 오나라의 왕 부차(夫差)가 아버지의 원수를 갚기 위하여 장작더미 위에서 잠을 자며 월나라의 왕 구천(句踐)에게 복수할 것을 맹세하였고, 그에게 패배한 월나라의 왕 구천이 쓸개를 핥으면서 복수를 다짐한 데서 유래한다.",
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=247049&searchKeywordTo=3",
         "choices": [
-          "가장자리",
           "괴로움",
+          "산전수전",
           "십팔사략",
           "어려움",
           "장작더미"
         ],
-        "answer": "가장자리",
+        "answer": "산전수전",
         "note": ""
       }
     },
@@ -62144,12 +62144,12 @@
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=435980&searchKeywordTo=3",
         "choices": [
           "가로줄",
+          "고슴도치",
           "동남아시아",
           "두견과",
-          "실마리",
           "아프리카"
         ],
-        "answer": "실마리",
+        "answer": "고슴도치",
         "note": ""
       }
     },
@@ -62369,13 +62369,13 @@
         "definition": "옷 따위의 두 폭이나 두 짝을 한데 붙였다 떼었다 하는 물건. 옷고름이나 끈 대신 사용한다. 한쪽에 달아 구멍에 끼우거나 수단추를 암단추에 끼우는 형태가 있다.",
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=413485&searchKeywordTo=3",
         "choices": [
-          "모양",
+          "물건",
           "수단추",
           "암단추",
           "옷고름",
-          "한데"
+          "장난감"
         ],
-        "answer": "모양",
+        "answer": "장난감",
         "note": ""
       }
     },
@@ -62561,11 +62561,11 @@
         "choices": [
           "가로무늬",
           "고양잇과",
-          "언저리",
+          "뻐꾸기",
           "줄무늬",
           "포유류"
         ],
-        "answer": "언저리",
+        "answer": "뻐꾸기",
         "note": ""
       }
     },
@@ -62786,10 +62786,10 @@
           "상태",
           "성질",
           "의견",
-          "집단",
+          "형태",
           "형편"
         ],
-        "answer": "집단",
+        "answer": "형태",
         "note": ""
       }
     },
@@ -63010,10 +63010,10 @@
           "상태",
           "성질",
           "의견",
-          "집단",
+          "형태",
           "형편"
         ],
-        "answer": "집단",
+        "answer": "형태",
         "note": ""
       }
     },
@@ -63195,13 +63195,13 @@
         "definition": "광대 한 사람이 고수(鼓手)의 북장단에 맞추어 서사적(敍事的)인 이야기를 소리와 아니리로 엮어 발림을 곁들이며 구연(口演)하는 우리 고유의 민속악. 조선 숙종 말기에서 영조 초기에 걸쳐 충청도, 전라도를 중심으로 발달하여 왔으며, 지역에 따라 동편제, 서편제, 중고제로 나뉜다. 2003년에 유네스코 세계 무형유산으로 지정되었다. 우리나라 국가 무형유산이다.",
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=498825&searchKeywordTo=3",
         "choices": [
-          "마무리",
           "무형유산",
           "북장단",
           "우리나라",
-          "유네스코"
+          "유네스코",
+          "함흥차사"
         ],
-        "answer": "마무리",
+        "answer": "함흥차사",
         "note": ""
       }
     },
@@ -63421,9 +63421,9 @@
           "물건",
           "비닐",
           "용구",
-          "의미"
+          "종이"
         ],
-        "answer": "의미",
+        "answer": "종이",
         "note": ""
       }
     },
@@ -63639,13 +63639,13 @@
         "definition": "종자식물의 수술의 화분낭 속에 들어 있는 꽃의 가루. 바람, 물, 곤충 따위를 매개로 암술머리에 운반된다.",
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=55403&searchKeywordTo=3",
         "choices": [
-          "목소리",
+          "뒷다리",
           "수술의",
           "암술머리",
           "종자식물",
           "화분낭"
         ],
-        "answer": "목소리",
+        "answer": "뒷다리",
         "note": ""
       }
     },
@@ -63851,11 +63851,11 @@
         "choices": [
           "공중",
           "물방울",
-          "바람",
           "반대쪽",
+          "얼음",
           "태양의"
         ],
-        "answer": "바람",
+        "answer": "얼음",
         "note": ""
       }
     },
@@ -64093,13 +64093,13 @@
         "definition": "의견이나 일의 성질, 형편, 상태 따위가 어떻게 되어 있든.",
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=453114&searchKeywordTo=3",
         "choices": [
-          "결과",
+          "기분",
           "상태",
           "성질",
           "의견",
           "형편"
         ],
-        "answer": "결과",
+        "answer": "기분",
         "note": ""
       }
     },
@@ -64337,13 +64337,13 @@
         "definition": "의견이나 일의 성질, 형편, 상태 따위가 어떻게 되어 있든.",
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=453114&searchKeywordTo=3",
         "choices": [
-          "기분",
           "상태",
           "성질",
           "의견",
+          "자리",
           "형편"
         ],
-        "answer": "기분",
+        "answer": "자리",
         "note": ""
       }
     },
@@ -64518,11 +64518,11 @@
         "choices": [
           "곡식",
           "기구",
-          "까닭",
           "절굿공이",
-          "통나무"
+          "통나무",
+          "함지박"
         ],
-        "answer": "까닭",
+        "answer": "함지박",
         "note": ""
       }
     },
@@ -64943,12 +64943,12 @@
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=424333&searchKeywordTo=3",
         "choices": [
           "공중",
-          "느낌",
           "물방울",
           "반대쪽",
+          "얼음",
           "태양의"
         ],
-        "answer": "느낌",
+        "answer": "얼음",
         "note": ""
       }
     },
@@ -65152,13 +65152,13 @@
         "definition": "빈모강의 환형동물을 통틀어 이르는 말. 몸의 길이는 작은 종류가 2~3mm, 큰 종류는 2미터 정도이고 긴 원통형으로 가늘며, 많은 마디로 이루어져 있다. 암수한몸으로 재생력이 강하고 흙 속이나 부식토에서 산다.",
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=484469&searchKeywordTo=3",
         "choices": [
+          "바구니",
           "빈모강",
           "암수한몸",
-          "언저리",
           "원통형",
           "환형동물"
         ],
-        "answer": "언저리",
+        "answer": "바구니",
         "note": ""
       }
     },
@@ -65392,17 +65392,17 @@
         }
       ],
       "vocab": {
-        "headword": "너울너울",
-        "definition": "물결이나 늘어진 천, 나뭇잎 따위가 부드럽고 느릿하게 굽이져 자꾸 움직이는 모양.",
-        "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=403449&searchKeywordTo=3",
+        "headword": "뒤죽박죽",
+        "definition": "여럿이 마구 뒤섞여 엉망이 된 모양. 또는 그 상태.",
+        "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=93366&searchKeywordTo=3",
         "choices": [
-          "과정",
-          "나뭇잎",
+          "다음",
+          "마구",
           "모양",
-          "물결",
-          "자꾸"
+          "엉망",
+          "여럿"
         ],
-        "answer": "과정",
+        "answer": "다음",
         "note": ""
       }
     },
@@ -65640,13 +65640,13 @@
         "definition": "맑게 갠 하늘에서 치는 날벼락이라는 뜻으로, 뜻밖에 일어난 큰 변고나 사건을 비유적으로 이르는 말.",
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=489769&searchKeywordTo=3",
         "choices": [
+          "구름",
           "뜻밖",
           "변고",
           "비유적",
-          "세상",
           "하늘"
         ],
-        "answer": "세상",
+        "answer": "구름",
         "note": ""
       }
     },
@@ -65855,13 +65855,13 @@
         "definition": "지구 위에서 육지를 제외한 부분으로 짠물이 괴어 하나로 이어진 넓고 큰 부분. 지구 표면적의 약 70.8%를 차지하는데, 이는 육지 면적의 2.43배이다.",
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=430018&searchKeywordTo=3",
         "choices": [
+          "물건",
           "부분",
-          "생각",
           "육지",
           "지구",
           "표면적"
         ],
-        "answer": "생각",
+        "answer": "물건",
         "note": ""
       }
     },
@@ -66105,12 +66105,12 @@
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=433588&searchKeywordTo=3",
         "choices": [
           "곡식",
+          "구름",
           "나올",
-          "목소리",
           "비유적",
           "햇보리"
         ],
-        "answer": "목소리",
+        "answer": "구름",
         "note": ""
       }
     },
@@ -66356,10 +66356,10 @@
           "밭머리",
           "수박",
           "오이",
-          "정도",
-          "참외"
+          "참외",
+          "호박꽃"
         ],
-        "answer": "정도",
+        "answer": "호박꽃",
         "note": ""
       }
     },
@@ -66537,13 +66537,13 @@
         "definition": "전생에 지은 선악에 따라 현재의 행과 불행이 있고, 현세에서의 선악의 결과에 따라 내세에서 행과 불행이 있는 일.",
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=472621&searchKeywordTo=3",
         "choices": [
+          "방법",
           "선악",
-          "자연",
           "전생",
           "행과",
           "현재"
         ],
-        "answer": "자연",
+        "answer": "방법",
         "note": ""
       }
     },
@@ -66751,17 +66751,17 @@
         }
       ],
       "vocab": {
-        "headword": "깡충깡충",
-        "definition": "짧은 다리를 모으고 자꾸 힘 있게 솟구쳐 뛰는 모양. ‘강중강중’보다 세고 거센 느낌을 준다.",
-        "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=53176&searchKeywordTo=3",
+        "headword": "꽃가루",
+        "definition": "종자식물의 수술의 화분낭 속에 들어 있는 꽃의 가루. 바람, 물, 곤충 따위를 매개로 암술머리에 운반된다.",
+        "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=55403&searchKeywordTo=3",
         "choices": [
-          "느낌",
-          "다리",
-          "대상",
-          "모양",
-          "자꾸"
+          "분골쇄신",
+          "수술의",
+          "암술머리",
+          "종자식물",
+          "화분낭"
         ],
-        "answer": "대상",
+        "answer": "분골쇄신",
         "note": ""
       }
     },
@@ -66969,17 +66969,17 @@
         }
       ],
       "vocab": {
-        "headword": "깡충깡충",
-        "definition": "짧은 다리를 모으고 자꾸 힘 있게 솟구쳐 뛰는 모양. ‘강중강중’보다 세고 거센 느낌을 준다.",
-        "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=53176&searchKeywordTo=3",
+        "headword": "단추",
+        "definition": "옷 따위의 두 폭이나 두 짝을 한데 붙였다 떼었다 하는 물건. 옷고름이나 끈 대신 사용한다. 한쪽에 달아 구멍에 끼우거나 수단추를 암단추에 끼우는 형태가 있다.",
+        "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=413485&searchKeywordTo=3",
         "choices": [
-          "과정",
-          "느낌",
-          "다리",
-          "모양",
-          "자꾸"
+          "물건",
+          "바늘",
+          "수단추",
+          "암단추",
+          "옷고름"
         ],
-        "answer": "과정",
+        "answer": "바늘",
         "note": ""
       }
     },
@@ -67172,13 +67172,13 @@
         "definition": "도로나 계곡 따위를 건너질러 공중에 걸쳐 놓은 다리.",
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=36649&searchKeywordTo=3",
         "choices": [
-          "건너질러",
           "계곡",
           "공중",
-          "도로",
-          "표현"
+          "꼬리",
+          "다리",
+          "도로"
         ],
-        "answer": "표현",
+        "answer": "꼬리",
         "note": ""
       }
     },
@@ -67406,12 +67406,12 @@
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=465222&searchKeywordTo=3",
         "choices": [
           "밭머리",
+          "보통",
           "수박",
-          "언어",
           "오이",
           "참외"
         ],
-        "answer": "언어",
+        "answer": "보통",
         "note": ""
       }
     },
@@ -67639,12 +67639,12 @@
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=435980&searchKeywordTo=3",
         "choices": [
           "가로줄",
+          "겨울잠",
           "동남아시아",
           "두견과",
-          "마무리",
           "아프리카"
         ],
-        "answer": "마무리",
+        "answer": "겨울잠",
         "note": ""
       }
     },
@@ -67841,12 +67841,12 @@
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=406561&searchKeywordTo=3",
         "choices": [
           "건축물",
+          "담장",
           "도리",
-          "의지",
           "주춧돌",
           "콘크리트"
         ],
-        "answer": "의지",
+        "answer": "담장",
         "note": ""
       }
     },
@@ -68076,13 +68076,13 @@
         "definition": "오이, 참외, 수박, 호박 따위를 심은 밭을 지키기 위하여 밭머리에 지은 막.",
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=465222&searchKeywordTo=3",
         "choices": [
-          "공간",
           "밭머리",
           "수박",
           "오이",
-          "참외"
+          "참외",
+          "호박꽃"
         ],
-        "answer": "공간",
+        "answer": "호박꽃",
         "note": ""
       }
     },
@@ -68314,11 +68314,11 @@
         "choices": [
           "개구리",
           "두꺼빗과",
+          "봉숭아",
           "양서류",
-          "얼룩무늬",
-          "테두리"
+          "얼룩무늬"
         ],
-        "answer": "테두리",
+        "answer": "봉숭아",
         "note": ""
       }
     },
@@ -68512,17 +68512,17 @@
         }
       ],
       "vocab": {
-        "headword": "두근두근",
-        "definition": "몹시 놀라거나 불안하여 자꾸 가슴이 뛰는 소리. 또는 그 모양.",
-        "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=90406&searchKeywordTo=3",
+        "headword": "알쏭달쏭",
+        "definition": "여러 가지 빛깔로 된 점이나 줄이 고르지 않게 뒤섞여 무늬를 이룬 모양.",
+        "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=217133&searchKeywordTo=3",
         "choices": [
-          "가슴",
+          "겨울",
           "모양",
-          "소리",
-          "자꾸",
-          "집단"
+          "무늬",
+          "빛깔",
+          "점이"
         ],
-        "answer": "집단",
+        "answer": "겨울",
         "note": ""
       }
     },
@@ -68754,13 +68754,13 @@
         "definition": "도로나 계곡 따위를 건너질러 공중에 걸쳐 놓은 다리.",
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=36649&searchKeywordTo=3",
         "choices": [
-          "건너질러",
           "계곡",
+          "공기",
           "공중",
-          "도로",
-          "조건"
+          "다리",
+          "도로"
         ],
-        "answer": "조건",
+        "answer": "공기",
         "note": ""
       }
     },
@@ -68995,10 +68995,10 @@
           "고물",
           "다음",
           "떡메",
-          "사물",
+          "몸짓",
           "찹쌀"
         ],
-        "answer": "사물",
+        "answer": "몸짓",
         "note": ""
       }
     },
@@ -69183,12 +69183,12 @@
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=435980&searchKeywordTo=3",
         "choices": [
           "가로줄",
+          "고슴도치",
           "동남아시아",
           "두견과",
-          "목소리",
           "아프리카"
         ],
-        "answer": "목소리",
+        "answer": "고슴도치",
         "note": ""
       }
     },
@@ -69406,13 +69406,13 @@
         "definition": "광대 한 사람이 고수(鼓手)의 북장단에 맞추어 서사적(敍事的)인 이야기를 소리와 아니리로 엮어 발림을 곁들이며 구연(口演)하는 우리 고유의 민속악. 조선 숙종 말기에서 영조 초기에 걸쳐 충청도, 전라도를 중심으로 발달하여 왔으며, 지역에 따라 동편제, 서편제, 중고제로 나뉜다. 2003년에 유네스코 세계 무형유산으로 지정되었다. 우리나라 국가 무형유산이다.",
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=498825&searchKeywordTo=3",
         "choices": [
-          "마무리",
           "무형유산",
           "북장단",
           "우리나라",
-          "유네스코"
+          "유네스코",
+          "함흥차사"
         ],
-        "answer": "마무리",
+        "answer": "함흥차사",
         "note": ""
       }
     },
@@ -69630,13 +69630,13 @@
         "definition": "도둑이 도리어 매를 든다는 뜻으로, 잘못한 사람이 아무 잘못도 없는 사람을 나무람을 이르는 말.",
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=473798&searchKeywordTo=3",
         "choices": [
+          "개과천선",
           "나무람",
           "도둑",
           "사람",
-          "아무",
-          "장소"
+          "아무"
         ],
-        "answer": "장소",
+        "answer": "개과천선",
         "note": ""
       }
     },
@@ -69838,13 +69838,13 @@
         "definition": "혈육으로 볼 때 가까운 사람. 보통 부모와 자식의 관계에서 쓴다.",
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=501319&searchKeywordTo=3",
         "choices": [
+          "말씨",
           "보통",
           "부모",
           "사람",
-          "장소",
           "혈육"
         ],
-        "answer": "장소",
+        "answer": "말씨",
         "note": ""
       }
     },
@@ -70081,12 +70081,12 @@
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=408179&searchKeywordTo=3",
         "choices": [
           "고장",
-          "범위",
+          "나들이",
           "사람",
           "자기",
           "잠시"
         ],
-        "answer": "범위",
+        "answer": "나들이",
         "note": ""
       }
     },
@@ -70323,12 +70323,12 @@
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=430018&searchKeywordTo=3",
         "choices": [
           "부분",
-          "원인",
           "육지",
+          "자리",
           "지구",
           "표면적"
         ],
-        "answer": "원인",
+        "answer": "자리",
         "note": ""
       }
     },
@@ -70524,11 +70524,11 @@
         "choices": [
           "기예",
           "사람",
-          "사물",
           "역량",
+          "자신",
           "학문"
         ],
-        "answer": "사물",
+        "answer": "자신",
         "note": ""
       }
     },
@@ -70757,12 +70757,12 @@
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=469328&searchKeywordTo=3",
         "choices": [
           "마음",
+          "무렵",
           "불교",
           "원래",
-          "의견",
           "전등록"
         ],
-        "answer": "의견",
+        "answer": "무렵",
         "note": ""
       }
     },
@@ -70992,11 +70992,11 @@
         "choices": [
           "공기",
           "덩어리",
-          "마무리",
           "물방울",
-          "수분"
+          "수분",
+          "햇빛"
         ],
-        "answer": "마무리",
+        "answer": "햇빛",
         "note": ""
       }
     },
@@ -71176,13 +71176,13 @@
         "definition": "다른 산의 나쁜 돌이라도 자기 산의 옥돌을 가는 데에 쓸모가 있다는 뜻으로, 남의 하찮은 말이나 행동도 자신을 수양하는 데에 도움이 될 수 있음을 비유적으로 이르는 말. ≪시경≫ <소아(小雅)>에 나오는 말이다.",
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=497648&searchKeywordTo=3",
         "choices": [
-          "모습",
           "비유적",
           "쓸모",
           "옥돌",
-          "자기"
+          "자기",
+          "지팡이"
         ],
-        "answer": "모습",
+        "answer": "지팡이",
         "note": ""
       }
     },
@@ -71396,13 +71396,13 @@
         "definition": "어떤 사물이나 사실, 현상에 대하여 일정한 줄거리를 가지고 하는 말이나 글.",
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=469480&searchKeywordTo=3",
         "choices": [
-          "모습",
           "사물",
           "사실",
+          "사회",
           "줄거리",
           "현상"
         ],
-        "answer": "모습",
+        "answer": "사회",
         "note": ""
       }
     },
@@ -71617,12 +71617,12 @@
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=413968&searchKeywordTo=3",
         "choices": [
           "기둥",
-          "기분",
+          "기초",
           "들보",
           "사이",
           "하중"
         ],
-        "answer": "기분",
+        "answer": "기초",
         "note": ""
       }
     },
@@ -71811,13 +71811,13 @@
         "definition": "포도과의 낙엽 활엽 덩굴나무. 줄기에 덩굴손이 있어 담이나 나무에 달라붙어 올라가며 심장 모양의 잎은 끝이 세 쪽으로 갈라지고 톱니가 있다. 6~7월에 황록색 꽃이 잎겨드랑이에서 취산(聚繖) 화서로 피고 열매는 장과(漿果)로 가을에 자주색으로 익는다. 흔히 담장이나 벽 밑에 심는데 한국, 일본, 대만 등지에 분포한다.",
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=77484&searchKeywordTo=3",
         "choices": [
+          "골짜기",
           "덩굴나무",
           "덩굴손",
-          "울타리",
           "잎겨드랑이",
           "황록색"
         ],
-        "answer": "울타리",
+        "answer": "골짜기",
         "note": ""
       }
     },
@@ -72041,12 +72041,12 @@
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=67005&searchKeywordTo=3",
         "choices": [
           "가사",
+          "감정",
           "곡조",
           "목소리",
-          "언어",
           "음악"
         ],
-        "answer": "언어",
+        "answer": "감정",
         "note": ""
       }
     },
@@ -72269,13 +72269,13 @@
         "definition": "음식이나 물건 따위를 담는 기구를 통틀어 이르는 말. 세는 단위는 개, 벌, 죽 따위가 있다.",
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=400597&searchKeywordTo=3",
         "choices": [
+          "곡식",
           "기구",
-          "능력",
           "단위",
           "물건",
           "음식"
         ],
-        "answer": "능력",
+        "answer": "곡식",
         "note": ""
       }
     },
@@ -72464,10 +72464,10 @@
           "소리",
           "입김",
           "입술",
-          "처음",
+          "풀피리",
           "혀끝"
         ],
-        "answer": "처음",
+        "answer": "풀피리",
         "note": ""
       }
     },
@@ -72688,12 +72688,12 @@
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=470610&searchKeywordTo=3",
         "choices": [
           "곡식",
+          "기구",
           "꽃대",
-          "모양",
           "보리",
           "열매"
         ],
-        "answer": "모양",
+        "answer": "기구",
         "note": ""
       }
     },
@@ -72913,13 +72913,13 @@
         "definition": "도로나 계곡 따위를 건너질러 공중에 걸쳐 놓은 다리.",
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=36649&searchKeywordTo=3",
         "choices": [
-          "건너질러",
           "계곡",
           "공중",
-          "관계",
-          "도로"
+          "다리",
+          "도로",
+          "몸통"
         ],
-        "answer": "관계",
+        "answer": "몸통",
         "note": ""
       }
     },
@@ -73110,13 +73110,13 @@
         "definition": "다른 산의 나쁜 돌이라도 자기 산의 옥돌을 가는 데에 쓸모가 있다는 뜻으로, 남의 하찮은 말이나 행동도 자신을 수양하는 데에 도움이 될 수 있음을 비유적으로 이르는 말. ≪시경≫ <소아(小雅)>에 나오는 말이다.",
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=497648&searchKeywordTo=3",
         "choices": [
-          "마음",
+          "겨울잠",
           "비유적",
           "쓸모",
           "옥돌",
           "자기"
         ],
-        "answer": "마음",
+        "answer": "겨울잠",
         "note": ""
       }
     },
@@ -73341,13 +73341,13 @@
         "definition": "의견이나 일의 성질, 형편, 상태 따위가 어떻게 되어 있든.",
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=453114&searchKeywordTo=3",
         "choices": [
+          "모습",
           "상태",
           "성질",
           "의견",
-          "자리",
           "형편"
         ],
-        "answer": "자리",
+        "answer": "모습",
         "note": ""
       }
     },
@@ -73572,13 +73572,13 @@
         "definition": "의견이나 일의 성질, 형편, 상태 따위가 어떻게 되어 있든.",
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=453114&searchKeywordTo=3",
         "choices": [
+          "기분",
           "상태",
           "성질",
-          "수준",
           "의견",
           "형편"
         ],
-        "answer": "수준",
+        "answer": "기분",
         "note": ""
       }
     },
@@ -73761,10 +73761,10 @@
           "가운데",
           "가장",
           "구성원",
-          "사정",
+          "여름",
           "집단"
         ],
-        "answer": "사정",
+        "answer": "여름",
         "note": ""
       }
     },
@@ -73978,13 +73978,13 @@
         "definition": "다른 산의 나쁜 돌이라도 자기 산의 옥돌을 가는 데에 쓸모가 있다는 뜻으로, 남의 하찮은 말이나 행동도 자신을 수양하는 데에 도움이 될 수 있음을 비유적으로 이르는 말. ≪시경≫ <소아(小雅)>에 나오는 말이다.",
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=497648&searchKeywordTo=3",
         "choices": [
-          "모습",
+          "바늘",
           "비유적",
           "쓸모",
           "옥돌",
           "자기"
         ],
-        "answer": "모습",
+        "answer": "바늘",
         "note": ""
       }
     },
@@ -74201,10 +74201,10 @@
           "가운데",
           "가장",
           "구성원",
-          "까닭",
+          "여름",
           "집단"
         ],
-        "answer": "까닭",
+        "answer": "여름",
         "note": ""
       }
     },
@@ -74416,13 +74416,13 @@
         "definition": "줄기나 가지가 목질로 된 여러해살이 식물.",
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=404765&searchKeywordTo=3",
         "choices": [
+          "낙엽",
           "목질",
           "식물",
           "여러해살이",
-          "줄기",
-          "질서"
+          "줄기"
         ],
-        "answer": "질서",
+        "answer": "낙엽",
         "note": ""
       }
     },
@@ -74668,13 +74668,13 @@
         "definition": "아이들이 얼음판이나 눈 위에서 미끄럼을 타고 노는 기구. 좌우에 가로로 철사를 박은 나무나 쇠붙이를 대고 그 위에 세로로 널빤지를 붙여 만든다.",
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=454524&searchKeywordTo=3",
         "choices": [
+          "껍데기",
           "널빤지",
           "미끄럼",
           "쇠붙이",
-          "얼음판",
-          "테두리"
+          "얼음판"
         ],
-        "answer": "테두리",
+        "answer": "껍데기",
         "note": ""
       }
     },
@@ -74921,12 +74921,12 @@
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=413968&searchKeywordTo=3",
         "choices": [
           "기둥",
+          "기초",
           "들보",
           "사이",
-          "처지",
           "하중"
         ],
-        "answer": "처지",
+        "answer": "기초",
         "note": ""
       }
     },
@@ -75111,13 +75111,13 @@
         "definition": "겨울이 되면 동물이 활동을 중단하고 땅속 따위에서 겨울을 보내는 일. 박쥐, 고슴도치, 다람쥐 따위의 포유류에서 볼 수 있으나 넓은 의미로는 곤충, 개구리, 뱀 따위의 변온 동물의 월동도 포함한다.",
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=16868&searchKeywordTo=3",
         "choices": [
-          "가장자리",
           "개구리",
           "고슴도치",
           "다람쥐",
+          "두꺼비",
           "포유류"
         ],
-        "answer": "가장자리",
+        "answer": "두꺼비",
         "note": ""
       }
     },
@@ -75332,17 +75332,17 @@
         }
       ],
       "vocab": {
-        "headword": "소곤소곤",
-        "definition": "남이 알아듣지 못하도록 작은 목소리로 자꾸 가만가만 이야기하는 소리. 또는 그 모양.",
-        "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=185330&searchKeywordTo=3",
+        "headword": "송골송골",
+        "definition": "땀이나 소름, 물방울 따위가 살갗이나 표면에 잘게 많이 돋아나 있는 모양.",
+        "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=191630&searchKeywordTo=3",
         "choices": [
-          "남이",
-          "목소리",
-          "소리",
-          "자꾸",
-          "현상"
+          "모양",
+          "살갗",
+          "서리",
+          "소름",
+          "표면"
         ],
-        "answer": "현상",
+        "answer": "서리",
         "note": ""
       }
     },
@@ -75561,13 +75561,13 @@
         "definition": "석유를 담아 불을 켜는 데에 쓰는 그릇. 사기나 유리 또는 양철 따위로 작은 병 모양으로 만드는데, 아래에는 석유를 담을 수 있도록 둥글게 하고 위 뚜껑에는 심지를 해 박아 불을 켤 수 있도록 작은 구멍을 낸다.",
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=508867&searchKeywordTo=3",
         "choices": [
-          "가치",
+          "거울",
           "그릇",
           "사기",
           "석유",
           "유리"
         ],
-        "answer": "가치",
+        "answer": "거울",
         "note": ""
       }
     },
@@ -75769,12 +75769,12 @@
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=508867&searchKeywordTo=3",
         "choices": [
           "그릇",
-          "문자",
+          "도구",
           "사기",
           "석유",
           "유리"
         ],
-        "answer": "문자",
+        "answer": "도구",
         "note": ""
       }
     },
@@ -76010,12 +76010,12 @@
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=475154&searchKeywordTo=3",
         "choices": [
           "가죽",
+          "막기",
           "물건",
-          "언어",
           "추위",
           "털실"
         ],
-        "answer": "언어",
+        "answer": "막기",
         "note": ""
       }
     },
@@ -76250,13 +76250,13 @@
         "definition": "겨울이 되면 동물이 활동을 중단하고 땅속 따위에서 겨울을 보내는 일. 박쥐, 고슴도치, 다람쥐 따위의 포유류에서 볼 수 있으나 넓은 의미로는 곤충, 개구리, 뱀 따위의 변온 동물의 월동도 포함한다.",
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=16868&searchKeywordTo=3",
         "choices": [
-          "가장자리",
           "개구리",
           "고슴도치",
           "다람쥐",
+          "두꺼비",
           "포유류"
         ],
-        "answer": "가장자리",
+        "answer": "두꺼비",
         "note": ""
       }
     },
@@ -76453,13 +76453,13 @@
         "definition": "불편한 섶에 몸을 눕히고 쓸개를 맛본다는 뜻으로, 원수를 갚거나 마음먹은 일을 이루기 위하여 온갖 어려움과 괴로움을 참고 견딤을 비유적으로 이르는 말. ≪사기≫의 <월세가(越世家)>와 ≪십팔사략≫ 등에 나오는 이야기로, 중국 춘추 시대 오나라의 왕 부차(夫差)가 아버지의 원수를 갚기 위하여 장작더미 위에서 잠을 자며 월나라의 왕 구천(句踐)에게 복수할 것을 맹세하였고, 그에게 패배한 월나라의 왕 구천이 쓸개를 핥으면서 복수를 다짐한 데서 유래한다.",
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=247049&searchKeywordTo=3",
         "choices": [
-          "가장자리",
           "괴로움",
+          "산전수전",
           "십팔사략",
           "어려움",
           "장작더미"
         ],
-        "answer": "가장자리",
+        "answer": "산전수전",
         "note": ""
       }
     },
@@ -76692,11 +76692,11 @@
         "choices": [
           "상태",
           "성질",
+          "시간",
           "의견",
-          "자리",
           "형편"
         ],
-        "answer": "자리",
+        "answer": "시간",
         "note": ""
       }
     },
@@ -76927,13 +76927,13 @@
         "definition": "의견이나 일의 성질, 형편, 상태 따위가 어떻게 되어 있든.",
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=453114&searchKeywordTo=3",
         "choices": [
-          "결과",
           "상태",
           "성질",
+          "수준",
           "의견",
           "형편"
         ],
-        "answer": "결과",
+        "answer": "수준",
         "note": ""
       }
     },
@@ -77123,12 +77123,12 @@
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=435980&searchKeywordTo=3",
         "choices": [
           "가로줄",
+          "겨울잠",
           "동남아시아",
           "두견과",
-          "마무리",
           "아프리카"
         ],
-        "answer": "마무리",
+        "answer": "겨울잠",
         "note": ""
       }
     },
@@ -77351,13 +77351,13 @@
         "definition": "솜 모양으로 만든 사탕의 하나. 설탕을 불에 녹인 후 빙빙 돌아가는 기계의 작은 구멍으로 밀어 내면 바깥 공기에 닿아서 섬유 모양으로 굳어지는데, 이것을 막대기에 감아 솜 모양으로 만든다.",
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=195331&searchKeywordTo=3",
         "choices": [
-          "눈길",
           "막대기",
           "모양",
+          "물레",
           "사탕",
           "설탕"
         ],
-        "answer": "눈길",
+        "answer": "물레",
         "note": ""
       }
     },
@@ -77580,13 +77580,13 @@
         "definition": "심부름을 가서 오지 아니하거나 늦게 온 사람을 이르는 말. 조선 태조 이성계가 왕위를 물려주고 함흥에 있을 때에, 태종이 보낸 차사를 혹은 죽이고 혹은 잡아 가두어 돌려보내지 아니하였던 데서 유래한다.",
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=502562&searchKeywordTo=3",
         "choices": [
-          "계절",
           "사람",
           "심부름",
           "이성계",
+          "이야기",
           "조선"
         ],
-        "answer": "계절",
+        "answer": "이야기",
         "note": ""
       }
     },
@@ -77780,11 +77780,11 @@
         "choices": [
           "꾸미기",
           "나무틀",
-          "내용",
           "바람",
+          "장난감",
           "직사각형"
         ],
-        "answer": "내용",
+        "answer": "장난감",
         "note": ""
       }
     },
@@ -78011,12 +78011,12 @@
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=435980&searchKeywordTo=3",
         "choices": [
           "가로줄",
+          "고슴도치",
           "동남아시아",
           "두견과",
-          "아프리카",
-          "언저리"
+          "아프리카"
         ],
-        "answer": "언저리",
+        "answer": "고슴도치",
         "note": ""
       }
     },
@@ -78244,11 +78244,11 @@
         "choices": [
           "감나뭇과",
           "과실나무",
+          "담쟁이",
           "붉은색",
-          "주황색",
-          "테두리"
+          "주황색"
         ],
-        "answer": "테두리",
+        "answer": "담쟁이",
         "note": ""
       }
     },
@@ -78446,17 +78446,17 @@
         }
       ],
       "vocab": {
-        "headword": "깡충깡충",
-        "definition": "짧은 다리를 모으고 자꾸 힘 있게 솟구쳐 뛰는 모양. ‘강중강중’보다 세고 거센 느낌을 준다.",
-        "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=53176&searchKeywordTo=3",
+        "headword": "개똥참외",
+        "definition": "길가나 들 같은 곳에 저절로 생겨난 참외. 참외보다 작고 맛이 없어 보통 먹지 않는다.",
+        "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=388849&searchKeywordTo=3",
         "choices": [
-          "느낌",
-          "다리",
-          "모양",
-          "의지",
-          "자꾸"
+          "길가",
+          "보통",
+          "산이",
+          "저절",
+          "참외"
         ],
-        "answer": "의지",
+        "answer": "산이",
         "note": ""
       }
     },
@@ -78688,17 +78688,17 @@
         }
       ],
       "vocab": {
-        "headword": "깡충깡충",
-        "definition": "짧은 다리를 모으고 자꾸 힘 있게 솟구쳐 뛰는 모양. ‘강중강중’보다 세고 거센 느낌을 준다.",
-        "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=53176&searchKeywordTo=3",
+        "headword": "아무튼",
+        "definition": "의견이나 일의 성질, 형편, 상태 따위가 어떻게 되어 있든.",
+        "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=453114&searchKeywordTo=3",
         "choices": [
-          "느낌",
-          "다리",
-          "모양",
-          "용기",
-          "자꾸"
+          "상태",
+          "성질",
+          "순서",
+          "의견",
+          "형편"
         ],
-        "answer": "용기",
+        "answer": "순서",
         "note": ""
       }
     },
@@ -78930,17 +78930,17 @@
         }
       ],
       "vocab": {
-        "headword": "깡충깡충",
-        "definition": "짧은 다리를 모으고 자꾸 힘 있게 솟구쳐 뛰는 모양. ‘강중강중’보다 세고 거센 느낌을 준다.",
-        "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=53176&searchKeywordTo=3",
+        "headword": "아무튼",
+        "definition": "의견이나 일의 성질, 형편, 상태 따위가 어떻게 되어 있든.",
+        "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=453114&searchKeywordTo=3",
         "choices": [
-          "느낌",
-          "다리",
-          "모양",
-          "용기",
-          "자꾸"
+          "상태",
+          "성질",
+          "순서",
+          "의견",
+          "형편"
         ],
-        "answer": "용기",
+        "answer": "순서",
         "note": ""
       }
     },
@@ -79147,11 +79147,11 @@
         "choices": [
           "거미줄",
           "곤충",
+          "굼벵이",
           "그물주머니",
-          "매미",
-          "재주"
+          "매미"
         ],
-        "answer": "재주",
+        "answer": "굼벵이",
         "note": ""
       }
     },
@@ -79390,13 +79390,13 @@
         "definition": "벼, 보리 따위 곡식에서, 꽃이 피고 꽃대의 끝에 열매가 더부룩하게 많이 열리는 부분.",
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=470610&searchKeywordTo=3",
         "choices": [
+          "가장",
           "곡식",
           "꽃대",
-          "능력",
           "보리",
           "열매"
         ],
-        "answer": "능력",
+        "answer": "가장",
         "note": ""
       }
     },
@@ -79636,12 +79636,12 @@
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=401953&searchKeywordTo=3",
         "choices": [
           "고향",
+          "기술",
           "비단옷",
           "비유적",
-          "성격",
           "출세"
         ],
-        "answer": "성격",
+        "answer": "기술",
         "note": ""
       }
     },
@@ -79842,10 +79842,10 @@
           "보통",
           "부모",
           "사람",
-          "상태",
+          "의지",
           "혈육"
         ],
-        "answer": "상태",
+        "answer": "의지",
         "note": ""
       }
     },
@@ -80080,10 +80080,10 @@
           "가로줄",
           "동남아시아",
           "두견과",
-          "마무리",
-          "아프리카"
+          "아프리카",
+          "호랑이"
         ],
-        "answer": "마무리",
+        "answer": "호랑이",
         "note": ""
       }
     },
@@ -80317,11 +80317,11 @@
         "choices": [
           "명주",
           "무명",
-          "바탕",
+          "빨래",
           "삼베",
           "피륙"
         ],
-        "answer": "바탕",
+        "answer": "빨래",
         "note": ""
       }
     },
@@ -80533,13 +80533,13 @@
         "definition": "지구 위에서 육지를 제외한 부분으로 짠물이 괴어 하나로 이어진 넓고 큰 부분. 지구 표면적의 약 70.8%를 차지하는데, 이는 육지 면적의 2.43배이다.",
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=430018&searchKeywordTo=3",
         "choices": [
-          "모임",
           "부분",
+          "생각",
           "육지",
           "지구",
           "표면적"
         ],
-        "answer": "모임",
+        "answer": "생각",
         "note": ""
       }
     },
@@ -80781,17 +80781,17 @@
         }
       ],
       "vocab": {
-        "headword": "산울림",
-        "definition": "땅속의 변화로 산이 울리는 일. 또는 그런 소리.",
-        "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=440153&searchKeywordTo=3",
+        "headword": "미꾸라지",
+        "definition": "미꾸릿과의 민물고기. 몸의 길이는 10~20cm이고 등은 푸른빛을 띤 검은색이며, 배는 흰색이고 검은 점이 많다. 몸은 가늘고 길며 몹시 미끄럽고 수염이 길다. 논, 개천, 못 따위의 흙 속에 사는데 가끔 수면에 떠올라 공기 호흡을 한다. 한국, 대만, 중국 등지에 분포한다.",
+        "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=126299&searchKeywordTo=3",
         "choices": [
-          "동작",
-          "땅속",
-          "변화",
-          "소리",
-          "울리"
+          "길이",
+          "미꾸릿과",
+          "민물고기",
+          "푸른빛",
+          "하품"
         ],
-        "answer": "동작",
+        "answer": "하품",
         "note": ""
       }
     },
@@ -81037,13 +81037,13 @@
         "definition": "전(煎)의 하나. 녹두를 물에 불려 껍질을 벗긴 후 맷돌에 갈아 나물, 쇠고기나 돼지고기 따위를 넣고 번철이나 프라이팬 따위에 부쳐 만든다.",
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=162657&searchKeywordTo=3",
         "choices": [
+          "그늘",
           "녹두",
           "돼지고기",
           "쇠고기",
-          "프라이팬",
-          "형편"
+          "프라이팬"
         ],
-        "answer": "형편",
+        "answer": "그늘",
         "note": ""
       }
     },
@@ -81244,12 +81244,12 @@
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=413968&searchKeywordTo=3",
         "choices": [
           "기둥",
+          "기초",
           "들보",
           "사이",
-          "수준",
           "하중"
         ],
-        "answer": "수준",
+        "answer": "기초",
         "note": ""
       }
     },
@@ -81483,13 +81483,13 @@
         "definition": "둥글고 짧은 나무의 한쪽 끝을 뾰족하게 깎아서 쇠구슬 따위의 심을 박아 만든 아이들의 장난감. 주로 채로 치거나 끈을 몸통에 감았다가 끈을 잡아당겨 돌린다.",
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=499194&searchKeywordTo=3",
         "choices": [
-          "기억",
+          "굼벵이",
           "나무",
           "쇠구슬",
           "장난감",
           "한쪽"
         ],
-        "answer": "기억",
+        "answer": "굼벵이",
         "note": ""
       }
     },
@@ -81725,11 +81725,11 @@
         "choices": [
           "길가",
           "보통",
-          "성질",
+          "양지",
           "저절",
           "참외"
         ],
-        "answer": "성질",
+        "answer": "양지",
         "note": ""
       }
     },
@@ -81910,10 +81910,10 @@
           "모양",
           "밀가루",
           "반죽",
-          "얼굴",
+          "음식",
           "팥소"
         ],
-        "answer": "얼굴",
+        "answer": "음식",
         "note": ""
       }
     },
@@ -82125,13 +82125,13 @@
         "definition": "일정한 시설을 갖추어 놓고 음식을 만들고 설거지를 하는 등 식사에 관련된 일을 하는 곳.",
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=159783&searchKeywordTo=3",
         "choices": [
-          "감정",
           "설거지",
           "시설",
           "식사",
+          "우물",
           "음식"
         ],
-        "answer": "감정",
+        "answer": "우물",
         "note": ""
       }
     },
@@ -82344,12 +82344,12 @@
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=250791&searchKeywordTo=3",
         "choices": [
           "경계",
-          "공간",
           "나무",
+          "단추",
           "대신",
           "풀이"
         ],
-        "answer": "공간",
+        "answer": "단추",
         "note": ""
       }
     },
@@ -82552,11 +82552,11 @@
         "choices": [
           "사람",
           "심부름",
+          "엽전",
           "이성계",
-          "조선",
-          "처지"
+          "조선"
         ],
-        "answer": "처지",
+        "answer": "엽전",
         "note": ""
       }
     },
@@ -82792,12 +82792,12 @@
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=435980&searchKeywordTo=3",
         "choices": [
           "가로줄",
+          "겨울잠",
           "동남아시아",
           "두견과",
-          "마무리",
           "아프리카"
         ],
-        "answer": "마무리",
+        "answer": "겨울잠",
         "note": ""
       }
     },
@@ -83222,10 +83222,10 @@
           "맑은장국",
           "미역국",
           "밀가루",
-          "시기",
+          "붕어빵",
           "크기"
         ],
-        "answer": "시기",
+        "answer": "붕어빵",
         "note": ""
       }
     },
@@ -83441,12 +83441,12 @@
         "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=435980&searchKeywordTo=3",
         "choices": [
           "가로줄",
+          "고슴도치",
           "동남아시아",
           "두견과",
-          "실마리",
           "아프리카"
         ],
-        "answer": "실마리",
+        "answer": "고슴도치",
         "note": ""
       }
     },
@@ -83664,10 +83664,10 @@
           "가운데",
           "가을",
           "계절",
-          "원인",
+          "낙엽",
           "절기"
         ],
-        "answer": "원인",
+        "answer": "낙엽",
         "note": ""
       }
     },
