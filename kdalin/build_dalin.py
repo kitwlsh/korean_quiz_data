@@ -89,7 +89,7 @@ VOCAB_ONE_CHAR_NOUNS = frozenset('물말돌산점일천길집땅몸눈손발등�
 # 동사 활용형인데 사전에 같은 꼴 명사가 있는 것(떡을 «치기» · «변치» 않는 · «보이»는)
 VOCAB_NOT_NOUN = frozenset(['변치', '치기', '보이', '쓰기', '받기', '생기', '하기', '되기', '말이',
                             # 2026-12-07 전체 재생성에서 본 것 — 부사·활용형·명사+조사
-                            '자꾸', '한데', '울리', '말리', '쌍이', '남이', '건너질러'])
+                            '자꾸', '한데', '울리', '말리', '쌍이', '남이', '건너질러', '저절'])
 
 
 def spacing_of(text):
@@ -157,7 +157,8 @@ def definition_nouns(key, cache, text):
             if c == raw and len(raw) == 2 and raw[-1] in '와의에를을는은로도만':
                 continue
             # 🔴 「물이」「돌이」 — 한 글자 명사+이/가. 「풀이」「길이」 같은 진짜 명사도 빠지지만 정밀도가 먼저다
-            if c == raw and len(raw) == 2 and raw[1] in '이가' and raw[0] in VOCAB_ONE_CHAR_NOUNS:
+            # (조사를 뗀 꼴에도 — 「산이나」 → 「산이」)
+            if len(c) == 2 and c[1] in '이가' and c[0] in VOCAB_ONE_CHAR_NOUNS:
                 continue
             if c in VOCAB_NOT_NOUN:
                 continue
@@ -214,6 +215,7 @@ def near_answers(key, cache, headword, definition):
     if not mine:
         return []
     heads = {w for w, _ in rows}
+    idiom = len(headword) == 4 and (cache['word'].get(headword) or {}).get('type') == '한자어'
     score = {}
     for word, nouns in rows:
         if word == headword:
@@ -230,6 +232,9 @@ def near_answers(key, cache, headword, definition):
             # 🔴 표제어 풀(사람이 고른 낱말)이 아니면 뜻풀이 «두 곳 이상»에 나온 명사만 —
             #    한 번만 나온 말은 「올린」「두기」「가배」 같은 드문 꼴이 섞인다(2026-12-07 실측)
             if n not in heads and df.get(n, 0) < 2:
+                continue
+            # 🔴 사자성어는 사자성어 표제어에만 — 「김치 → 횡설수설」은 혼자 튄다
+            if len(n) == 4 and (cache['word'].get(n) or {}).get('type') == '한자어' and not idiom:
                 continue
             score[n] = score.get(n, 0) + shared
     # 🔑 표제어 풀의 낱말을 먼저(절구 → 맷돌), 그다음 명사
