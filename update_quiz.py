@@ -326,7 +326,10 @@ except Exception as e:
 # ---------------------------------------------------------------------------
 def next_unique_id(file_name):
     base = id_base.get(file_name, 50001)
-    candidate = base
+    # 🔴 2026-12-07 빈 번호를 채우지 않는다 — 문항을 지운 자리(오답·비속어 정리)를 새 문항이 물려받으면
+    #    앱에 남은 그 id의 기록(푼 문항 등)이 엉뚱한 문항에 붙는다. 그 파일 구간의 «최댓값 다음»부터.
+    in_range = [i for i in used_ids if base <= i < base + 9999]
+    candidate = max(in_range) + 1 if in_range else base
     while candidate in used_ids:
         candidate += 1
     used_ids.add(candidate)
