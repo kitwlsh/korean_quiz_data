@@ -14,6 +14,7 @@
    ② 모든 뜻은 `view.do`로만 받을 수 있고 **`view.do`는 XML만** 된다
    ③ **관용구·속담은 검색이 안 되고** 표제어 상세의 `relation_info`에 있다
 """
+import http.client
 import io
 import json
 import os
@@ -73,7 +74,8 @@ def _get(url, params, timeout=20, retries=3):
             with urllib.request.urlopen(url + '?' + urllib.parse.urlencode(params),
                                         timeout=timeout) as resp:
                 return resp.read().decode('utf-8')
-        except (urllib.error.URLError, TimeoutError) as e:  # noqa: PERF203
+        # 🔑 2026-12-04 — 응답이 중간에 끊기는 일(IncompleteRead)도 실재한다 → 같이 다시 시도
+        except (urllib.error.URLError, TimeoutError, http.client.HTTPException, ConnectionError) as e:  # noqa: PERF203
             last = e
             time.sleep(1.5 * (attempt + 1))
     raise NiklError('요청 실패: %s' % last)

@@ -1,3 +1,4 @@
+import quiz_quality
 import os
 import re
 import json
@@ -271,6 +272,11 @@ prompt = f"""
 - answer(정답) 항목은 객관식일 경우 options에 있는 글자와 띄어쓰기 하나까지 완벽하게 일치해야 합니다.
 - 절대 answer(정답) 항목이나 options(보기) 항목에 한자(漢字)나 괄호()를 넣지 마세요. 오직 순수 한글로만 작성하세요.
 - explanation(해설)에는 왜 정답인지 상세히 적어주세요.
+- 🔴 오답 보기 3개의 «수준»이 가장 중요합니다(2026-12-04 보기 수준 규칙). 정답을 모르는 사람에게는 4개 모두 그럴듯해야 합니다.
+  · 오답은 정답과 «같은 종류»로: 사자성어면 사자성어, 순우리말이면 실제 순우리말, 조선의 왕이면 조선의 다른 왕, 수도면 그 나라의 큰 도시나 이웃 나라 수도, 신조어면 실제로 쓰이는 다른 신조어.
+  · 장난스러운 보기, 지어낸 말, 사전에 없는 말, 전혀 다른 분야의 보기, 혼자 길이나 꼴이 튀는 보기는 쓰지 마세요.
+  · 맞춤법 문제의 틀린 보기는 «사람들이 실제로 자주 틀리는 표기»로 만드세요(아무도 쓰지 않는 오타 금지). 틀린 보기가 사실은 맞는 표기가 아닌지 꼭 확인하세요.
+  · 오답이 정답과 같은 뜻이거나(동의어·다른 이름·함께 맞는 답) 정답이 둘이 되는 문제는 절대 만들지 마세요.
 - semanticHint(의미적 힌트)에는 정답을 유추할 수 있는 재미있는 힌트를 적어주세요.
 - id 값은 0으로 두세요. (저장 시 프로그램이 전역 유니크 ID를 자동 부여합니다.)
 - '갓생', '오운완', '자만추', '킹받네' 같은 흔한 신조어나, 각국 수도(파리·로마 등)·대기 중 가장 많은 기체 같이 누구나 아는 뻔한 사실의 '반복 출제'는 피하고, 새롭고 다양한 정답이 나오도록 출제하세요.
@@ -345,6 +351,11 @@ for question in new_questions:
         opts = question.get("options")
         if not isinstance(opts, list) or len(opts) != 4:
             print(f"  ↪ 보기 4개 아님 건너뜀: {str(question.get('question', ''))[:30]}...")
+            continue
+        # 🔑 2026-12-04 «보기 수준» 자동 검사 — 꼴만 봐도 답이 보이는 문항은 받지 않는다(quiz_quality.py)
+        hard = [why for lv, why in quiz_quality.check(question.get("question"), opts, question.get("answer")) if lv == "hard"]
+        if hard:
+            print(f"  ↪ 보기 수준 검사 건너뜀({hard[0]}): {str(question.get('question', ''))[:30]}...")
             continue
     elif q_type == "SUBJECTIVE":
         question["type"] = "SUBJECTIVE"

@@ -13,6 +13,7 @@
 사용:
   NIKL_API_KEY=... python kdalin/build_dalin.py
 """
+import hashlib
 import io
 import json
 import os
@@ -23,6 +24,7 @@ import time
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
 import confusables  # noqa: E402
+import lexicon  # noqa: E402
 import nikl  # noqa: E402
 import passage_source  # noqa: E402
 import robot_state  # noqa: E402
@@ -56,10 +58,20 @@ KEEP_ITEMS = 900
 #    Gemini 한도가 짜서(기존 로봇 실측) 욕심내지 않는다.
 NEW_PASSAGES_PER_RUN = 2
 
-# ③ 어휘력 — 정답(뜻풀이에 «없는» 낱말) 후보
-VOCAB_DISTRACTORS = [
-    '고드름', '수레바퀴', '종이배', '쇠망치', '거미줄', '무쇠솥', '연필심', '장작불',
-    '물레방아', '대나무', '보름달', '꽹과리',
+# ③ 어휘력 — 정답(뜻풀이에 «없는» 낱말)의 둘째 후보: 사전 뜻풀이에 흔히 나오는 명사.
+# 🔑 첫째 후보는 같은 표제어의 «다른 뜻풀이» 속 명사다(build_vocab). 둘 다 «뜻풀이에 나올 법한» 말이라
+#    뜻을 알아야 가려진다. 🔴 2026-12-04 전에는 고드름·쇠망치 같은 사물 12개였다 — 늘 혼자 튀었다.
+VOCAB_COMMON = [
+    '상태', '정도', '모양', '행동', '생각', '성질', '태도', '느낌', '기운', '현상',
+    '방법', '과정', '결과', '형편', '처지', '범위', '수준', '시간', '장소', '물건',
+    '소리', '기분', '사정', '차례', '무렵', '부분', '바탕', '근거', '까닭', '의견',
+    '관계', '능력', '가치', '목적', '상황', '모습', '마음', '감정', '형태', '방향',
+    '대상', '내용', '의미', '사실', '사물', '동작', '말씨', '버릇', '성격', '처음',
+    '자리', '무리', '사이', '사회', '자연', '세상', '생활', '경험', '기억', '의지',
+    '노력', '재주', '솜씨', '기술', '지식', '이치', '도리', '정성', '용기', '걱정',
+    '모임', '집단', '규칙', '질서', '조건', '원인', '이유', '기준', '단계', '순서',
+    '물체', '공간', '시기', '계절', '날씨', '바람', '언어', '문자', '표현', '대답',
+    '몸짓', '얼굴', '눈길', '목소리', '마무리', '테두리', '울타리', '실마리', '언저리', '가장자리',
 ]
 VOCAB_STOPWORDS = {
     '이나', '또는', '있는', '하는', '되는', '따위', '그것', '이것', '저것',
@@ -68,7 +80,13 @@ VOCAB_STOPWORDS = {
 VOCAB_PARTICLES = ('으로서', '으로써', '에서의', '에게서', '으로', '이나', '에서', '에게',
                    '에는', '와의', '과의', '의', '를', '을', '이', '가', '은', '는',
                    '에', '와', '과', '로', '도', '만', '나')
+VOCAB_VERBAL_ENDINGS = ('고', '며', '서', '게', '지', '다', '면', '니', '여', '어', '아',
+                        '은', '는', '을', '던', '된', '한', '할', '될', '운', '울', '인', '일', '든')
 VOCAB_BAD_SUFFIXES = ('도록', '하게', '하여', '으며', '면서', '지만', '거나', '어서')
+# 「물이」「말이」 = 한 글자 명사 + 이/가 (사전에 우연히 같은 꼴 표제어가 있어 명사로 통과했다)
+VOCAB_ONE_CHAR_NOUNS = frozenset('물말돌산점일천길집땅몸눈손발등배코귀입뼈피살털꽃잎풀해달별불빛소개새쥐차옷밥떡술돈힘뜻때곳것수줄알씨쌀콩벼실끈칼활책글값')
+# 동사 활용형인데 사전에 같은 꼴 명사가 있는 것(떡을 «치기» · «변치» 않는 · «보이»는)
+VOCAB_NOT_NOUN = frozenset(['변치', '치기', '보이', '쓰기', '받기', '생기', '하기', '되기', '말이'])
 
 
 def spacing_of(text):
@@ -112,49 +130,92 @@ def make_initial_spacing(answer_text, wrong_count, rng):
     return [(not v) if i in flipped else v for i, v in enumerate(answer)]
 
 
-def build_vocab(key, headword, distractor_from=0):
-    """③ 어휘력 — 뜻풀이에 «있는» 낱말 4개 + «없는» 낱말 1개. 못 만들면 None."""
+def definition_nouns(key, cache, text):
+    """뜻풀이 속 **명사**만, 나온 순서대로. 🔑 사전에 «명사»로 실린 꼴만 쓴다(`lexicon.is_noun`).
+
+    🔴 2026-12-04 전에는 글자 조각을 그대로 보기로 썼다 — 「못하고」「처지거」「하여야」「사용된다」.
+       그 사이에 멀쩡한 명사(정답) 하나가 섞이니 **보기 꼴만 보고 답이 보였다.**
+    """
     import re
-    got = nikl.definition_of(key, headword)
+    out = []
+    for raw in re.findall(r'[가-힣]{2,}', text):
+        if raw.endswith(VOCAB_BAD_SUFFIXES) or raw in VOCAB_STOPWORDS:
+            continue
+        cands = [raw] + [raw[: -len(s)] for s in VOCAB_PARTICLES
+                         if raw.endswith(s) and len(raw) - len(s) >= 2]
+        for c in cands:
+            if c in VOCAB_STOPWORDS or c in out or len(c) > 5:
+                continue
+            # 🔴 조사를 안 뗀 꼴이 용언 어미로 끝나면 명사로 보지 않는다 —
+            #    「하고」「하며」도 사전엔 명사 표제어가 있다(何故 등). 정밀도가 먼저다.
+            if c == raw and raw.endswith(VOCAB_VERBAL_ENDINGS):
+                continue
+            # 🔴 「수와」「외의」 — 한 글자 명사+조사인데 사전에 같은 꼴의 드문 한자어가 있다
+            if c == raw and len(raw) == 2 and raw[-1] in '와의에를을는은로도만':
+                continue
+            # 🔴 「물이」「돌이」 — 한 글자 명사+이/가. 「풀이」「길이」 같은 진짜 명사도 빠지지만 정밀도가 먼저다
+            if c == raw and len(raw) == 2 and raw[1] in '이가' and raw[0] in VOCAB_ONE_CHAR_NOUNS:
+                continue
+            if c in VOCAB_NOT_NOUN:
+                continue
+            if lexicon.is_noun(key, cache, c):
+                out.append(c)
+                break
+    return out
+
+
+def build_vocab(key, headword, distractor_from=0, cache=None):
+    """③ 어휘력 — 뜻풀이에 «있는» 명사 4개 + «없는» 명사 1개. 못 만들면 None.
+
+    🔑 2026-12-04 «보기 수준» 손질 — 방송의 3단계는 「사전적 정의에 포함되지 않는 단어」를 고른다.
+       정답(없는 말)이 **그럴듯해야** 문제가 된다. 전에는 고정 12개(고드름·쇠망치…)에서 골라
+       360문항의 정답이 9개 낱말뿐이었고, 뜻과 동떨어져 바로 보였다.
+       → 정답 후보 ① 같은 표제어의 **다른 뜻풀이**에 나오는 명사(«이 낱말 뜻에 나올 법한» 말)
+                    ② 사전 뜻풀이에 흔한 명사(`VOCAB_COMMON`)
+       🔑 정답이 둘이 될 수 없다 — 기준이 «뜻풀이에 글자 그대로 있느냐»라 객관적이다.
+    """
+    if cache is None:
+        cache = lexicon.load()
+    # 🔴 동음이의어는 뜻번호 표대로 — 안 넘기면 「세월」에 초승달 뜻풀이가 붙는다(2026-12-04 발견)
+    got, link = nikl.senses(key, headword, homograph=wordlist.HOMOGRAPH.get(headword))
     if not got:
         return None
-    definition = got['definition']
+    definition = got[0]['definition']
 
-    tokens = []
-    for raw in re.findall(r'[가-힣]{2,}', definition):
-        t = raw
-        for suffix in VOCAB_PARTICLES:
-            if t.endswith(suffix) and len(t) - len(suffix) >= 2:
-                t = t[: -len(suffix)]
-                break
-        if len(t) >= 2 and t not in VOCAB_STOPWORDS and not t.endswith(VOCAB_BAD_SUFFIXES):
-            tokens.append(t)
-
-    seen, present = set(), []
-    for t in tokens:
-        if t not in seen:
-            seen.add(t)
-            present.append(t)
+    present = definition_nouns(key, cache, definition)
     if len(present) < 4:
         return None
     present = sorted(present, key=len, reverse=True)[:4]
 
-    rotated = VOCAB_DISTRACTORS[distractor_from:] + VOCAB_DISTRACTORS[:distractor_from]
-    answer = next((w for w in rotated if w not in definition), None)
+    def absent(w):
+        return (w not in definition and w != headword and headword not in w
+                and not any(w in p or p in w for p in present))
+
+    rng = random.Random('vocab|%s|%d' % (headword, distractor_from))
+    # 🔑 정답은 «흔한 명사»에서만 고른다 — 다른 뜻풀이 속 명사를 그대로 쓰면 「수와」「됨됨」 같은
+    #    드문 표제어가 끼어든다(2026-12-04 실측). 같은 표제어의 다른 뜻풀이에 나오는 흔한 명사를 먼저.
+    other = ' '.join(s['definition'] for s in got[1:])
+    common = [w for w in VOCAB_COMMON if absent(w)]
+    rng.shuffle(common)
+    near = [w for w in common if w in other]
+    # 🔑 보기 길이가 혼자 튀지 않게 — 있는 말들의 길이 범위 안에서 고른다
+    lo, hi = min(map(len, present)), max(map(len, present))
+    pool = [w for w in near + common if lo <= len(w) <= hi] or near + common
+    answer = pool[0] if pool else None
     if answer is None:
         return None
 
     return {
         'headword': headword,
         'definition': definition,       # 🔴 원문 그대로
-        'link': got['link'],
+        'link': link,
         'choices': sorted(present + [answer]),
         'answer': answer,
         'note': '',
     }
 
 
-def build_item(key, passage, level, rng, index):
+def build_item(key, passage, level, rng, index, cache=None):
     """지문 한 편 + 난이도 하나 → 달인 문항 하나. 못 만들면 None."""
     text = ' '.join(passage['text'].split())          # 공백 정규화
     pairs = confusables.usable_pairs(text)[: SPELLING_MAX[level]]
@@ -206,15 +267,54 @@ def build_item(key, passage, level, rng, index):
     # ③ 어휘력 — 🔴 **후보를 여럿 시도한다.** 뜻풀이가 짧으면 보기 4개가 안 나온다
     #    (예: '며칠' = 「몇 날.」). 지문의 낱말 → 표제어 풀 순으로 훑는다.
     candidates = [sp['right'] for sp in spelling]
-    candidates += [w for w in wordlist.WORDS if len(w) >= 2][:40]
+    # 🔑 풀을 지문마다 다른 자리부터 — 늘 맨 앞부터면 짧은 뜻풀이 낱말 다음엔 전부 「사람」이 된다
+    words = [w for w in wordlist.WORDS if isinstance(w, str) and len(w) >= 2]
+    start = int(hashlib.md5(str(passage['id']).encode('utf-8')).hexdigest(), 16) % len(words)
+    candidates += (words[start:] + words[:start])[:40]
     vocab = None
     for offset, head in enumerate(candidates):
-        vocab = build_vocab(key, head, distractor_from=(index * 3 + offset) % 12)
+        vocab = build_vocab(key, head, distractor_from=(index * 3 + offset) % 12, cache=cache)
         if vocab is not None:
             break
     if vocab is not None:
         item['vocab'] = vocab
     return item, None
+
+
+# 🔴 2026-12-04 전 어휘력의 정답 목록 — 이 중 하나가 정답이면 «옛 방식» 문항이다.
+LEGACY_VOCAB_ANSWERS = {
+    '고드름', '수레바퀴', '종이배', '쇠망치', '거미줄', '무쇠솥', '연필심', '장작불',
+    '물레방아', '대나무', '보름달', '꽹과리',
+}
+
+
+def refresh_legacy_vocab(key, items, cache):
+    """옛 어휘력 → 새 규칙. 표제어는 되도록 그대로 두고, 안 되면 그 문항의 맞춤법 낱말 → 표제어 풀.
+
+    @return (다시 만든 수, 못 만들어 옛것을 둔 수)
+    """
+    fixed = kept = 0
+    for it in items:
+        v = it.get('vocab')
+        if not v or v.get('answer') not in LEGACY_VOCAB_ANSWERS:
+            continue
+        heads = [v['headword']] + [sp['right'] for sp in it.get('spelling', [])]
+        # 🔑 풀을 문항마다 다른 자리부터 훑는다 — 늘 맨 앞부터면 전부 같은 표제어(「사람」)가 된다
+        words = [w for w in wordlist.WORDS if isinstance(w, str) and len(w) >= 2]
+        seed = int(hashlib.md5(it['id'].encode('utf-8')).hexdigest(), 16)
+        start = seed % len(words)
+        heads += (words[start:] + words[:start])[:40]
+        new = None
+        for offset, head in enumerate(dict.fromkeys(heads)):
+            new = build_vocab(key, head, distractor_from=(seed + offset) % 12, cache=cache)
+            if new is not None:
+                break
+        if new is None:
+            kept += 1
+            continue
+        it['vocab'] = new
+        fixed += 1
+    return fixed, kept
 
 
 def generated_passages(rng, want, used_ids):
@@ -303,6 +403,13 @@ def main():
         rng_gen = random.Random(time.strftime('%Y%m%d'))
         source += generated_passages(rng_gen, NEW_PASSAGES_PER_RUN - len(source), done)
 
+    # 🔑 2026-12-04 — 옛 어휘력(정답이 고드름·쇠망치 같은 고정 사물)을 새 규칙으로 다시 만든다.
+    #    지문·맞춤법·띄어쓰기는 그대로, `vocab`만. 한 번 고치면 정답이 옛 목록에서 벗어나 다시 안 돈다.
+    cache = lexicon.load()
+    revoc, revoc_kept = refresh_legacy_vocab(key, existing, cache)
+    if revoc or revoc_kept:
+        print('③ 어휘력 다시 만듦 %d개 · 못 만들어 옛것 유지 %d개' % (revoc, revoc_kept))
+
     made, skipped = [], []
     for index, passage in enumerate(source):
         for level in ('easy', 'normal', 'hard'):
@@ -310,7 +417,7 @@ def main():
             if item_id in done:
                 continue
             rng = random.Random('%s|%s' % (passage['id'], level))   # 🔑 결정적
-            item, why = build_item(key, passage, level, rng, index)
+            item, why = build_item(key, passage, level, rng, index, cache)
             if item is None:
                 skipped.append('%s: %s' % (item_id, why))
                 continue
@@ -324,6 +431,7 @@ def main():
         state['dalinPassages'] += [str(it['sourcePassageId']) for it in made
                                    if not str(it['sourcePassageId']).startswith('gen-')]
         robot_state.save(state)
+        lexicon.save(cache)
     if not items:
         print('🔴 만들어진 문항이 없다 — 파일을 쓰지 않는다')
         for s in skipped[:10]:

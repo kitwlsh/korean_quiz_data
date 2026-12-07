@@ -75,7 +75,7 @@ jobs:
         git config user.email "github-actions[bot]@users.noreply.github.com"
         # 🔴 K달인 파일만 스테이징한다 — 기존 파일을 실수로라도 올리지 않는다.
         # 🔑 robot_state.json = 실패한 후보·이미 만든 지문 기억(2026-12-03 · kdalin/robot_state.py)
-        git add -- dalin_2026.json choseong_2026.json general_2026.json kdalin/robot_state.json 2>/dev/null || true
+        git add -- dalin_2026.json choseong_2026.json general_2026.json kdalin/robot_state.json kdalin/nikl_cache.json 2>/dev/null || true
         if git diff --cached --quiet; then
           echo "바뀐 것이 없다 — 커밋하지 않는다"
         else

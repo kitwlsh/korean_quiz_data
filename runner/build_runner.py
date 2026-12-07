@@ -33,8 +33,10 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 sys.path.insert(0, HERE)
 sys.path.insert(0, os.path.join(ROOT, 'kdalin'))
+sys.path.insert(0, ROOT)   # quiz_quality.py (세 로봇 공용)
 
 import ox_template  # noqa: E402
+import quiz_quality  # noqa: E402
 from josa import normalize  # noqa: E402
 
 OUT = os.path.join(ROOT, 'runner_2026.json')
@@ -209,6 +211,10 @@ def accept_generated(row, known_answers):
         return None, '보기가 %d자를 넘는다' % MC_MAX_OPTION_CHARS
     if answer in known_answers:
         return None, "이미 있는 정답 '%s'" % answer
+    # 🔑 2026-12-04 «보기 수준» 자동 검사(quiz_quality.py) — 꼴만 봐도 답이 보이면 버린다
+    hard = [why for lv, why in quiz_quality.check(question, options, answer) if lv == 'hard']
+    if hard:
+        return None, '보기 수준: %s' % hard[0]
     if has_forbidden(question, text('explanation'), template, *options):
         return None, '금지어가 들어 있다'
     problems = ox_template.verify(template, options, answer)
@@ -327,6 +333,34 @@ def build(ask, use_ai=True, ask_grades=None, ask_new=None):
     conv = {it['id']: it for it in existing if it.get('oxKey')}
     gen = list(load(GEN_FILE, {}).get('items', []))
     sources = all_sources(gen)
+
+    # 🔑 2026-12-04 — 원 문항의 «오답 보기만» 바뀌었으면 틀을 그대로 쓴다(Gemini 다시 안 부름).
+    #    전에는 보기 하나만 손봐도 지문이 달라져 OX가 빠진 채 며칠 변환을 기다렸다.
+    #    🔴 질문이 같고 · 틀이 새 보기로도 검사를 통과하고 · «O 문장»(=정답)이 그대로일 때만.
+    rekeyed = 0
+    old_items = {it['id']: it for it in existing}
+    for s in sources:
+        c = conv.get(s['id'])
+        new_key = ox_key(s['question'], s['options'], s['answer'])
+        if s['via'] != 'ai' or not c or c.get('oxKey') == new_key:
+            continue
+        old = old_items.get(s['id'], {})
+        if old.get('question') != s['question']:
+            continue
+        if c.get('oxTemplate'):
+            if ox_template.verify(c['oxTemplate'], s['options'], s['answer']):
+                continue
+            o_old = [x['text'] for x in old.get('ox', []) if x.get('answer') == 'O']
+            o_new = [x['text'] for x in ox_template.statements(c['oxTemplate'], s['options'], s['answer'])
+                     if x.get('answer') == 'O']
+            if o_old != o_new:
+                continue
+        elif not str(c.get('oxSkip', '')).startswith('AI:'):
+            continue
+        c['oxKey'] = new_key
+        rekeyed += 1
+    if rekeyed:
+        print('보기만 바뀐 %d문항 — 틀을 그대로 쓴다' % rekeyed)
 
     pending = [s for s in sources if s['via'] == 'ai'
                and conv.get(s['id'], {}).get('oxKey') != ox_key(s['question'], s['options'], s['answer'])]

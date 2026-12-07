@@ -12,6 +12,7 @@
   NIKL_API_KEY=... python kdalin/build_quiz.py
 """
 import io
+import re
 import json
 import os
 import random
@@ -19,6 +20,7 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
+import lexicon  # noqa: E402
 import nikl  # noqa: E402
 import robot_state  # noqa: E402
 import wordlist  # noqa: E402
@@ -140,7 +142,27 @@ def build_choseong(key, entries, pool, target, state):
 
 # ── ② 일반 ──────────────────────────────────────────────────────────────────
 
-def definition_distractors(word, prompt, pool):
+# 🔑 뜻풀이끼리 «가까운가»를 잴 때 빼는 말 — 어디에나 나와서 가깝다는 근거가 못 된다
+OVERLAP_STOP = {'이르는', '뜻으로', '또는', '그런', '있는', '하는', '되는', '따위', '것을', '말로',
+                '사람', '모양', '상태', '여러', '가지', '어떤', '모든', '비유적', '속되게', '이르는말'}
+OVERLAP_PARTICLES = ('으로', '에서', '에게', '이나', '의', '를', '을', '이', '가', '은', '는', '에', '와', '과',
+                     '로', '도')
+
+
+def content_tokens(text):
+    out = set()
+    for raw in re.findall(r'[가-힣]{2,}', text or ''):
+        t = raw
+        for p in OVERLAP_PARTICLES:
+            if t.endswith(p) and len(t) - len(p) >= 2:
+                t = t[: -len(p)]
+                break
+        if t not in OVERLAP_STOP:
+            out.add(t)
+    return out
+
+
+def definition_distractors(word, prompt, pool, info=None):
     """뜻풀이 문항의 오답 보기 3개.
 
     🔴 전에는 풀 앞에서 3개를 잘랐다(`[:3]`). 140문항 중 139문항의 오답이
@@ -150,12 +172,42 @@ def definition_distractors(word, prompt, pool):
     🔑 **글자 수가 같은 낱말**에서 먼저 고른다 — 혼자 긴 보기가 답으로 보이지 않게.
     🔑 시드 = 낱말 → 다시 돌려도 같은 보기가 나온다(앱 캐시·커밋 diff가 흔들리지 않는다).
     🔴 제시문에 나오는 낱말은 보기로 쓰지 않는다 — 뜻풀이 속 낱말이 보기에 있으면 헷갈린다.
+
+    🔑 2026-12-04 «보기 수준» 손질(사용자: 터무니없는 보기) — [info]가 있으면:
+       ① **같은 종류**에서 고른다 — 사자성어는 사자성어끼리, 첩어(반짝반짝)는 첩어끼리,
+          고유어 명사는 고유어 명사끼리(`lexicon.kind_of`). 전에는 「괄목상대 / 두근두근·반짝반짝·차곡차곡」.
+       ② 그중 둘까지는 **뜻풀이가 가까운** 낱말 — 뜻을 알아야 가려진다.
+       ③ 🔴 사전의 **비슷한말·동의어는 뺀다** — 「일석이조」에 「일거양득」이 나오면 정답이 둘이다.
     """
     rng = random.Random('gen-def-%s' % word)
     usable = sorted({w for w in pool if w != word and w not in prompt})
+    if info:
+        syn = info['syn']
+        usable = [w for w in usable if w not in syn.get(word, ()) and word not in syn.get(w, ())
+                  and frozenset((word, w)) not in wordlist.NOT_TOGETHER]
     same = [w for w in usable if len(w) == len(word)]
-    rng.shuffle(same)
-    picked = same[:3]
+    picked = []
+    if info:
+        kind = info['kind'].get(word, '?')
+        twin = [w for w in same if kind != '?' and info['kind'].get(w) == kind]
+        mine = content_tokens(prompt)
+        # 🔴 첩어(옥신각신·티격태격)는 뜻이 몰려 있어 «가까운» 것이 곧 «같은 뜻»이다 → 가까운 보기를 안 쓴다
+        scored = [] if kind == '첩어' else sorted(
+            ((len(mine & content_tokens(info['defs'].get(w))), w) for w in twin), reverse=True)
+        # 🔑 가까운 것 최대 2개 — 셋 다 가까우면 «뜻이 겹치는» 위험이 커진다
+        for sc in sorted({sc for sc, _ in scored if sc >= 1}, reverse=True):
+            top = sorted(w for s2, w in scored if s2 == sc)
+            rng.shuffle(top)
+            picked += top[:2 - len(picked)]
+            if len(picked) >= 2:
+                break
+        rest = [w for w in twin if w not in picked]
+        rng.shuffle(rest)
+        picked += rest[:3 - len(picked)]
+    if len(picked) < 3:
+        more = [w for w in same if w not in picked]
+        rng.shuffle(more)
+        picked += more[:3 - len(picked)]
     if len(picked) < 3:
         rest = [w for w in usable if w not in picked]
         rng.shuffle(rest)
@@ -163,7 +215,22 @@ def definition_distractors(word, prompt, pool):
     return picked
 
 
-def refresh_definition_choices(items, pool):
+def word_info(key, cache, words, feeds):
+    """보기 고르기에 쓸 낱말 정보 — 종류·비슷한말(사전, 캐시) + 뜻풀이(이미 만든 문항에서)."""
+    kind, syn = {}, {}
+    for w in words:
+        facts = lexicon.word_facts(key, cache, w, wordlist.HOMOGRAPH.get(w))
+        kind[w] = lexicon.kind_of(w, facts)
+        syn[w] = (facts or {}).get('syn', [])
+    defs = {}
+    for items in feeds:
+        for it in items:
+            if it.get('kind', 'definition') == 'definition' and it.get('answer') and it.get('definition'):
+                defs.setdefault(it['answer'], it['definition'])
+    return {'kind': kind, 'syn': syn, 'defs': defs}
+
+
+def refresh_definition_choices(items, pool, info=None):
     """이미 만든 뜻풀이 문항의 보기를 `definition_distractors`로 다시 고른다.
 
     🔑 사전 API를 다시 부르지 않는다 — 제시문은 그대로, 보기만 바뀐다. 같은 결과가 나오므로
@@ -173,7 +240,7 @@ def refresh_definition_choices(items, pool):
     for it in items:
         if it.get('kind') != 'definition':
             continue
-        others = definition_distractors(it['answer'], it.get('prompt') or '', pool)
+        others = definition_distractors(it['answer'], it.get('prompt') or '', pool, info)
         if len(others) < 3:
             continue
         choices = sorted([it['answer']] + others)
@@ -219,7 +286,7 @@ def repair_homographs(key, items, senses_by_word):
     return kept, fixed, dropped
 
 
-def build_general_definitions(key, words, pool_defs, target, state):
+def build_general_definitions(key, words, pool_defs, target, state, info=None):
     """뜻풀이 → 낱말. 🔴 제시문에 정답이 그대로 들어 있으면 답이 보인다 → 버린다.
 
     🔴 2026-12-03 — 목표 개수가 «만들어질» 때까지 다음 후보로 넘어간다. 실패는 `robot_state`에 남긴다.
@@ -238,7 +305,7 @@ def build_general_definitions(key, words, pool_defs, target, state):
             print('  ↪ 제시문에 정답이 들어 있다: %s' % word)
             robot_state.mark_failed(state, 'general-def', word)
             continue
-        others = definition_distractors(word, prompt, pool_defs)
+        others = definition_distractors(word, prompt, pool_defs, info)
         if len(others) < 3:
             robot_state.mark_failed(state, 'general-def', word)
             continue
@@ -324,7 +391,10 @@ def main():
     gen_feed['items'], gen_fixed, gen_dropped = repair_homographs(key, gen_feed['items'], senses_by_word)
     done_gen = {it['id'] for it in gen_feed['items']}
     gen_new = []
-    refreshed = refresh_definition_choices(gen_feed['items'], pool) + gen_fixed + gen_dropped
+    # 🔑 2026-12-04 — 보기를 같은 종류로 · 비슷한말 제외(lexicon). 사전 조회는 캐시(nikl_cache.json).
+    cache = lexicon.load()
+    info = word_info(key, cache, pool, [gen_feed['items'], cho_feed['items'] + cho_new])
+    refreshed = refresh_definition_choices(gen_feed['items'], pool, info) + gen_fixed + gen_dropped
     if refreshed:
         print('② 일반 — 기존 뜻풀이 보기 %d개 다시 고름' % refreshed)
 
@@ -333,7 +403,7 @@ def main():
     def_todo = [w for w, _ in pick_balanced(def_left, len(def_left))]
     if def_todo:
         print('② 일반 — 뜻풀이 후보 %d개 · 목표 %d개' % (len(def_todo), NEW_PER_RUN // 2))
-        gen_new += build_general_definitions(key, def_todo, pool, NEW_PER_RUN // 2, state)
+        gen_new += build_general_definitions(key, def_todo, pool, NEW_PER_RUN // 2, state, info)
 
     for kind, prefix in (('관용구', 'idiom'), ('속담', 'proverb')):
         heads = [h for h in wordlist.RELATION_HEADS
@@ -348,6 +418,7 @@ def main():
     if gen_new or refreshed:
         save(OUT_GENERAL, gen_feed['items'] + gen_new)
     robot_state.save(state)
+    lexicon.save(cache)
 
     print('\n① 초성  새로 %2d개 · 전체 %d개' % (len(cho_new), len(cho_feed['items']) + len(cho_new)))
     print('② 일반  새로 %2d개 · 전체 %d개' % (len(gen_new), len(gen_feed['items']) + len(gen_new)))
