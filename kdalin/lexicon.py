@@ -61,9 +61,19 @@ def is_noun(key, cache, token):
     try:
         raw = nikl._get(nikl.SEARCH, {'key': key, 'q': token, 'req_type': 'json',
                                       'method': 'exact', 'num': 20})
+    except nikl.NiklError:
+        return False   # 🔴 통신 실패는 기억하지 않는다
+    # 🔴 2026-12-09 — 사전에 «없는» 말은 search.do가 **빈 본문**을 준다(JSON 아님).
+    #    전에는 이것도 «기억하지 않음»으로 넘겨서 매 실행 같은 조각(「처지거」 등)을 다시 물었다
+    #    → 말뭉치 597개 뜻풀이를 훑는 데 Actions에서 1시간 넘게 걸렸고, 그 사이 다른 로봇이
+    #    먼저 push해 12-08·12-09 커밋이 거부됐다. 빈 본문 = «명사 아님»으로 기억한다.
+    if not raw.strip():
+        cache['noun'][token] = False
+        return False
+    try:
         hit = json.loads(raw).get('channel', {}).get('item') or []
-    except (nikl.NiklError, ValueError):
-        return False   # 🔴 기억하지 않는다
+    except ValueError:
+        return False   # 🔴 깨진 응답은 기억하지 않는다
     if isinstance(hit, dict):
         hit = [hit]
     ok = any((h.get('pos') or '').strip() == '명사' for h in hit)

@@ -80,7 +80,13 @@ jobs:
           echo "바뀐 것이 없다 — 커밋하지 않는다"
         else
           git commit -m "🤖 K달인 문항 갱신 (①초성 ②일반 ③달인)"
-          git push
+          # 🔑 2026-12-09 — 도는 사이 다른 로봇(퀴즈·K줄달음)이 먼저 push하면 거부된다(12-08·12-09 실패).
+          #    이 로봇의 파일은 이 로봇만 쓴다 → 위에 얹고 다시 민다.
+          for i in 1 2 3; do
+            git pull --rebase && git push && exit 0
+            sleep 10
+          done
+          exit 1
         fi
 
     # 🔑 어느 스텝이 실패했는지 여기서 한 번에 세운다 — continue-on-error로 넘긴 것들.
