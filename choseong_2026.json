@@ -4015,6 +4015,136 @@
       "choices": [],
       "accepted": [],
       "level": "normal"
+    },
+    {
+      "id": "cho-양지",
+      "answer": "양지",
+      "definition": "볕이 바로 드는 곳.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=459037&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [
+        "양지",
+        "어제",
+        "엽전",
+        "의자"
+      ],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-장독대",
+      "answer": "장독대",
+      "definition": "장독 따위를 놓아두려고 뜰 안에 좀 높직하게 만들어 놓은 곳.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=282282&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-소곤소곤",
+      "answer": "소곤소곤",
+      "definition": "남이 알아듣지 못하도록 작은 목소리로 자꾸 가만가만 이야기하는 소리. 또는 그 모양.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=185330&searchKeywordTo=3",
+      "pos": "부사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-연못",
+      "answer": "연못",
+      "definition": "연꽃을 심은 못.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=232691&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-조약돌",
+      "answer": "조약돌",
+      "definition": "작고 동글동글한 돌.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=481360&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-송골송골",
+      "answer": "송골송골",
+      "definition": "땀이나 소름, 물방울 따위가 살갗이나 표면에 잘게 많이 돋아나 있는 모양.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=191630&searchKeywordTo=3",
+      "pos": "부사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-옹기",
+      "answer": "옹기",
+      "definition": "질그릇과 오지그릇을 통틀어 이르는 말.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=244935&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [
+        "안개",
+        "옹기",
+        "용기",
+        "입김"
+      ],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-지렁이",
+      "answer": "지렁이",
+      "definition": "빈모강의 환형동물을 통틀어 이르는 말. 몸의 길이는 작은 종류가 2~3mm, 큰 종류는 2미터 정도이고 긴 원통형으로 가늘며, 많은 마디로 이루어져 있다. 암수한몸으로 재생력이 강하고 흙 속이나 부식토에서 산다.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=484469&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-시끌벅적",
+      "answer": "시끌벅적",
+      "definition": "많은 사람들이 어수선하게 움직이며 시끄럽게 떠드는 모양.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=205584&searchKeywordTo=3",
+      "pos": "부사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-우박",
+      "answer": "우박",
+      "definition": "큰 물방울들이 공중에서 갑자기 찬 기운을 만나 얼어 떨어지는 얼음덩어리. 크기는 지름 5mm쯤 되며, 주로 적란운에서 내린다.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=462483&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-징검돌",
+      "answer": "징검돌",
+      "definition": "징검다리를 만들기 위하여 놓은 돌.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=320106&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-엉금엉금",
+      "answer": "엉금엉금",
+      "definition": "큰 동작으로 느리게 걷거나 기는 모양.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=466175&searchKeywordTo=3",
+      "pos": "부사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
     }
   ]
 }

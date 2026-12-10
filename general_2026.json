@@ -1883,7 +1883,7 @@
         "고향",
         "내일",
         "두부",
-        "세월"
+        "양지"
       ],
       "definition": "오늘의 바로 다음 날.",
       "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=406113&searchKeywordTo=3",
@@ -2889,8 +2889,8 @@
       "answer": "화롯불",
       "choices": [
         "나팔꽃",
-        "눈사태",
         "오두막",
+        "장독대",
         "화롯불"
       ],
       "definition": "화로에 담아 놓은 불.",
@@ -3230,10 +3230,10 @@
       "prompt": "큰 문. 주로, 한 집의 주가 되는 출입문을 이른다.",
       "answer": "대문",
       "choices": [
-        "고집",
         "곳간",
         "대문",
-        "엽전"
+        "옹기",
+        "우박"
       ],
       "definition": "큰 문. 주로, 한 집의 주가 되는 출입문을 이른다.",
       "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=411783&searchKeywordTo=3",
@@ -3500,10 +3500,10 @@
       "prompt": "가지고 다니기 편하게 만든 작은 거울.",
       "answer": "손거울",
       "choices": [
-        "꽃가루",
-        "도깨비",
         "돋보기",
-        "손거울"
+        "무지개",
+        "손거울",
+        "장난감"
       ],
       "definition": "가지고 다니기 편하게 만든 작은 거울.",
       "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=448744&searchKeywordTo=3",
@@ -4619,7 +4619,7 @@
         "나룻배",
         "돌멩이",
         "뒷걸음",
-        "솔방울"
+        "조각배"
       ],
       "definition": "나루와 나루 사이를 오가며 사람이나 짐 따위를 실어 나르는 작은 배.",
       "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=57728&searchKeywordTo=3",
@@ -5174,10 +5174,10 @@
       "prompt": "갈참나무, 졸참나무, 물참나무, 떡갈나무 따위의 열매를 통틀어 이르는 말. 묵을 쑤어 먹기도 한다.",
       "answer": "도토리",
       "choices": [
+        "달팽이",
         "도토리",
-        "물장구",
-        "봉숭아",
-        "잠자리"
+        "민들레",
+        "지렁이"
       ],
       "definition": "갈참나무, 졸참나무, 물참나무, 떡갈나무 따위의 열매를 통틀어 이르는 말. 묵을 쑤어 먹기도 한다.",
       "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=86447&searchKeywordTo=3",
@@ -5372,9 +5372,9 @@
       "prompt": "씩씩하고 굳센 기운. 또는 사물을 겁내지 아니하는 기개.",
       "answer": "용기",
       "choices": [
-        "기억",
         "병풍",
         "용기",
+        "우박",
         "지혜"
       ],
       "definition": "씩씩하고 굳센 기운. 또는 사물을 겁내지 아니하는 기개.",
@@ -5523,6 +5523,222 @@
       ],
       "definition": "입에 칼이 꽂혀 죽을 놈이란 뜻으로, 못된 짓을 한 사람을 욕하는 말.",
       "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=532364&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
+    },
+    {
+      "id": "gen-def-지혜",
+      "kind": "definition",
+      "question": "다음 뜻풀이에 해당하는 낱말은?",
+      "prompt": "사물의 이치를 빨리 깨닫고 사물을 정확하게 처리하는 정신적 능력.",
+      "answer": "지혜",
+      "choices": [
+        "기억",
+        "낙엽",
+        "용기",
+        "지혜"
+      ],
+      "definition": "사물의 이치를 빨리 깨닫고 사물을 정확하게 처리하는 정신적 능력.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=488595&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
+    },
+    {
+      "id": "gen-def-뜬구름",
+      "kind": "definition",
+      "question": "다음 뜻풀이에 해당하는 낱말은?",
+      "prompt": "하늘에 떠다니는 구름.",
+      "answer": "뜬구름",
+      "choices": [
+        "뜬구름",
+        "맞장구",
+        "밤하늘",
+        "회오리"
+      ],
+      "definition": "하늘에 떠다니는 구름.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=414664&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
+    },
+    {
+      "id": "gen-def-나풀나풀",
+      "kind": "definition",
+      "question": "다음 뜻풀이에 해당하는 낱말은?",
+      "prompt": "얇은 물체가 바람에 날리어 자꾸 가볍게 움직이는 모양. ‘나불나불’보다 거센 느낌을 준다.",
+      "answer": "나풀나풀",
+      "choices": [
+        "나풀나풀",
+        "주렁주렁",
+        "티격태격",
+        "하늘하늘"
+      ],
+      "definition": "얇은 물체가 바람에 날리어 자꾸 가볍게 움직이는 모양. ‘나불나불’보다 거센 느낌을 준다.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=58810&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
+    },
+    {
+      "id": "gen-def-슬기",
+      "kind": "definition",
+      "question": "다음 뜻풀이에 해당하는 낱말은?",
+      "prompt": "사리를 바르게 판단하고 일을 잘 처리해 내는 재능.",
+      "answer": "슬기",
+      "choices": [
+        "부엌",
+        "솜씨",
+        "슬기",
+        "오늘"
+      ],
+      "definition": "사리를 바르게 판단하고 일을 잘 처리해 내는 재능.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=451941&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
+    },
+    {
+      "id": "gen-def-뜨개질",
+      "kind": "definition",
+      "question": "다음 뜻풀이에 해당하는 낱말은?",
+      "prompt": "옷이나 장갑 따위를 실이나 털실로 떠서 만드는 일.",
+      "answer": "뜨개질",
+      "choices": [
+        "노다지",
+        "다리미",
+        "뜨개질",
+        "바람결"
+      ],
+      "definition": "옷이나 장갑 따위를 실이나 털실로 떠서 만드는 일.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=418931&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
+    },
+    {
+      "id": "gen-def-너울너울",
+      "kind": "definition",
+      "question": "다음 뜻풀이에 해당하는 낱말은?",
+      "prompt": "물결이나 늘어진 천, 나뭇잎 따위가 부드럽고 느릿하게 굽이져 자꾸 움직이는 모양.",
+      "answer": "너울너울",
+      "choices": [
+        "너울너울",
+        "아기자기",
+        "알쏭달쏭",
+        "펄럭펄럭"
+      ],
+      "definition": "물결이나 늘어진 천, 나뭇잎 따위가 부드럽고 느릿하게 굽이져 자꾸 움직이는 모양.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=403449&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
+    },
+    {
+      "id": "gen-idiom-술",
+      "kind": "idiom",
+      "question": "다음 뜻의 관용구는?",
+      "prompt": "술에 몹시 취하다.",
+      "answer": "술에 먹히다",
+      "choices": [
+        "술에 먹히다",
+        "술을 치다",
+        "술이 길다",
+        "술이 사람을 먹다"
+      ],
+      "definition": "술에 몹시 취하다.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=522707&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
+    },
+    {
+      "id": "gen-idiom-칼",
+      "kind": "idiom",
+      "question": "다음 뜻의 관용구는?",
+      "prompt": "싸움이나 침략 따위를 준비하다.",
+      "answer": "칼(을) 갈다[벼리다]",
+      "choices": [
+        "칼(을) 갈다[벼리다]",
+        "칼(을) 맞다",
+        "칼(을) 먹이다",
+        "칼(을) 품다"
+      ],
+      "definition": "싸움이나 침략 따위를 준비하다.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=532374&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
+    },
+    {
+      "id": "gen-idiom-하루",
+      "kind": "idiom",
+      "question": "다음 뜻의 관용구는?",
+      "prompt": "사물의 변화가 두드러지다.",
+      "answer": "하루가 다르다",
+      "choices": [
+        "하루가 다르다",
+        "하루가 멀다고[멀다 하고]",
+        "하루가 새롭다",
+        "하루에도 열두 번"
+      ],
+      "definition": "사물의 변화가 두드러지다.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=532836&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
+    },
+    {
+      "id": "gen-proverb-바늘",
+      "kind": "proverb",
+      "question": "다음 뜻의 속담은?",
+      "prompt": "바늘이 가는 데 실이 항상 뒤따르고 바람이 가는 데 구름이 뒤따른다는 뜻으로, 사람의 긴밀한 관계를 비유적으로 이르는 말.",
+      "answer": "바늘 가는 데 실 가고 바람 가는 데 구름 간다",
+      "choices": [
+        "바늘 가는 데 실 가고 바람 가는 데 구름 간다",
+        "바늘 가는 데 실 간다",
+        "바늘 가진 사람이 도끼 가진 사람 이긴다",
+        "바늘 끝만 한 일을 보면 쇠공이만큼 늘어놓는다"
+      ],
+      "definition": "바늘이 가는 데 실이 항상 뒤따르고 바람이 가는 데 구름이 뒤따른다는 뜻으로, 사람의 긴밀한 관계를 비유적으로 이르는 말.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=521579&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
+    },
+    {
+      "id": "gen-proverb-실",
+      "kind": "proverb",
+      "question": "다음 뜻의 속담은?",
+      "prompt": "실이 가는 데 바늘이 항상 뒤따른다는 뜻으로, 사람의 긴밀한 관계를 비유적으로 이르는 말.",
+      "answer": "실 가는 데 바늘도 간다",
+      "choices": [
+        "실 가는 데 바늘도 간다",
+        "실 엉킨 것은 풀어도 노 엉킨 것은 못 푼다",
+        "실 한 오리 안 걸치다",
+        "실이 와야 바늘이 가지"
+      ],
+      "definition": "실이 가는 데 바늘이 항상 뒤따른다는 뜻으로, 사람의 긴밀한 관계를 비유적으로 이르는 말.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=530052&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
+    },
+    {
+      "id": "gen-proverb-도끼",
+      "kind": "proverb",
+      "question": "다음 뜻의 속담은?",
+      "prompt": "자기의 허물을 자기가 알아서 고치기 어려움을 비유적으로 이르는 말.",
+      "answer": "도끼가 제 자루 깎지 못한다",
+      "choices": [
+        "도끼 가진 놈이 바늘 가진 놈을 못 당한다",
+        "도끼가 제 자루 깎지 못한다",
+        "도끼가 제 자루 못 찍는다",
+        "도끼는 날을 달아 써도 사람은 죽으면 그만"
+      ],
+      "definition": "자기의 허물을 자기가 알아서 고치기 어려움을 비유적으로 이르는 말.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=520652&searchKeywordTo=3",
       "rule": "",
       "note": "",
       "level": "normal"
