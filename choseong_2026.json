@@ -4145,6 +4145,141 @@
       "choices": [],
       "accepted": [],
       "level": "normal"
+    },
+    {
+      "id": "cho-이엉",
+      "answer": "이엉",
+      "definition": "초가집의 지붕이나 담을 이기 위하여 짚이나 새 따위로 엮은 물건.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=470232&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [
+        "얼음",
+        "웃음",
+        "이엉",
+        "이웃"
+      ],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-콩나물",
+      "answer": "콩나물",
+      "definition": "콩을 물이 잘 빠지는 그릇 따위에 담아 그늘에 두고 물을 주어 자라게 한 것. 또는 그것으로 만든 나물.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=338624&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-오들오들",
+      "answer": "오들오들",
+      "definition": "춥거나 무서워서 몸을 잇따라 심하게 떠는 모양.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=461451&searchKeywordTo=3",
+      "pos": "부사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-자갈",
+      "answer": "자갈",
+      "definition": "강이나 바다의 바닥에서 오랫동안 갈리고 물에 씻겨 반질반질하게 된 잔돌.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=470899&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [
+        "자갈",
+        "장갑",
+        "절구",
+        "조개"
+      ],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-토박이",
+      "answer": "토박이",
+      "definition": "대대로 그 땅에서 나서 오래도록 살아 내려오는 사람.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=347925&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-우물쭈물",
+      "answer": "우물쭈물",
+      "definition": "행동 따위를 분명하게 하지 못하고 자꾸 망설이며 몹시 흐리멍덩하게 하는 모양.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=250117&searchKeywordTo=3",
+      "pos": "부사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-장독",
+      "answer": "장독",
+      "definition": "간장, 된장, 고추장 따위를 담아 두거나 담그는 독.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=479485&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-해돋이",
+      "answer": "해돋이",
+      "definition": "해가 막 솟아오르는 때. 또는 그런 현상.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=503123&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-주렁주렁",
+      "answer": "주렁주렁",
+      "definition": "열매 따위가 많이 달려 있는 모양.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=482362&searchKeywordTo=3",
+      "pos": "부사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-절구",
+      "answer": "절구",
+      "definition": "곡식을 빻거나 찧으며 떡을 치기도 하는 기구. 통나무나 돌, 쇠 따위를 속이 우묵하게 만들어 곡식 따위를 넣고 절굿공이로 빻거나 찧는다.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=290544&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [
+        "자갈",
+        "장갑",
+        "절구",
+        "조개"
+      ],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-갈림길",
+      "answer": "갈림길",
+      "definition": "여러 갈래로 갈린 길.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=7517&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-지글지글",
+      "answer": "지글지글",
+      "definition": "적은 양의 액체나 기름 따위가 걸쭉하게 잦아들면서 자꾸 세게 끓는 소리. 또는 그 모양.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=481667&searchKeywordTo=3",
+      "pos": "부사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
     }
   ]
 }

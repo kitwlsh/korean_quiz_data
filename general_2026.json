@@ -28,8 +28,8 @@
       "choices": [
         "버선",
         "사람",
-        "살림",
-        "토끼"
+        "이웃",
+        "재주"
       ],
       "definition": "생각을 하고 언어를 사용하며, 도구를 만들어 쓰고 사회를 이루어 사는 동물.",
       "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=439972&searchKeywordTo=3",
@@ -692,10 +692,10 @@
       "prompt": "오랫동안 자꾸 반복하여 몸에 익어 버린 행동.",
       "answer": "버릇",
       "choices": [
-        "개울",
-        "바다",
         "버릇",
-        "손길"
+        "벼루",
+        "자갈",
+        "팽이"
       ],
       "definition": "오랫동안 자꾸 반복하여 몸에 익어 버린 행동.",
       "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=434034&searchKeywordTo=3",
@@ -765,9 +765,9 @@
       "answer": "수레",
       "choices": [
         "기와",
-        "꽃잎",
+        "노래",
         "수레",
-        "썰매"
+        "어제"
       ],
       "definition": "바퀴를 달아서 굴러가게 만든 기구. 사람이 타거나 짐을 싣는다.",
       "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=447785&searchKeywordTo=3",
@@ -909,8 +909,8 @@
       "answer": "이야기",
       "choices": [
         "강아지",
-        "바람결",
         "손사래",
+        "우스개",
         "이야기"
       ],
       "definition": "어떤 사물이나 사실, 현상에 대하여 일정한 줄거리를 가지고 하는 말이나 글.",
@@ -3016,7 +3016,7 @@
       "choices": [
         "기둥",
         "눈물",
-        "소라",
+        "신발",
         "천둥"
       ],
       "definition": "건축물에서, 주춧돌 위에 세워 보·도리 따위를 받치는 나무. 또는 돌·쇠·벽돌·콘크리트 따위로 모나거나 둥글게 만들어 곧추 높이 세운 것.",
@@ -3050,10 +3050,10 @@
       "prompt": "집채 안에 바닥과 사이를 띄우고 깐 널빤지. 또는 그 널빤지를 깔아 놓은 곳.",
       "answer": "마루",
       "choices": [
-        "겨울",
+        "개울",
         "마루",
-        "벼락",
-        "소라"
+        "소라",
+        "저녁"
       ],
       "definition": "집채 안에 바닥과 사이를 띄우고 깐 널빤지. 또는 그 널빤지를 깔아 놓은 곳.",
       "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=107633&searchKeywordTo=3",
@@ -3503,7 +3503,7 @@
         "돋보기",
         "무지개",
         "손거울",
-        "장난감"
+        "조각배"
       ],
       "definition": "가지고 다니기 편하게 만든 작은 거울.",
       "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=448744&searchKeywordTo=3",
@@ -3556,8 +3556,8 @@
       "choices": [
         "고무줄",
         "달맞이",
-        "메아리",
-        "봄나물"
+        "봄나물",
+        "콩나물"
       ],
       "definition": "봄에 산이나 들에 돋아나는 나물.",
       "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=434700&searchKeywordTo=3",
@@ -4581,9 +4581,9 @@
       "answer": "그림자",
       "choices": [
         "그림자",
-        "달무리",
         "물거품",
-        "아궁이"
+        "아궁이",
+        "콩나물"
       ],
       "definition": "물체가 빛을 가려서 그 물체의 뒷면에 드리워지는 검은 그늘.",
       "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=401104&searchKeywordTo=3",
@@ -4905,9 +4905,9 @@
       "answer": "눈사람",
       "choices": [
         "눈사람",
-        "사다리",
-        "손거울",
-        "콧노래"
+        "소쿠리",
+        "아궁이",
+        "울타리"
       ],
       "definition": "눈을 뭉쳐서 사람 모양으로 만든 것.",
       "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=409855&searchKeywordTo=3",
@@ -5338,8 +5338,8 @@
       "choices": [
         "눈사람",
         "돌다리",
-        "발자취",
-        "사다리"
+        "바구니",
+        "손거울"
       ],
       "definition": "돌로 만든 다리.",
       "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=89288&searchKeywordTo=3",
@@ -5739,6 +5739,222 @@
       ],
       "definition": "자기의 허물을 자기가 알아서 고치기 어려움을 비유적으로 이르는 말.",
       "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=520652&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
+    },
+    {
+      "id": "gen-def-눈치",
+      "kind": "definition",
+      "question": "다음 뜻풀이에 해당하는 낱말은?",
+      "prompt": "남의 마음을 그때그때 상황으로 미루어 알아내는 것.",
+      "answer": "눈치",
+      "choices": [
+        "눈치",
+        "버릇",
+        "사랑",
+        "종이"
+      ],
+      "definition": "남의 마음을 그때그때 상황으로 미루어 알아내는 것.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=410095&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
+    },
+    {
+      "id": "gen-def-마중물",
+      "kind": "definition",
+      "question": "다음 뜻풀이에 해당하는 낱말은?",
+      "prompt": "펌프질을 할 때 물을 끌어 올리기 위하여 위에서 붓는 물.",
+      "answer": "마중물",
+      "choices": [
+        "떡방아",
+        "마중물",
+        "아궁이",
+        "지팡이"
+      ],
+      "definition": "펌프질을 할 때 물을 끌어 올리기 위하여 위에서 붓는 물.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=110061&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
+    },
+    {
+      "id": "gen-def-뒤죽박죽",
+      "kind": "definition",
+      "question": "다음 뜻풀이에 해당하는 낱말은?",
+      "prompt": "여럿이 마구 뒤섞여 엉망이 된 모양. 또는 그 상태.",
+      "answer": "뒤죽박죽",
+      "choices": [
+        "뒤죽박죽",
+        "싱글벙글",
+        "토닥토닥",
+        "티격태격"
+      ],
+      "definition": "여럿이 마구 뒤섞여 엉망이 된 모양. 또는 그 상태.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=93366&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
+    },
+    {
+      "id": "gen-def-하늘",
+      "kind": "definition",
+      "question": "다음 뜻풀이에 해당하는 낱말은?",
+      "prompt": "지평선이나 수평선 위로 보이는 무한대의 넓은 공간.",
+      "answer": "하늘",
+      "choices": [
+        "나루",
+        "노을",
+        "별빛",
+        "하늘"
+      ],
+      "definition": "지평선이나 수평선 위로 보이는 무한대의 넓은 공간.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=503497&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
+    },
+    {
+      "id": "gen-def-메아리",
+      "kind": "definition",
+      "question": "다음 뜻풀이에 해당하는 낱말은?",
+      "prompt": "울려 퍼져 가던 소리가 산이나 절벽 같은 데에 부딪쳐 되울리는 소리.",
+      "answer": "메아리",
+      "choices": [
+        "땅거미",
+        "메아리",
+        "판소리",
+        "할미꽃"
+      ],
+      "definition": "울려 퍼져 가던 소리가 산이나 절벽 같은 데에 부딪쳐 되울리는 소리.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=425207&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
+    },
+    {
+      "id": "gen-def-뭉게뭉게",
+      "kind": "definition",
+      "question": "다음 뜻풀이에 해당하는 낱말은?",
+      "prompt": "연기나 구름 따위가 크게 둥근 모양을 이루면서 잇따라 나오는 모양.",
+      "answer": "뭉게뭉게",
+      "choices": [
+        "가만가만",
+        "뭉게뭉게",
+        "소곤소곤",
+        "알쏭달쏭"
+      ],
+      "definition": "연기나 구름 따위가 크게 둥근 모양을 이루면서 잇따라 나오는 모양.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=129031&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
+    },
+    {
+      "id": "gen-idiom-범",
+      "kind": "idiom",
+      "question": "다음 뜻의 관용구는?",
+      "prompt": "매우 위태한 지경을 비유적으로 이르는 말.",
+      "answer": "범의 아가리",
+      "choices": [
+        "범의 아가리",
+        "범의 아가리를[입을] 벗어나다",
+        "범의 어금니",
+        "범의 차반"
+      ],
+      "definition": "매우 위태한 지경을 비유적으로 이르는 말.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=528028&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
+    },
+    {
+      "id": "gen-idiom-이마",
+      "kind": "idiom",
+      "question": "다음 뜻의 관용구는?",
+      "prompt": "몸을 많이 숙이다.",
+      "answer": "이마가 땅에 닿다",
+      "choices": [
+        "이마가 땅에 닿다",
+        "이마를 마주하다[맞대다]",
+        "이마에 내 천(川) 자를 쓰다[그리다]",
+        "이마에 와 닿다"
+      ],
+      "definition": "몸을 많이 숙이다.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=531006&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
+    },
+    {
+      "id": "gen-idiom-낯",
+      "kind": "idiom",
+      "question": "다음 뜻의 관용구는?",
+      "prompt": "남을 떳떳이 대하다.",
+      "answer": "낯(을) 들다",
+      "choices": [
+        "낯(을) 들다",
+        "낯(이) 두껍다",
+        "낯을 돌리다",
+        "낯을 못 들다"
+      ],
+      "definition": "남을 떳떳이 대하다.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=520221&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
+    },
+    {
+      "id": "gen-proverb-하루",
+      "kind": "proverb",
+      "question": "다음 뜻의 속담은?",
+      "prompt": "하루가 삼 년과 같다는 뜻으로, 짧은 시간이 매우 길게 느껴짐을 비유적으로 이르는 말.",
+      "answer": "하루가 여삼추(라)",
+      "choices": [
+        "하루 굶은 것은 몰라도 헐벗은 것은 안다",
+        "하루 물림이 열흘 간다",
+        "하루가 여삼추(라)",
+        "하루가 열흘 맞잡이"
+      ],
+      "definition": "하루가 삼 년과 같다는 뜻으로, 짧은 시간이 매우 길게 느껴짐을 비유적으로 이르는 말.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=532827&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
+    },
+    {
+      "id": "gen-proverb-개구리",
+      "kind": "proverb",
+      "question": "다음 뜻의 속담은?",
+      "prompt": "물에 사는 개구리의 낯에 물을 끼얹어 보았자 개구리가 놀랄 일이 아니라는 뜻으로, 어떤 자극을 주어도 그 자극이 조금도 먹혀들지 아니하거나 어떤 처사를 당하여도 태연함을 이르는 말.",
+      "answer": "개구리 낯짝에 물 붓기",
+      "choices": [
+        "개구리 낯짝에 물 붓기",
+        "개구리 대가리에 찬물 끼얹기",
+        "개구리 삼킨 뱀의 배",
+        "개구리도 옴쳐야 뛴다"
+      ],
+      "definition": "물에 사는 개구리의 낯에 물을 끼얹어 보았자 개구리가 놀랄 일이 아니라는 뜻으로, 어떤 자극을 주어도 그 자극이 조금도 먹혀들지 아니하거나 어떤 처사를 당하여도 태연함을 이르는 말.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=525269&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
+    },
+    {
+      "id": "gen-proverb-원숭이",
+      "kind": "proverb",
+      "question": "다음 뜻의 속담은?",
+      "prompt": "아무리 익숙하고 잘하는 사람이라도 간혹 실수할 때가 있음을 비유적으로 이르는 말.",
+      "answer": "원숭이도 나무에서 떨어진다",
+      "choices": [
+        "원숭이 똥구멍같이 말갛다",
+        "원숭이 볼기짝인가",
+        "원숭이도 나무에서 떨어진다",
+        "원숭이의 고기 재판하듯"
+      ],
+      "definition": "아무리 익숙하고 잘하는 사람이라도 간혹 실수할 때가 있음을 비유적으로 이르는 말.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=530843&searchKeywordTo=3",
       "rule": "",
       "note": "",
       "level": "normal"
