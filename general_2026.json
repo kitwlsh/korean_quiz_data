@@ -478,7 +478,7 @@
       "choices": [
         "고개",
         "그늘",
-        "소라",
+        "지붕",
         "천둥"
       ],
       "definition": "어두운 부분.",
@@ -530,10 +530,10 @@
       "prompt": "지구 위에서 육지를 제외한 부분으로 짠물이 괴어 하나로 이어진 넓고 큰 부분. 지구 표면적의 약 70.8%를 차지하는데, 이는 육지 면적의 2.43배이다.",
       "answer": "바다",
       "choices": [
-        "그늘",
+        "기와",
         "바다",
-        "사랑",
-        "썰매"
+        "신발",
+        "지붕"
       ],
       "definition": "지구 위에서 육지를 제외한 부분으로 짠물이 괴어 하나로 이어진 넓고 큰 부분. 지구 표면적의 약 70.8%를 차지하는데, 이는 육지 면적의 2.43배이다.",
       "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=430018&searchKeywordTo=3",
@@ -2979,9 +2979,9 @@
       "answer": "지붕",
       "choices": [
         "고개",
-        "마당",
-        "모래",
-        "지붕"
+        "멍석",
+        "지붕",
+        "처마"
       ],
       "definition": "집의 맨 꼭대기 부분을 덮어 씌우는 덮개.",
       "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=484100&searchKeywordTo=3",
@@ -3015,8 +3015,8 @@
       "answer": "기둥",
       "choices": [
         "기둥",
-        "눈물",
-        "신발",
+        "다락",
+        "절구",
         "천둥"
       ],
       "definition": "건축물에서, 주춧돌 위에 세워 보·도리 따위를 받치는 나무. 또는 돌·쇠·벽돌·콘크리트 따위로 모나거나 둥글게 만들어 곧추 높이 세운 것.",
@@ -3411,8 +3411,8 @@
       "answer": "가방",
       "choices": [
         "가방",
-        "다락",
         "신발",
+        "종이",
         "한숨"
       ],
       "definition": "물건을 넣어 들거나 메고 다닐 수 있게 만든 용구. 가죽이나 천, 비닐 따위로 만든다.",
@@ -5955,6 +5955,222 @@
       ],
       "definition": "아무리 익숙하고 잘하는 사람이라도 간혹 실수할 때가 있음을 비유적으로 이르는 말.",
       "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=530843&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
+    },
+    {
+      "id": "gen-def-구슬",
+      "kind": "definition",
+      "question": "다음 뜻풀이에 해당하는 낱말은?",
+      "prompt": "보석이나 진주 따위로 둥글게 만든 물건. 흔히 장신구로 쓴다.",
+      "answer": "구슬",
+      "choices": [
+        "가을",
+        "구슬",
+        "그물",
+        "종이"
+      ],
+      "definition": "보석이나 진주 따위로 둥글게 만든 물건. 흔히 장신구로 쓴다.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=400009&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
+    },
+    {
+      "id": "gen-def-모닥불",
+      "kind": "definition",
+      "question": "다음 뜻풀이에 해당하는 낱말은?",
+      "prompt": "잎나무나 검불 따위를 모아 놓고 피우는 불.",
+      "answer": "모닥불",
+      "choices": [
+        "가시밭",
+        "모닥불",
+        "올챙이",
+        "회오리"
+      ],
+      "definition": "잎나무나 검불 따위를 모아 놓고 피우는 불.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=425474&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
+    },
+    {
+      "id": "gen-def-반짝반짝",
+      "kind": "definition",
+      "question": "다음 뜻풀이에 해당하는 낱말은?",
+      "prompt": "작은 빛이 잠깐 잇따라 나타났다가 사라지는 모양.",
+      "answer": "반짝반짝",
+      "choices": [
+        "꾸벅꾸벅",
+        "반짝반짝",
+        "살랑살랑",
+        "울긋불긋"
+      ],
+      "definition": "작은 빛이 잠깐 잇따라 나타났다가 사라지는 모양.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=427340&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
+    },
+    {
+      "id": "gen-def-방울",
+      "kind": "definition",
+      "question": "다음 뜻풀이에 해당하는 낱말은?",
+      "prompt": "작고 둥글게 맺힌 액체 덩어리.",
+      "answer": "방울",
+      "choices": [
+        "구름",
+        "기둥",
+        "방울",
+        "입김"
+      ],
+      "definition": "작고 둥글게 맺힌 액체 덩어리.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=431920&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
+    },
+    {
+      "id": "gen-def-물거품",
+      "kind": "definition",
+      "question": "다음 뜻풀이에 해당하는 낱말은?",
+      "prompt": "물이 다른 물이나 물체에 부딪쳐서 생기는 거품.",
+      "answer": "물거품",
+      "choices": [
+        "그림자",
+        "물거품",
+        "잔가지",
+        "회오리"
+      ],
+      "definition": "물이 다른 물이나 물체에 부딪쳐서 생기는 거품.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=424634&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
+    },
+    {
+      "id": "gen-def-보슬보슬",
+      "kind": "definition",
+      "question": "다음 뜻풀이에 해당하는 낱말은?",
+      "prompt": "눈이나 비가 가늘고 성기게 조용히 내리는 모양.",
+      "answer": "보슬보슬",
+      "choices": [
+        "반짝반짝",
+        "보슬보슬",
+        "오들오들",
+        "하늘하늘"
+      ],
+      "definition": "눈이나 비가 가늘고 성기게 조용히 내리는 모양.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=144791&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
+    },
+    {
+      "id": "gen-idiom-숨",
+      "kind": "idiom",
+      "question": "다음 뜻의 관용구는?",
+      "prompt": "‘죽다’를 완곡하게 이르는 말.",
+      "answer": "숨(을) 거두다",
+      "choices": [
+        "숨(을) 거두다",
+        "숨(을) 고다",
+        "숨(을) 끊다",
+        "숨(을) 넘기다"
+      ],
+      "definition": "‘죽다’를 완곡하게 이르는 말.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=529512&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
+    },
+    {
+      "id": "gen-idiom-오금",
+      "kind": "idiom",
+      "question": "다음 뜻의 관용구는?",
+      "prompt": "큰소리치며 장담하던 사람이 그와 반대되는 말이나 행동을 할 때에, 장담하던 말을 빌미로 삼아 몹시 논박하다.",
+      "answer": "오금(을) 박다",
+      "choices": [
+        "오금(을) 박다",
+        "오금(이) 뜨다",
+        "오금(이) 박히다",
+        "오금아 날 살려라"
+      ],
+      "definition": "큰소리치며 장담하던 사람이 그와 반대되는 말이나 행동을 할 때에, 장담하던 말을 빌미로 삼아 몹시 논박하다.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=523307&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
+    },
+    {
+      "id": "gen-idiom-꽁무니",
+      "kind": "idiom",
+      "question": "다음 뜻의 관용구는?",
+      "prompt": "슬그머니 피하여 물러나다.",
+      "answer": "꽁무니(를) 빼다",
+      "choices": [
+        "꽁무니(가) 빠지게",
+        "꽁무니(를) 빼다",
+        "꽁무니(를) 사리다",
+        "꽁무니를 따라다니다"
+      ],
+      "definition": "슬그머니 피하여 물러나다.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=525945&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
+    },
+    {
+      "id": "gen-proverb-범",
+      "kind": "proverb",
+      "question": "다음 뜻의 속담은?",
+      "prompt": "뜻하는 성과를 얻으려면 그에 마땅한 일을 하여야 함을 비유적으로 이르는 말.",
+      "answer": "범(의) 굴에 들어가야 범을 잡는다",
+      "choices": [
+        "범 가는 데 바람 간다",
+        "범 나비 잡아먹듯",
+        "범(의) 굴에 들어가야 범을 잡는다",
+        "범도 보기 전에 똥을 싼다"
+      ],
+      "definition": "뜻하는 성과를 얻으려면 그에 마땅한 일을 하여야 함을 비유적으로 이르는 말.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=527969&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
+    },
+    {
+      "id": "gen-proverb-산",
+      "kind": "proverb",
+      "question": "다음 뜻의 속담은?",
+      "prompt": "산에 있는 까마귀가 산에 있는 절에서 염불하는 것을 하도 많이 보고 들어서 염불하는 흉내를 낸다는 뜻으로, 무엇을 전혀 모르던 사람도 오랫동안 보고 듣노라면 제법 따라 할 수 있게 됨을 비유적으로 이르는 말.",
+      "answer": "산 까마귀 염불한다",
+      "choices": [
+        "산 까마귀 염불한다",
+        "산 넘어 산이다",
+        "산 놈의 계집은 범도 안 물어 간다",
+        "산도 허물고 바다도 메울 기세"
+      ],
+      "definition": "산에 있는 까마귀가 산에 있는 절에서 염불하는 것을 하도 많이 보고 들어서 염불하는 흉내를 낸다는 뜻으로, 무엇을 전혀 모르던 사람도 오랫동안 보고 듣노라면 제법 따라 할 수 있게 됨을 비유적으로 이르는 말.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=522143&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
+    },
+    {
+      "id": "gen-proverb-우물",
+      "kind": "proverb",
+      "question": "다음 뜻의 속담은?",
+      "prompt": "성미가 몹시 급함을 비꼬는 말.",
+      "answer": "우물 들고 마시겠다",
+      "choices": [
+        "우물 들고 마시겠다",
+        "우물 밑에 똥 누기",
+        "우물 안 개구리[고기]",
+        "우물에 가 숭늉 찾는다"
+      ],
+      "definition": "성미가 몹시 급함을 비꼬는 말.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=530903&searchKeywordTo=3",
       "rule": "",
       "note": "",
       "level": "normal"

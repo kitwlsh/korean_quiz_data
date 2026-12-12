@@ -4280,6 +4280,126 @@
       "choices": [],
       "accepted": [],
       "level": "normal"
+    },
+    {
+      "id": "cho-짚신",
+      "answer": "짚신",
+      "definition": "볏짚으로 삼아 만든 신. 가는 새끼를 꼬아 날을 삼고 총과 돌기총으로 울을 삼아 만든다.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=486749&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-고갯길",
+      "answer": "고갯길",
+      "definition": "고개를 넘나들도록 나 있는 길.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=393366&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-차곡차곡",
+      "answer": "차곡차곡",
+      "definition": "물건을 가지런히 겹쳐 쌓거나 포개는 모양.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=483940&searchKeywordTo=3",
+      "pos": "부사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-처마",
+      "answer": "처마",
+      "definition": "지붕이 도리 밖으로 내민 부분.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=324398&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-구슬땀",
+      "answer": "구슬땀",
+      "definition": "구슬처럼 방울방울 맺힌 땀.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=37039&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-콩닥콩닥",
+      "answer": "콩닥콩닥",
+      "definition": "심리적인 충격을 받아 가슴이 자꾸 세차게 뛰는 소리. 또는 그 모양.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=339029&searchKeywordTo=3",
+      "pos": "부사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-텃밭",
+      "answer": "텃밭",
+      "definition": "집터에 딸리거나 집 가까이 있는 밭.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=494493&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-꽃망울",
+      "answer": "꽃망울",
+      "definition": "아직 피지 아니한 어린 꽃봉오리.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=406070&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-토닥토닥",
+      "answer": "토닥토닥",
+      "definition": "잘 울리지 아니하는 물체를 잇따라 가볍게 두드리는 소리. 또는 그 모양. ‘도닥도닥’보다 거센 느낌을 준다.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=496177&searchKeywordTo=3",
+      "pos": "부사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-파도",
+      "answer": "파도",
+      "definition": "바다에 이는 물결.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=499093&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-눈사태",
+      "answer": "눈사태",
+      "definition": "많이 쌓였던 눈이 갑자기 무너지거나 빠른 속도로 미끄러져 내리는 현상. 또는 그 눈.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=409856&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-펄럭펄럭",
+      "answer": "펄럭펄럭",
+      "definition": "바람에 잇따라 빠르고 힘차게 나부끼는 소리. 또는 그 모양.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=497959&searchKeywordTo=3",
+      "pos": "부사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
     }
   ]
 }
