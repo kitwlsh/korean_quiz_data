@@ -279,9 +279,9 @@
       "answer": "안개",
       "choices": [
         "구름",
-        "벼락",
         "안개",
-        "지붕"
+        "지붕",
+        "호롱"
       ],
       "definition": "지표면 가까이에 아주 작은 물방울이 부옇게 떠 있는 현상.",
       "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=216005&searchKeywordTo=3",
@@ -980,9 +980,9 @@
       "prompt": "공중에 떠 있는 물방울이 햇빛을 받아 나타나는, 반원 모양의 일곱 빛깔의 줄. 흔히 비가 그친 뒤 태양의 반대쪽에서 나타난다. 보통 바깥쪽에서부터 빨강, 주황, 노랑, 초록, 파랑, 남색, 보라의 차례이다.",
       "answer": "무지개",
       "choices": [
+        "굼벵이",
+        "돋보기",
         "무지개",
-        "물보라",
-        "봉숭아",
         "피붙이"
       ],
       "definition": "공중에 떠 있는 물방울이 햇빛을 받아 나타나는, 반원 모양의 일곱 빛깔의 줄. 흔히 비가 그친 뒤 태양의 반대쪽에서 나타난다. 보통 바깥쪽에서부터 빨강, 주황, 노랑, 초록, 파랑, 남색, 보라의 차례이다.",
@@ -1466,9 +1466,9 @@
       "prompt": "국화과의 여러해살이풀. 원줄기는 없고 이른 봄에 뿌리에서 깃 모양으로 깊이 갈라진 잎이 배게 난다. 높이 30cm 정도의 꽃줄기 끝에 누런 꽃이 4~5월에 두상(頭狀) 화서로 피는데 밤에는 오므라든다. 씨는 수과(瘦果)로 흰 갓털이 있어 바람에 날려 멀리 퍼진다. 잎은 식용하고 꽃 피기 전의 뿌리와 줄기는 한방에서 땀을 내게 하거나 강장(強壯)하는 약으로 쓴다. 한국, 중국 등지에 분포한다.",
       "answer": "민들레",
       "choices": [
+        "담쟁이",
         "민들레",
-        "봉숭아",
-        "하소연",
+        "올챙이",
         "할미꽃"
       ],
       "definition": "국화과의 여러해살이풀. 원줄기는 없고 이른 봄에 뿌리에서 깃 모양으로 깊이 갈라진 잎이 배게 난다. 높이 30cm 정도의 꽃줄기 끝에 누런 꽃이 4~5월에 두상(頭狀) 화서로 피는데 밤에는 오므라든다. 씨는 수과(瘦果)로 흰 갓털이 있어 바람에 날려 멀리 퍼진다. 잎은 식용하고 꽃 피기 전의 뿌리와 줄기는 한방에서 땀을 내게 하거나 강장(強壯)하는 약으로 쓴다. 한국, 중국 등지에 분포한다.",
@@ -1520,10 +1520,10 @@
       "prompt": "봉선화과의 한해살이풀. 줄기는 높이가 60cm 정도 되는 고성종(高性種)과 25~40cm로 낮은 왜성종(矮性種)이 있는데, 곧게 서며 살이 찌고 밑에는 마디가 있으며 막뿌리가 나오기도 한다. 잎은 어긋나고 피침 모양으로 잔톱니가 있다. 7~10월에 잎겨드랑이에서 나온 2~3개의 가는 꽃자루 끝에 붉은색, 흰색, 분홍색, 누런색 따위의 꽃이 아래로 늘어져서 핀다. 열매는 삭과(蒴果)로 잔털이 있으며, 익으면 탄성에 의하여 다섯 조각으로 갈라져 누런 갈색의 씨가 튀어 나와 먼 곳까지 퍼져 나간다. 꽃잎을 따서 백반, 소금 따위와 함께 찧어 손톱에 붉게 물을 들이기도 한다. 인도, 동남아시아가 원산지로 전 세계에서 관상용으로 재배한다.",
       "answer": "봉숭아",
       "choices": [
-        "민들레",
+        "꽹과리",
+        "담쟁이",
         "봉숭아",
-        "할미꽃",
-        "허깨비"
+        "할미꽃"
       ],
       "definition": "봉선화과의 한해살이풀. 줄기는 높이가 60cm 정도 되는 고성종(高性種)과 25~40cm로 낮은 왜성종(矮性種)이 있는데, 곧게 서며 살이 찌고 밑에는 마디가 있으며 막뿌리가 나오기도 한다. 잎은 어긋나고 피침 모양으로 잔톱니가 있다. 7~10월에 잎겨드랑이에서 나온 2~3개의 가는 꽃자루 끝에 붉은색, 흰색, 분홍색, 누런색 따위의 꽃이 아래로 늘어져서 핀다. 열매는 삭과(蒴果)로 잔털이 있으며, 익으면 탄성에 의하여 다섯 조각으로 갈라져 누런 갈색의 씨가 튀어 나와 먼 곳까지 퍼져 나간다. 꽃잎을 따서 백반, 소금 따위와 함께 찧어 손톱에 붉게 물을 들이기도 한다. 인도, 동남아시아가 원산지로 전 세계에서 관상용으로 재배한다.",
       "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=147904&searchKeywordTo=3",
@@ -1575,9 +1575,9 @@
       "answer": "개나리",
       "choices": [
         "개나리",
+        "담쟁이",
         "민들레",
-        "봉숭아",
-        "할아범"
+        "장난감"
       ],
       "definition": "물푸레나뭇과의 낙엽 활엽 관목. 높이는 2~3미터이며, 잎은 마주난다. 이른 봄에 잎보다 먼저 노란 꽃이 피고 9월에 삭과(蒴果)인 열매를 맺는데, 옴·여드름·종기·연주창 따위에 약재로 쓰인다. 흔히 울타리용으로 재배한다. 우리나라 특산종이고 중국, 일본 등지에는 다른 변종이 분포한다.",
       "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=10115&searchKeywordTo=3",
@@ -3232,8 +3232,8 @@
       "choices": [
         "곳간",
         "대문",
-        "옹기",
-        "우박"
+        "우박",
+        "화로"
       ],
       "definition": "큰 문. 주로, 한 집의 주가 되는 출입문을 이른다.",
       "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=411783&searchKeywordTo=3",
@@ -3356,10 +3356,10 @@
       "prompt": "풀과 나무의 작은 가지. 또는 자질구레한 가지.",
       "answer": "잔가지",
       "choices": [
-        "돌멩이",
-        "여우비",
+        "도시락",
+        "오솔길",
         "잔가지",
-        "할미꽃"
+        "지렁이"
       ],
       "definition": "풀과 나무의 작은 가지. 또는 자질구레한 가지.",
       "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=475812&searchKeywordTo=3",
@@ -4564,7 +4564,7 @@
       "choices": [
         "굼벵이",
         "물거품",
-        "얼레빗",
+        "솔방울",
         "함박눈"
       ],
       "definition": "매미의 애벌레나 꽃무지, 풍뎅이와 같은 딱정벌레목의 애벌레. 주로 땅속에 살며, 몸통이 굵고 다리가 짧아 동작이 느리다.",
@@ -4617,8 +4617,8 @@
       "answer": "나룻배",
       "choices": [
         "나룻배",
-        "돌멩이",
-        "뒷걸음",
+        "손거울",
+        "어깨춤",
         "조각배"
       ],
       "definition": "나루와 나루 사이를 오가며 사람이나 짐 따위를 실어 나르는 작은 배.",
@@ -5390,10 +5390,10 @@
       "prompt": "두꺼빗과의 양서류. 모양은 개구리와 비슷하나 크기는 그보다 크며 몸은 어두운 갈색 또는 황갈색에 짙은 얼룩무늬가 있다. 등에는 많은 융기가 있으며 적을 만나면 흰색의 독액을 분비한다. 한국, 일본, 중국, 러시아 등지에 분포한다.",
       "answer": "두꺼비",
       "choices": [
+        "담쟁이",
         "두꺼비",
-        "새끼줄",
-        "종달새",
-        "할미꽃"
+        "빨랫줄",
+        "종달새"
       ],
       "definition": "두꺼빗과의 양서류. 모양은 개구리와 비슷하나 크기는 그보다 크며 몸은 어두운 갈색 또는 황갈색에 짙은 얼룩무늬가 있다. 등에는 많은 융기가 있으며 적을 만나면 흰색의 독액을 분비한다. 한국, 일본, 중국, 러시아 등지에 분포한다.",
       "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=414595&searchKeywordTo=3",
@@ -5552,9 +5552,9 @@
       "prompt": "하늘에 떠다니는 구름.",
       "answer": "뜬구름",
       "choices": [
+        "달무리",
         "뜬구름",
-        "맞장구",
-        "밤하늘",
+        "매미채",
         "회오리"
       ],
       "definition": "하늘에 떠다니는 구름.",
@@ -5824,8 +5824,8 @@
       "choices": [
         "땅거미",
         "메아리",
-        "판소리",
-        "할미꽃"
+        "발자취",
+        "봄나물"
       ],
       "definition": "울려 퍼져 가던 소리가 산이나 절벽 같은 데에 부딪쳐 되울리는 소리.",
       "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=425207&searchKeywordTo=3",
@@ -6021,7 +6021,7 @@
       "answer": "방울",
       "choices": [
         "구름",
-        "기둥",
+        "구슬",
         "방울",
         "입김"
       ],
@@ -6041,7 +6041,7 @@
         "그림자",
         "물거품",
         "잔가지",
-        "회오리"
+        "콩나물"
       ],
       "definition": "물이 다른 물이나 물체에 부딪쳐서 생기는 거품.",
       "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=424634&searchKeywordTo=3",
@@ -6171,6 +6171,222 @@
       ],
       "definition": "성미가 몹시 급함을 비꼬는 말.",
       "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=530903&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
+    },
+    {
+      "id": "gen-def-물결",
+      "kind": "definition",
+      "question": "다음 뜻풀이에 해당하는 낱말은?",
+      "prompt": "물이 움직여 그 표면이 올라갔다 내려왔다 하는 운동. 또는 그 모양.",
+      "answer": "물결",
+      "choices": [
+        "물결",
+        "발길",
+        "빨래",
+        "서리"
+      ],
+      "definition": "물이 움직여 그 표면이 올라갔다 내려왔다 하는 운동. 또는 그 모양.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=424611&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
+    },
+    {
+      "id": "gen-def-물방울",
+      "kind": "definition",
+      "question": "다음 뜻풀이에 해당하는 낱말은?",
+      "prompt": "작고 동글동글한 물의 덩이.",
+      "answer": "물방울",
+      "choices": [
+        "나룻배",
+        "물방울",
+        "옹달샘",
+        "조약돌"
+      ],
+      "definition": "작고 동글동글한 물의 덩이.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=425011&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
+    },
+    {
+      "id": "gen-def-살랑살랑",
+      "kind": "definition",
+      "question": "다음 뜻풀이에 해당하는 낱말은?",
+      "prompt": "조금 사늘한 바람이 가볍게 자꾸 부는 모양.",
+      "answer": "살랑살랑",
+      "choices": [
+        "살랑살랑",
+        "오들오들",
+        "우물쭈물",
+        "콩닥콩닥"
+      ],
+      "definition": "조금 사늘한 바람이 가볍게 자꾸 부는 모양.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=446419&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
+    },
+    {
+      "id": "gen-def-꽃잎",
+      "kind": "definition",
+      "question": "다음 뜻풀이에 해당하는 낱말은?",
+      "prompt": "꽃을 이루고 있는 낱낱의 조각 잎.",
+      "answer": "꽃잎",
+      "choices": [
+        "꽃잎",
+        "눈길",
+        "살림",
+        "서리"
+      ],
+      "definition": "꽃을 이루고 있는 낱낱의 조각 잎.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=401377&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
+    },
+    {
+      "id": "gen-def-바가지",
+      "kind": "definition",
+      "question": "다음 뜻풀이에 해당하는 낱말은?",
+      "prompt": "박을 두 쪽으로 쪼개거나 또는 나무나 플라스틱으로 그와 비슷하게 만들어 물을 푸거나 물건을 담는 데 쓰는 그릇.",
+      "answer": "바가지",
+      "choices": [
+        "들기름",
+        "바가지",
+        "울타리",
+        "콩나물"
+      ],
+      "definition": "박을 두 쪽으로 쪼개거나 또는 나무나 플라스틱으로 그와 비슷하게 만들어 물을 푸거나 물건을 담는 데 쓰는 그릇.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=428244&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
+    },
+    {
+      "id": "gen-def-소곤소곤",
+      "kind": "definition",
+      "question": "다음 뜻풀이에 해당하는 낱말은?",
+      "prompt": "남이 알아듣지 못하도록 작은 목소리로 자꾸 가만가만 이야기하는 소리. 또는 그 모양.",
+      "answer": "소곤소곤",
+      "choices": [
+        "소곤소곤",
+        "알쏭달쏭",
+        "펄럭펄럭",
+        "흥얼흥얼"
+      ],
+      "definition": "남이 알아듣지 못하도록 작은 목소리로 자꾸 가만가만 이야기하는 소리. 또는 그 모양.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=185330&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
+    },
+    {
+      "id": "gen-idiom-창자",
+      "kind": "idiom",
+      "question": "다음 뜻의 관용구는?",
+      "prompt": "(속되게) 하는 짓이 줏대가 없고 온당하지 못하다.",
+      "answer": "창자(가) 빠지다",
+      "choices": [
+        "창자(가) 빠지다",
+        "창자가 끊어지다",
+        "창자가 미어지다",
+        "창자를 끊다"
+      ],
+      "definition": "(속되게) 하는 짓이 줏대가 없고 온당하지 못하다.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=524349&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
+    },
+    {
+      "id": "gen-idiom-똥",
+      "kind": "idiom",
+      "question": "다음 뜻의 관용구는?",
+      "prompt": "(낮잡는 뜻으로) 방귀를 뀌다.",
+      "answer": "똥(을) 뀌다",
+      "choices": [
+        "똥(을) 뀌다",
+        "똥(을) 밟다",
+        "똥(을) 싸다",
+        "똥(이) 되다"
+      ],
+      "definition": "(낮잡는 뜻으로) 방귀를 뀌다.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=527177&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
+    },
+    {
+      "id": "gen-idiom-눈물",
+      "kind": "idiom",
+      "question": "다음 뜻의 관용구는?",
+      "prompt": "울음을 그치다.",
+      "answer": "눈물(을) 거두다",
+      "choices": [
+        "눈물(을) 거두다",
+        "눈물(을) 머금다",
+        "눈물(을) 짜다",
+        "눈물(이) 없다"
+      ],
+      "definition": "울음을 그치다.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=526446&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
+    },
+    {
+      "id": "gen-proverb-구멍",
+      "kind": "proverb",
+      "question": "다음 뜻의 속담은?",
+      "prompt": "무슨 일이고 간에 조건과 사정을 보아 가며 거기에 알맞게 일을 하여야 함을 비유적으로 이르는 말.",
+      "answer": "구멍 보고 쐐기를 깎아라",
+      "choices": [
+        "구멍 보고 쐐기를 깎아라",
+        "구멍 보아 가며 말뚝[쐐기] 깎는다",
+        "구멍은 깎을수록 커진다",
+        "구멍을 파는 데는 칼이 끌만 못하고, 쥐 잡는 데는 천리마[용마]가 고양이만 못하다"
+      ],
+      "definition": "무슨 일이고 간에 조건과 사정을 보아 가며 거기에 알맞게 일을 하여야 함을 비유적으로 이르는 말.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=525456&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
+    },
+    {
+      "id": "gen-proverb-꿩",
+      "kind": "proverb",
+      "question": "다음 뜻의 속담은?",
+      "prompt": "소식이 전혀 없음을 비유적으로 이르는 말.",
+      "answer": "꿩 구워 먹은 소식",
+      "choices": [
+        "꿩 구워 먹은 소식",
+        "꿩 구워 먹은 자리",
+        "꿩 구워 먹은 자리엔 재나 있지",
+        "꿩 놓친 매"
+      ],
+      "definition": "소식이 전혀 없음을 비유적으로 이르는 말.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=526146&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
+    },
+    {
+      "id": "gen-proverb-까마귀",
+      "kind": "proverb",
+      "question": "다음 뜻의 속담은?",
+      "prompt": "겉모양이 허술하고 누추하여도 마음까지 악할 리는 없음을 비유적으로 이르는 말.",
+      "answer": "까마귀가 검기로 마음[살/속]도 검겠나",
+      "choices": [
+        "까마귀가 검기로 마음[살/속]도 검겠나",
+        "까마귀가 검어도 살은 희다[아니 검다]",
+        "까마귀가 까치집을 뺏는다",
+        "까마귀가 메밀[고욤/보리/오디]을 마다한다[마다할까]"
+      ],
+      "definition": "겉모양이 허술하고 누추하여도 마음까지 악할 리는 없음을 비유적으로 이르는 말.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=525658&searchKeywordTo=3",
       "rule": "",
       "note": "",
       "level": "normal"
