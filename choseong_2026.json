@@ -4520,6 +4520,136 @@
       "choices": [],
       "accepted": [],
       "level": "normal"
+    },
+    {
+      "id": "cho-개울",
+      "answer": "개울",
+      "definition": "골짜기나 들에 흐르는 작은 물줄기.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=11120&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [
+        "가을",
+        "개울",
+        "거울",
+        "겨울"
+      ],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-먹구름",
+      "answer": "먹구름",
+      "definition": "몹시 검은 구름.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=424314&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [
+        "막걸리",
+        "먹구름",
+        "문고리",
+        "밑거름"
+      ],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-각주구검",
+      "answer": "각주구검",
+      "definition": "융통성 없이 현실에 맞지 않는 낡은 생각을 고집하는 어리석음을 이르는 말. 초나라 사람이 배에서 칼을 물속에 떨어뜨리고 그 위치를 뱃전에 표시하였다가 나중에 배가 움직인 것을 생각하지 않고 칼을 찾았다는 데서 유래한다. ≪여씨춘추≫의 <찰금편(察今篇)>에 나오는 말이다.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=390663&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-고삐",
+      "answer": "고삐",
+      "definition": "말이나 소를 몰거나 부리려고 재갈이나 코뚜레, 굴레에 잡아매는 줄.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=24990&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-물안개",
+      "answer": "물안개",
+      "definition": "강이나 호수, 바다 따위에서 피어오르는 안개.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=128655&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-개과천선",
+      "answer": "개과천선",
+      "definition": "지난날의 잘못이나 허물을 고쳐 올바르고 착하게 됨.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=389062&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-곳간",
+      "answer": "곳간",
+      "definition": "물건을 간직하여 두는 곳.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=394689&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-빨랫줄",
+      "answer": "빨랫줄",
+      "definition": "빨래를 널어 말리려고 다는 줄.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=166251&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-근묵자흑",
+      "answer": "근묵자흑",
+      "definition": "먹을 가까이하는 사람은 검어진다는 뜻으로, 나쁜 사람과 가까이 지내면 나쁜 버릇에 물들기 쉬움을 비유적으로 이르는 말.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=46107&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-김치",
+      "answer": "김치",
+      "definition": "소금에 절인 배추나 무 따위를 고춧가루, 파, 마늘 따위의 양념에 버무린 뒤 발효를 시킨 음식. 재료와 조리 방법에 따라 많은 종류가 있다.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=52827&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-사랑채",
+      "answer": "사랑채",
+      "definition": "사랑으로 쓰는 집채.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=436370&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-금의환향",
+      "answer": "금의환향",
+      "definition": "비단옷을 입고 고향에 돌아온다는 뜻으로, 출세를 하여 고향에 돌아가거나 돌아옴을 비유적으로 이르는 말.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=401953&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
     }
   ]
 }

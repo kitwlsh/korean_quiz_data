@@ -278,10 +278,10 @@
       "prompt": "지표면 가까이에 아주 작은 물방울이 부옇게 떠 있는 현상.",
       "answer": "안개",
       "choices": [
+        "개울",
         "구름",
         "안개",
-        "지붕",
-        "호롱"
+        "짚신"
       ],
       "definition": "지표면 가까이에 아주 작은 물방울이 부옇게 떠 있는 현상.",
       "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=216005&searchKeywordTo=3",
@@ -674,10 +674,10 @@
       "prompt": "공중의 전기와 땅 위의 물체에 흐르는 전기 사이에 방전 작용으로 일어나는 자연 현상.",
       "answer": "벼락",
       "choices": [
-        "구름",
         "벼락",
         "서리",
-        "처마"
+        "소라",
+        "첫눈"
       ],
       "definition": "공중의 전기와 땅 위의 물체에 흐르는 전기 사이에 방전 작용으로 일어나는 자연 현상.",
       "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=435533&searchKeywordTo=3",
@@ -1034,7 +1034,7 @@
       "prompt": "바람 앞의 등불이라는 뜻으로, 사물이 매우 위태로운 처지에 놓여 있음을 비유적으로 이르는 말.",
       "answer": "풍전등화",
       "choices": [
-        "과유불급",
+        "금상첨화",
         "동병상련",
         "풍전등화",
         "횡설수설"
@@ -1234,8 +1234,8 @@
       "choices": [
         "오리무중",
         "유비무환",
-        "타산지석",
-        "호시탐탐"
+        "청출어람",
+        "토사구팽"
       ],
       "definition": "미리 준비가 되어 있으면 걱정할 것이 없음. ≪서경≫의 <열명편>에 나오는 말이다.",
       "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=252854&searchKeywordTo=3",
@@ -1268,10 +1268,10 @@
       "prompt": "간사한 꾀로 남을 속여 희롱함을 이르는 말. 중국 송나라의 저공(狙公)의 고사로, 먹이를 아침에 세 개, 저녁에 네 개씩 주겠다는 말에는 원숭이들이 적다고 화를 내더니 아침에 네 개, 저녁에 세 개씩 주겠다는 말에는 좋아하였다는 데서 유래한다.",
       "answer": "조삼모사",
       "choices": [
+        "각주구검",
         "결초보은",
         "조삼모사",
-        "함흥차사",
-        "화룡점정"
+        "허심탄회"
       ],
       "definition": "간사한 꾀로 남을 속여 희롱함을 이르는 말. 중국 송나라의 저공(狙公)의 고사로, 먹이를 아침에 세 개, 저녁에 네 개씩 주겠다는 말에는 원숭이들이 적다고 화를 내더니 아침에 네 개, 저녁에 세 개씩 주겠다는 말에는 좋아하였다는 데서 유래한다.",
       "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=484601&searchKeywordTo=3",
@@ -1322,10 +1322,10 @@
       "prompt": "큰 그릇을 만드는 데는 시간이 오래 걸린다는 뜻으로, 크게 될 사람은 늦게 이루어짐을 이르는 말.",
       "answer": "대기만성",
       "choices": [
+        "구사일생",
         "대기만성",
-        "살신성인",
         "십시일반",
-        "용두사미"
+        "온고지신"
       ],
       "definition": "큰 그릇을 만드는 데는 시간이 오래 걸린다는 뜻으로, 크게 될 사람은 늦게 이루어짐을 이르는 말.",
       "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=79752&searchKeywordTo=3",
@@ -1540,7 +1540,7 @@
       "choices": [
         "금상첨화",
         "설상가상",
-        "일석이조",
+        "십시일반",
         "청출어람"
       ],
       "definition": "눈 위에 서리가 덮인다는 뜻으로, 난처한 일이나 불행한 일이 잇따라 일어남을 이르는 말.",
@@ -1592,7 +1592,7 @@
       "prompt": "두 사람이 이해관계로 서로 싸우는 사이에 엉뚱한 사람이 애쓰지 않고 가로챈 이익을 이르는 말. 도요새가 무명조개의 속살을 먹으려고 부리를 조가비 안에 넣는 순간 무명조개가 껍데기를 꼭 다물고 부리를 안 놔 주자, 서로 다투는 틈을 타서 어부가 둘 다 잡아 이익을 얻었다는 데서 유래한다.",
       "answer": "어부지리",
       "choices": [
-        "결초보은",
+        "각주구검",
         "어부지리",
         "일거양득",
         "함흥차사"
@@ -1754,10 +1754,10 @@
       "prompt": "마음과 마음으로 서로 뜻이 통함. ≪전등록≫에 나오는 말로 원래는 불교의 법통을 계승할 때에 쓰였다.",
       "answer": "이심전심",
       "choices": [
-        "유비무환",
+        "명실상부",
         "이심전심",
-        "자초지종",
-        "청출어람"
+        "형설지공",
+        "호시탐탐"
       ],
       "definition": "마음과 마음으로 서로 뜻이 통함. ≪전등록≫에 나오는 말로 원래는 불교의 법통을 계승할 때에 쓰였다.",
       "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=469328&searchKeywordTo=3",
@@ -1809,8 +1809,8 @@
       "answer": "일석이조",
       "choices": [
         "고진감래",
-        "기사회생",
-        "동병상련",
+        "금의환향",
+        "낭중지추",
         "일석이조"
       ],
       "definition": "돌 한 개를 던져 새 두 마리를 잡는다는 뜻으로, 동시에 두 가지 이득을 봄을 이르는 말.",
@@ -1862,8 +1862,8 @@
       "prompt": "몹시 두려워서 벌벌 떨며 조심함. ≪시경≫의 <소민편(小旻篇)>에서 유래한다.",
       "answer": "전전긍긍",
       "choices": [
-        "다다익선",
-        "마이동풍",
+        "새옹지마",
+        "언중유골",
         "전전긍긍",
         "화룡점정"
       ],
@@ -2438,10 +2438,10 @@
       "prompt": "아홉 번 죽을 뻔하다 한 번 살아난다는 뜻으로, 죽을 고비를 여러 차례 넘기고 겨우 살아남을 이르는 말.",
       "answer": "구사일생",
       "choices": [
+        "각골난망",
         "고진감래",
         "구사일생",
-        "마이동풍",
-        "무용지물"
+        "근묵자흑"
       ],
       "definition": "아홉 번 죽을 뻔하다 한 번 살아난다는 뜻으로, 죽을 고비를 여러 차례 넘기고 겨우 살아남을 이르는 말.",
       "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=38389&searchKeywordTo=3",
@@ -2459,7 +2459,7 @@
         "구사일생",
         "금상첨화",
         "설상가상",
-        "천고마비"
+        "조삼모사"
       ],
       "definition": "비단 위에 꽃을 더한다는 뜻으로, 좋은 일 위에 또 좋은 일이 더하여짐을 비유적으로 이르는 말. 왕안석의 글에서 유래한다.",
       "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=401345&searchKeywordTo=3",
@@ -2510,9 +2510,9 @@
       "prompt": "같은 병을 앓는 사람끼리 서로 가엾게 여긴다는 뜻으로, 어려운 처지에 있는 사람끼리 서로 가엾게 여김을 이르는 말. ≪오월춘추≫의 <합려내전(闔閭內傳)>에 나온다.",
       "answer": "동병상련",
       "choices": [
+        "과유불급",
         "동병상련",
-        "사면초가",
-        "설상가상",
+        "사필귀정",
         "풍전등화"
       ],
       "definition": "같은 병을 앓는 사람끼리 서로 가엾게 여긴다는 뜻으로, 어려운 처지에 있는 사람끼리 서로 가엾게 여김을 이르는 말. ≪오월춘추≫의 <합려내전(闔閭內傳)>에 나온다.",
@@ -2564,10 +2564,10 @@
       "prompt": "인생의 길흉화복은 변화가 많아서 예측하기가 어렵다는 말. 옛날에 새옹이 기르던 말이 오랑캐 땅으로 달아나서 노인이 낙심하였는데, 그 후에 달아났던 말이 준마를 한 필 끌고 와서 그 덕분에 훌륭한 말을 얻게 되었으나 아들이 그 준마를 타다가 떨어져서 다리가 부러졌으므로 노인이 다시 낙심하였는데, 그로 인하여 아들이 전쟁에 끌려 나가지 아니하고 죽음을 면할 수 있었다는 이야기에서 유래한다. 중국 ≪회남자≫의 ‘인간훈(人間訓)’에 나오는 말이다.",
       "answer": "새옹지마",
       "choices": [
+        "각주구검",
         "결초보은",
-        "새옹지마",
-        "오리무중",
-        "이구동성"
+        "낭중지추",
+        "새옹지마"
       ],
       "definition": "인생의 길흉화복은 변화가 많아서 예측하기가 어렵다는 말. 옛날에 새옹이 기르던 말이 오랑캐 땅으로 달아나서 노인이 낙심하였는데, 그 후에 달아났던 말이 준마를 한 필 끌고 와서 그 덕분에 훌륭한 말을 얻게 되었으나 아들이 그 준마를 타다가 떨어져서 다리가 부러졌으므로 노인이 다시 낙심하였는데, 그로 인하여 아들이 전쟁에 끌려 나가지 아니하고 죽음을 면할 수 있었다는 이야기에서 유래한다. 중국 ≪회남자≫의 ‘인간훈(人間訓)’에 나오는 말이다.",
       "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=446587&searchKeywordTo=3",
@@ -3086,10 +3086,10 @@
       "prompt": "일정한 시설을 갖추어 놓고 음식을 만들고 설거지를 하는 등 식사에 관련된 일을 하는 곳.",
       "answer": "부엌",
       "choices": [
-        "그릇",
+        "구슬",
+        "나루",
         "부엌",
-        "우물",
-        "호롱"
+        "우물"
       ],
       "definition": "일정한 시설을 갖추어 놓고 음식을 만들고 설거지를 하는 등 식사에 관련된 일을 하는 곳.",
       "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=159783&searchKeywordTo=3",
@@ -4005,9 +4005,9 @@
       "answer": "고진감래",
       "choices": [
         "고진감래",
-        "괄목상대",
         "산전수전",
-        "우유부단"
+        "우왕좌왕",
+        "작심삼일"
       ],
       "definition": "쓴 것이 다하면 단 것이 온다는 뜻으로, 고생 끝에 즐거움이 옴을 이르는 말.",
       "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=394076&searchKeywordTo=3",
@@ -4115,7 +4115,7 @@
         "괄목상대",
         "근묵자흑",
         "마이동풍",
-        "오리무중"
+        "설상가상"
       ],
       "definition": "동풍이 말의 귀를 스쳐 간다는 뜻으로, 남의 말을 귀담아듣지 아니하고 지나쳐 흘려버림을 이르는 말.",
       "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=422770&searchKeywordTo=3",
@@ -4220,10 +4220,10 @@
       "prompt": "밥 열 술이 한 그릇이 된다는 뜻으로, 여러 사람이 조금씩 힘을 합하면 한 사람을 돕기 쉬움을 이르는 말.",
       "answer": "십시일반",
       "choices": [
-        "기고만장",
+        "근묵자흑",
         "대기만성",
         "십시일반",
-        "청출어람"
+        "일석이조"
       ],
       "definition": "밥 열 술이 한 그릇이 된다는 뜻으로, 여러 사람이 조금씩 힘을 합하면 한 사람을 돕기 쉬움을 이르는 말.",
       "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=208041&searchKeywordTo=3",
@@ -4256,10 +4256,10 @@
       "prompt": "옛것을 익히고 그것을 미루어서 새것을 앎. ≪논어≫의 <위정편(爲政篇)>에 나오는 공자의 말이다.",
       "answer": "온고지신",
       "choices": [
+        "각주구검",
         "과유불급",
-        "온고지신",
-        "조삼모사",
-        "호시탐탐"
+        "살신성인",
+        "온고지신"
       ],
       "definition": "옛것을 익히고 그것을 미루어서 새것을 앎. ≪논어≫의 <위정편(爲政篇)>에 나오는 공자의 말이다.",
       "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=240412&searchKeywordTo=3",
@@ -4274,8 +4274,8 @@
       "prompt": "용의 머리와 뱀의 꼬리라는 뜻으로, 처음은 왕성하나 끝이 부진한 현상을 이르는 말.",
       "answer": "용두사미",
       "choices": [
+        "금상첨화",
         "대기만성",
-        "마이동풍",
         "용두사미",
         "호가호위"
       ],
@@ -4347,9 +4347,9 @@
       "answer": "작심삼일",
       "choices": [
         "과유불급",
-        "역지사지",
-        "작심삼일",
-        "청출어람"
+        "금의환향",
+        "독불장군",
+        "작심삼일"
       ],
       "definition": "단단히 먹은 마음이 사흘을 가지 못한다는 뜻으로, 결심이 굳지 못함을 이르는 말.",
       "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=277639&searchKeywordTo=3",
@@ -4364,10 +4364,10 @@
       "prompt": "도둑이 도리어 매를 든다는 뜻으로, 잘못한 사람이 아무 잘못도 없는 사람을 나무람을 이르는 말.",
       "answer": "적반하장",
       "choices": [
+        "금상첨화",
         "동병상련",
-        "새옹지마",
-        "적반하장",
-        "풍전등화"
+        "설상가상",
+        "적반하장"
       ],
       "definition": "도둑이 도리어 매를 든다는 뜻으로, 잘못한 사람이 아무 잘못도 없는 사람을 나무람을 이르는 말.",
       "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=473798&searchKeywordTo=3",
@@ -4383,8 +4383,8 @@
       "answer": "죽마고우",
       "choices": [
         "결초보은",
-        "십시일반",
-        "이구동성",
+        "구사일생",
+        "대기만성",
         "죽마고우"
       ],
       "definition": "대말을 타고 놀던 벗이라는 뜻으로, 어릴 때부터 같이 놀며 자란 벗.",
@@ -4400,9 +4400,9 @@
       "prompt": "심부름을 가서 오지 아니하거나 늦게 온 사람을 이르는 말. 조선 태조 이성계가 왕위를 물려주고 함흥에 있을 때에, 태종이 보낸 차사를 혹은 죽이고 혹은 잡아 가두어 돌려보내지 아니하였던 데서 유래한다.",
       "answer": "함흥차사",
       "choices": [
-        "막상막하",
+        "각주구검",
         "어부지리",
-        "조삼모사",
+        "전화위복",
         "함흥차사"
       ],
       "definition": "심부름을 가서 오지 아니하거나 늦게 온 사람을 이르는 말. 조선 태조 이성계가 왕위를 물려주고 함흥에 있을 때에, 태종이 보낸 차사를 혹은 죽이고 혹은 잡아 가두어 돌려보내지 아니하였던 데서 유래한다.",
@@ -4547,7 +4547,7 @@
         "구두쇠",
         "돋보기",
         "들기름",
-        "안간힘"
+        "바가지"
       ],
       "definition": "돈이나 재물 따위를 쓰는 데에 몹시 인색한 사람.",
       "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=402808&searchKeywordTo=3",
@@ -4582,7 +4582,7 @@
       "choices": [
         "그림자",
         "물거품",
-        "아궁이",
+        "잔소리",
         "콩나물"
       ],
       "definition": "물체가 빛을 가려서 그 물체의 뒷면에 드리워지는 검은 그늘.",
@@ -5552,9 +5552,9 @@
       "prompt": "하늘에 떠다니는 구름.",
       "answer": "뜬구름",
       "choices": [
-        "달무리",
         "뜬구름",
-        "매미채",
+        "먹구름",
+        "첫걸음",
         "회오리"
       ],
       "definition": "하늘에 떠다니는 구름.",
@@ -6387,6 +6387,186 @@
       ],
       "definition": "겉모양이 허술하고 누추하여도 마음까지 악할 리는 없음을 비유적으로 이르는 말.",
       "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=525658&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
+    },
+    {
+      "id": "gen-def-고개",
+      "kind": "definition",
+      "question": "다음 뜻풀이에 해당하는 낱말은?",
+      "prompt": "목의 뒷등이 되는 부분.",
+      "answer": "고개",
+      "choices": [
+        "고개",
+        "동무",
+        "소매",
+        "지붕"
+      ],
+      "definition": "목의 뒷등이 되는 부분.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=391826&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
+    },
+    {
+      "id": "gen-def-바구니",
+      "kind": "definition",
+      "question": "다음 뜻풀이에 해당하는 낱말은?",
+      "prompt": "대나 싸리 따위를 쪼개어 둥글게 결어 속이 깊숙하게 만든 그릇. 테두리에 대나무를 서너 겹 둘러 손잡이가 달린 형태로도 쓸 수 있다.",
+      "answer": "바구니",
+      "choices": [
+        "광주리",
+        "바구니",
+        "소쿠리",
+        "해거름"
+      ],
+      "definition": "대나 싸리 따위를 쪼개어 둥글게 결어 속이 깊숙하게 만든 그릇. 테두리에 대나무를 서너 겹 둘러 손잡이가 달린 형태로도 쓸 수 있다.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=428754&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
+    },
+    {
+      "id": "gen-def-송골송골",
+      "kind": "definition",
+      "question": "다음 뜻풀이에 해당하는 낱말은?",
+      "prompt": "땀이나 소름, 물방울 따위가 살갗이나 표면에 잘게 많이 돋아나 있는 모양.",
+      "answer": "송골송골",
+      "choices": [
+        "가물가물",
+        "구불구불",
+        "송골송골",
+        "싱글벙글"
+      ],
+      "definition": "땀이나 소름, 물방울 따위가 살갗이나 표면에 잘게 많이 돋아나 있는 모양.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=191630&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
+    },
+    {
+      "id": "gen-def-냇물",
+      "kind": "definition",
+      "question": "다음 뜻풀이에 해당하는 낱말은?",
+      "prompt": "내에 흐르는 물.",
+      "answer": "냇물",
+      "choices": [
+        "개울",
+        "기둥",
+        "냇물",
+        "벼락"
+      ],
+      "definition": "내에 흐르는 물.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=63750&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
+    },
+    {
+      "id": "gen-def-발걸음",
+      "kind": "definition",
+      "question": "다음 뜻풀이에 해당하는 낱말은?",
+      "prompt": "발을 옮겨서 걷는 동작.",
+      "answer": "발걸음",
+      "choices": [
+        "굼벵이",
+        "뒷걸음",
+        "발걸음",
+        "빨랫줄"
+      ],
+      "definition": "발을 옮겨서 걷는 동작.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=427142&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
+    },
+    {
+      "id": "gen-def-시끌벅적",
+      "kind": "definition",
+      "question": "다음 뜻풀이에 해당하는 낱말은?",
+      "prompt": "많은 사람들이 어수선하게 움직이며 시끄럽게 떠드는 모양.",
+      "answer": "시끌벅적",
+      "choices": [
+        "시끌벅적",
+        "싱글벙글",
+        "용두사미",
+        "청천벽력"
+      ],
+      "definition": "많은 사람들이 어수선하게 움직이며 시끄럽게 떠드는 모양.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=205584&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
+    },
+    {
+      "id": "gen-idiom-콩",
+      "kind": "idiom",
+      "question": "다음 뜻의 관용구는?",
+      "prompt": "총소리가 요란한 모양을 비유적으로 이르는 말.",
+      "answer": "콩 볶듯",
+      "choices": [
+        "콩 볶듯",
+        "콩 튀듯",
+        "콩 튀듯 팥 튀듯",
+        "콩을 심다"
+      ],
+      "definition": "총소리가 요란한 모양을 비유적으로 이르는 말.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=532424&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
+    },
+    {
+      "id": "gen-proverb-벼룩",
+      "kind": "proverb",
+      "question": "다음 뜻의 속담은?",
+      "prompt": "발 들여놓을 데가 없을 정도로 많은 사람들이 꽉 들어찬 경우를 비유적으로 이르는 말.",
+      "answer": "벼룩 꿇어앉을 땅도 없다",
+      "choices": [
+        "벼룩 꿇어앉을 땅도 없다",
+        "벼룩도 낯짝이 있다",
+        "벼룩의 간을[선지를] 내먹는다",
+        "벼룩의 등에 육간대청을 짓겠다"
+      ],
+      "definition": "발 들여놓을 데가 없을 정도로 많은 사람들이 꽉 들어찬 경우를 비유적으로 이르는 말.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=528516&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
+    },
+    {
+      "id": "gen-proverb-미꾸라지",
+      "kind": "proverb",
+      "question": "다음 뜻의 속담은?",
+      "prompt": "미꾸라지가 모래를 쑤시고 들어가 감쪽같이 숨었다는 뜻으로, 아무리 하여도 아무런 흔적이 나지 아니함을 비유적으로 이르는 말.",
+      "answer": "미꾸라지 모래 쑤신다",
+      "choices": [
+        "미꾸라지 모래 쑤신다",
+        "미꾸라지 속에도 부레풀은 있다",
+        "미꾸라지 용 됐다",
+        "미꾸라지 천 년에 용 된다"
+      ],
+      "definition": "미꾸라지가 모래를 쑤시고 들어가 감쪽같이 숨었다는 뜻으로, 아무리 하여도 아무런 흔적이 나지 아니함을 비유적으로 이르는 말.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=521510&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
+    },
+    {
+      "id": "gen-proverb-이마",
+      "kind": "proverb",
+      "question": "다음 뜻의 속담은?",
+      "prompt": "냉혹하기 짝이 없어 인정이라고는 없음을 비유적으로 이르는 말.",
+      "answer": "이마를 뚫어도 진물도 아니[안] 난다",
+      "choices": [
+        "이마를 뚫어도 진물도 아니[안] 난다",
+        "이마를 찔러도 피 한 방울 안 나겠다",
+        "이마에 부은 물이 발뒤꿈치로 흐른다[내린다]",
+        "이마에 송곳을 박아도 진물 한 점 안 난다"
+      ],
+      "definition": "냉혹하기 짝이 없어 인정이라고는 없음을 비유적으로 이르는 말.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=531000&searchKeywordTo=3",
       "rule": "",
       "note": "",
       "level": "normal"
