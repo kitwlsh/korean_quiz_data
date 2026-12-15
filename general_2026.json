@@ -279,9 +279,9 @@
       "answer": "안개",
       "choices": [
         "개울",
-        "구름",
+        "살림",
         "안개",
-        "짚신"
+        "호롱"
       ],
       "definition": "지표면 가까이에 아주 작은 물방울이 부옇게 떠 있는 현상.",
       "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=216005&searchKeywordTo=3",
@@ -532,8 +532,8 @@
       "choices": [
         "기와",
         "바다",
-        "신발",
-        "지붕"
+        "썰매",
+        "씨앗"
       ],
       "definition": "지구 위에서 육지를 제외한 부분으로 짠물이 괴어 하나로 이어진 넓고 큰 부분. 지구 표면적의 약 70.8%를 차지하는데, 이는 육지 면적의 2.43배이다.",
       "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=430018&searchKeywordTo=3",
@@ -962,8 +962,8 @@
       "prompt": "어떤 현상이나 실체가 없어졌거나 지나간 뒤에 남은 자국이나 자취.",
       "answer": "흔적",
       "choices": [
-        "세월",
-        "옹기",
+        "단풍",
+        "양지",
         "의자",
         "흔적"
       ],
@@ -1034,10 +1034,10 @@
       "prompt": "바람 앞의 등불이라는 뜻으로, 사물이 매우 위태로운 처지에 놓여 있음을 비유적으로 이르는 말.",
       "answer": "풍전등화",
       "choices": [
-        "금상첨화",
+        "구사일생",
         "동병상련",
-        "풍전등화",
-        "횡설수설"
+        "유비무환",
+        "풍전등화"
       ],
       "definition": "바람 앞의 등불이라는 뜻으로, 사물이 매우 위태로운 처지에 놓여 있음을 비유적으로 이르는 말.",
       "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=363618&searchKeywordTo=3",
@@ -1322,10 +1322,10 @@
       "prompt": "큰 그릇을 만드는 데는 시간이 오래 걸린다는 뜻으로, 크게 될 사람은 늦게 이루어짐을 이르는 말.",
       "answer": "대기만성",
       "choices": [
-        "구사일생",
+        "근묵자흑",
         "대기만성",
         "십시일반",
-        "온고지신"
+        "전전긍긍"
       ],
       "definition": "큰 그릇을 만드는 데는 시간이 오래 걸린다는 뜻으로, 크게 될 사람은 늦게 이루어짐을 이르는 말.",
       "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=79752&searchKeywordTo=3",
@@ -1539,9 +1539,9 @@
       "answer": "설상가상",
       "choices": [
         "금상첨화",
+        "금의환향",
         "설상가상",
-        "십시일반",
-        "청출어람"
+        "역지사지"
       ],
       "definition": "눈 위에 서리가 덮인다는 뜻으로, 난처한 일이나 불행한 일이 잇따라 일어남을 이르는 말.",
       "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=448384&searchKeywordTo=3",
@@ -1808,9 +1808,9 @@
       "prompt": "돌 한 개를 던져 새 두 마리를 잡는다는 뜻으로, 동시에 두 가지 이득을 봄을 이르는 말.",
       "answer": "일석이조",
       "choices": [
-        "고진감래",
-        "금의환향",
-        "낭중지추",
+        "사면초가",
+        "산전수전",
+        "십시일반",
         "일석이조"
       ],
       "definition": "돌 한 개를 던져 새 두 마리를 잡는다는 뜻으로, 동시에 두 가지 이득을 봄을 이르는 말.",
@@ -2439,9 +2439,9 @@
       "answer": "구사일생",
       "choices": [
         "각골난망",
-        "고진감래",
         "구사일생",
-        "근묵자흑"
+        "근묵자흑",
+        "동병상련"
       ],
       "definition": "아홉 번 죽을 뻔하다 한 번 살아난다는 뜻으로, 죽을 고비를 여러 차례 넘기고 겨우 살아남을 이르는 말.",
       "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=38389&searchKeywordTo=3",
@@ -2456,10 +2456,10 @@
       "prompt": "비단 위에 꽃을 더한다는 뜻으로, 좋은 일 위에 또 좋은 일이 더하여짐을 비유적으로 이르는 말. 왕안석의 글에서 유래한다.",
       "answer": "금상첨화",
       "choices": [
-        "구사일생",
+        "고진감래",
+        "권선징악",
         "금상첨화",
-        "설상가상",
-        "조삼모사"
+        "설상가상"
       ],
       "definition": "비단 위에 꽃을 더한다는 뜻으로, 좋은 일 위에 또 좋은 일이 더하여짐을 비유적으로 이르는 말. 왕안석의 글에서 유래한다.",
       "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=401345&searchKeywordTo=3",
@@ -2510,9 +2510,9 @@
       "prompt": "같은 병을 앓는 사람끼리 서로 가엾게 여긴다는 뜻으로, 어려운 처지에 있는 사람끼리 서로 가엾게 여김을 이르는 말. ≪오월춘추≫의 <합려내전(闔閭內傳)>에 나온다.",
       "answer": "동병상련",
       "choices": [
-        "과유불급",
         "동병상련",
-        "사필귀정",
+        "사면초가",
+        "이구동성",
         "풍전등화"
       ],
       "definition": "같은 병을 앓는 사람끼리 서로 가엾게 여긴다는 뜻으로, 어려운 처지에 있는 사람끼리 서로 가엾게 여김을 이르는 말. ≪오월춘추≫의 <합려내전(闔閭內傳)>에 나온다.",
@@ -3503,7 +3503,7 @@
         "돋보기",
         "무지개",
         "손거울",
-        "조각배"
+        "장난감"
       ],
       "definition": "가지고 다니기 편하게 만든 작은 거울.",
       "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=448744&searchKeywordTo=3",
@@ -4007,7 +4007,7 @@
         "고진감래",
         "산전수전",
         "우왕좌왕",
-        "작심삼일"
+        "일석이조"
       ],
       "definition": "쓴 것이 다하면 단 것이 온다는 뜻으로, 고생 끝에 즐거움이 옴을 이르는 말.",
       "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=394076&searchKeywordTo=3",
@@ -4113,9 +4113,9 @@
       "answer": "마이동풍",
       "choices": [
         "괄목상대",
-        "근묵자흑",
         "마이동풍",
-        "설상가상"
+        "작심삼일",
+        "청천벽력"
       ],
       "definition": "동풍이 말의 귀를 스쳐 간다는 뜻으로, 남의 말을 귀담아듣지 아니하고 지나쳐 흘려버림을 이르는 말.",
       "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=422770&searchKeywordTo=3",
@@ -4168,7 +4168,7 @@
       "choices": [
         "각골난망",
         "배은망덕",
-        "이구동성",
+        "백골난망",
         "천신만고"
       ],
       "definition": "남에게 입은 은덕을 저버리고 배신하는 태도가 있음.",
@@ -4274,9 +4274,9 @@
       "prompt": "용의 머리와 뱀의 꼬리라는 뜻으로, 처음은 왕성하나 끝이 부진한 현상을 이르는 말.",
       "answer": "용두사미",
       "choices": [
-        "금상첨화",
-        "대기만성",
+        "낭중지추",
         "용두사미",
+        "청출어람",
         "호가호위"
       ],
       "definition": "용의 머리와 뱀의 꼬리라는 뜻으로, 처음은 왕성하나 끝이 부진한 현상을 이르는 말.",
@@ -4328,10 +4328,10 @@
       "prompt": "자기가 저지른 일의 결과를 자기가 받음.",
       "answer": "자업자득",
       "choices": [
-        "노심초사",
+        "독불장군",
         "일거양득",
         "자업자득",
-        "적반하장"
+        "진퇴양난"
       ],
       "definition": "자기가 저지른 일의 결과를 자기가 받음.",
       "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=472063&searchKeywordTo=3",
@@ -4346,10 +4346,10 @@
       "prompt": "단단히 먹은 마음이 사흘을 가지 못한다는 뜻으로, 결심이 굳지 못함을 이르는 말.",
       "answer": "작심삼일",
       "choices": [
+        "고진감래",
         "과유불급",
-        "금의환향",
-        "독불장군",
-        "작심삼일"
+        "작심삼일",
+        "호시탐탐"
       ],
       "definition": "단단히 먹은 마음이 사흘을 가지 못한다는 뜻으로, 결심이 굳지 못함을 이르는 말.",
       "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=277639&searchKeywordTo=3",
@@ -4364,9 +4364,9 @@
       "prompt": "도둑이 도리어 매를 든다는 뜻으로, 잘못한 사람이 아무 잘못도 없는 사람을 나무람을 이르는 말.",
       "answer": "적반하장",
       "choices": [
-        "금상첨화",
-        "동병상련",
-        "설상가상",
+        "산전수전",
+        "십시일반",
+        "임기응변",
         "적반하장"
       ],
       "definition": "도둑이 도리어 매를 든다는 뜻으로, 잘못한 사람이 아무 잘못도 없는 사람을 나무람을 이르는 말.",
@@ -4382,9 +4382,9 @@
       "prompt": "대말을 타고 놀던 벗이라는 뜻으로, 어릴 때부터 같이 놀며 자란 벗.",
       "answer": "죽마고우",
       "choices": [
-        "결초보은",
         "구사일생",
-        "대기만성",
+        "낭중지추",
+        "일석이조",
         "죽마고우"
       ],
       "definition": "대말을 타고 놀던 벗이라는 뜻으로, 어릴 때부터 같이 놀며 자란 벗.",
@@ -4473,8 +4473,8 @@
       "answer": "강아지",
       "choices": [
         "강아지",
-        "돌멩이",
-        "봉숭아",
+        "동아줄",
+        "새끼줄",
         "할미꽃"
       ],
       "definition": "개의 새끼.",
@@ -4905,9 +4905,9 @@
       "answer": "눈사람",
       "choices": [
         "눈사람",
-        "소쿠리",
-        "아궁이",
-        "울타리"
+        "손거울",
+        "주머니",
+        "하소연"
       ],
       "definition": "눈을 뭉쳐서 사람 모양으로 만든 것.",
       "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=409855&searchKeywordTo=3",
@@ -4959,9 +4959,9 @@
       "answer": "달팽이",
       "choices": [
         "달팽이",
-        "도토리",
-        "새우젓",
-        "잠자리"
+        "솔방울",
+        "잠자리",
+        "지렁이"
       ],
       "definition": "연체동물문 달팽잇과의 동물을 통틀어 이르는 말.",
       "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=414123&searchKeywordTo=3",
@@ -5158,8 +5158,8 @@
       "choices": [
         "고집",
         "고향",
-        "달인",
-        "옹기"
+        "단풍",
+        "용기"
       ],
       "definition": "자기의 의견을 바꾸거나 고치지 않고 굳게 버팀. 또는 그렇게 버티는 성미.",
       "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=393834&searchKeywordTo=3",
@@ -5176,8 +5176,8 @@
       "choices": [
         "달팽이",
         "도토리",
-        "민들레",
-        "지렁이"
+        "잠자리",
+        "할아범"
       ],
       "definition": "갈참나무, 졸참나무, 물참나무, 떡갈나무 따위의 열매를 통틀어 이르는 말. 묵을 쑤어 먹기도 한다.",
       "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=86447&searchKeywordTo=3",
@@ -6567,6 +6567,168 @@
       ],
       "definition": "냉혹하기 짝이 없어 인정이라고는 없음을 비유적으로 이르는 말.",
       "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=531000&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
+    },
+    {
+      "id": "gen-def-모래",
+      "kind": "definition",
+      "question": "다음 뜻풀이에 해당하는 낱말은?",
+      "prompt": "자연히 잘게 부스러진 돌 부스러기.",
+      "answer": "모래",
+      "choices": [
+        "모래",
+        "물결",
+        "별빛",
+        "하늘"
+      ],
+      "definition": "자연히 잘게 부스러진 돌 부스러기.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=425263&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
+    },
+    {
+      "id": "gen-def-방아쇠",
+      "kind": "definition",
+      "question": "다음 뜻풀이에 해당하는 낱말은?",
+      "prompt": "소총이나 권총에서 총알을 발사하게 하는 장치. 굽은 쇠 모양이며 집게손가락으로 잡아당겨서 총을 쏘게 되어 있다.",
+      "answer": "방아쇠",
+      "choices": [
+        "방아쇠",
+        "봉숭아",
+        "송아지",
+        "할미꽃"
+      ],
+      "definition": "소총이나 권총에서 총알을 발사하게 하는 장치. 굽은 쇠 모양이며 집게손가락으로 잡아당겨서 총을 쏘게 되어 있다.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=137447&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
+    },
+    {
+      "id": "gen-def-엉금엉금",
+      "kind": "definition",
+      "question": "다음 뜻풀이에 해당하는 낱말은?",
+      "prompt": "큰 동작으로 느리게 걷거나 기는 모양.",
+      "answer": "엉금엉금",
+      "choices": [
+        "뭉게뭉게",
+        "반짝반짝",
+        "엉금엉금",
+        "토닥토닥"
+      ],
+      "definition": "큰 동작으로 느리게 걷거나 기는 모양.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=466175&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
+    },
+    {
+      "id": "gen-def-소매",
+      "kind": "definition",
+      "question": "다음 뜻풀이에 해당하는 낱말은?",
+      "prompt": "윗옷의 좌우에 있는 두 팔을 꿰는 부분.",
+      "answer": "소매",
+      "choices": [
+        "그늘",
+        "김치",
+        "소매",
+        "처마"
+      ],
+      "definition": "윗옷의 좌우에 있는 두 팔을 꿰는 부분.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=441423&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
+    },
+    {
+      "id": "gen-def-버선발",
+      "kind": "definition",
+      "question": "다음 뜻풀이에 해당하는 낱말은?",
+      "prompt": "버선만 신고 신을 신지 않은 발.",
+      "answer": "버선발",
+      "choices": [
+        "고갯길",
+        "물보라",
+        "버선발",
+        "홍두깨"
+      ],
+      "definition": "버선만 신고 신을 신지 않은 발.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=138715&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
+    },
+    {
+      "id": "gen-def-오들오들",
+      "kind": "definition",
+      "question": "다음 뜻풀이에 해당하는 낱말은?",
+      "prompt": "춥거나 무서워서 몸을 잇따라 심하게 떠는 모양.",
+      "answer": "오들오들",
+      "choices": [
+        "가만가만",
+        "엉금엉금",
+        "오들오들",
+        "펄럭펄럭"
+      ],
+      "definition": "춥거나 무서워서 몸을 잇따라 심하게 떠는 모양.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=461451&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
+    },
+    {
+      "id": "gen-proverb-손바닥",
+      "kind": "proverb",
+      "question": "다음 뜻의 속담은?",
+      "prompt": "상대편이 어떤 일을 하는 것에 대하여 도저히 할 수가 없을 것이라고 장담할 때 하는 말.",
+      "answer": "손바닥에 장을 지지겠다",
+      "choices": [
+        "손바닥에 장을 지지겠다",
+        "손바닥에 털이 나겠다",
+        "손바닥으로 하늘 가리기",
+        "손바닥을 뒤집는 것처럼 쉽다"
+      ],
+      "definition": "상대편이 어떤 일을 하는 것에 대하여 도저히 할 수가 없을 것이라고 장담할 때 하는 말.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=529632&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
+    },
+    {
+      "id": "gen-proverb-똥",
+      "kind": "proverb",
+      "question": "다음 뜻의 속담은?",
+      "prompt": "미운 사람이 더욱 미운 짓을 함을 이르는 말.",
+      "answer": "똥 뀐 년이 바람맞이에 선다",
+      "choices": [
+        "똥 뀐 년이 바람맞이에 선다",
+        "똥 누고 간 우물도 다시 먹을 날이 있다",
+        "똥 누고 개 불러 대듯",
+        "똥 누고 밑 아니 씻은 것 같다"
+      ],
+      "definition": "미운 사람이 더욱 미운 짓을 함을 이르는 말.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=527142&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
+    },
+    {
+      "id": "gen-proverb-비",
+      "kind": "proverb",
+      "question": "다음 뜻의 속담은?",
+      "prompt": "못난 짓을 많이 하는 사람에게, 부모의 산소를 비 오는 날 모종하듯 다른 곳으로 옮겨 앞으로는 조상의 산소를 잘못 써서 못난 자식이 나는 일이 없도록 하라고 핀잔하는 말.",
+      "answer": "비가 오면 모종하듯 조상의 무덤을 이장해라",
+      "choices": [
+        "비 맞은 용대기 같다",
+        "비 맞은 장닭 같다",
+        "비 맞은 중놈 중얼거리듯",
+        "비가 오면 모종하듯 조상의 무덤을 이장해라"
+      ],
+      "definition": "못난 짓을 많이 하는 사람에게, 부모의 산소를 비 오는 날 모종하듯 다른 곳으로 옮겨 앞으로는 조상의 산소를 잘못 써서 못난 자식이 나는 일이 없도록 하라고 핀잔하는 말.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=522020&searchKeywordTo=3",
       "rule": "",
       "note": "",
       "level": "normal"

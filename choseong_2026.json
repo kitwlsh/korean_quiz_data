@@ -4650,6 +4650,126 @@
       "choices": [],
       "accepted": [],
       "level": "normal"
+    },
+    {
+      "id": "cho-낙엽",
+      "answer": "낙엽",
+      "definition": "말라서 떨어진 나뭇잎.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=58851&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-새끼줄",
+      "answer": "새끼줄",
+      "definition": "새끼로 만든 줄.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=446031&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-기고만장",
+      "answer": "기고만장",
+      "definition": "일이 뜻대로 잘될 때, 우쭐하여 뽐내는 기세가 대단함.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=49120&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-단풍",
+      "answer": "단풍",
+      "definition": "기후 변화로 식물의 잎이 붉은빛이나 누런빛으로 변하는 현상. 또는 그렇게 변한 잎.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=413685&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-설거지",
+      "answer": "설거지",
+      "definition": "먹고 난 뒤의 그릇을 씻어 정리하는 일.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=444804&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-낭중지추",
+      "answer": "낭중지추",
+      "definition": "주머니 속의 송곳이라는 뜻으로, 재능이 뛰어난 사람은 숨어 있어도 저절로 사람들에게 알려짐을 이르는 말.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=407771&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-도랑",
+      "answer": "도랑",
+      "definition": "매우 좁고 작은 개울.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=412466&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-쇠붙이",
+      "answer": "쇠붙이",
+      "definition": "쇠로 된 도구나 쇠의 부스러기 또는 쇳조각을 통틀어 이르는 말.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=445147&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-독불장군",
+      "answer": "독불장군",
+      "definition": "무슨 일이든 자기 생각대로 혼자서 처리하는 사람.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=85926&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-동이",
+      "answer": "동이",
+      "definition": "질그릇의 하나. 흔히 물 긷는 데 쓰는 것으로 보통 둥글고 배가 부르고 아가리가 넓으며 양옆으로 손잡이가 달려 있다.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=91738&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-어스름",
+      "answer": "어스름",
+      "definition": "조금 어둑한 상태. 또는 그런 때.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=460328&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-백골난망",
+      "answer": "백골난망",
+      "definition": "죽어서 백골이 되어도 잊을 수 없다는 뜻으로, 남에게 큰 은덕을 입었을 때 고마움의 뜻으로 이르는 말.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=142392&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
     }
   ]
 }
