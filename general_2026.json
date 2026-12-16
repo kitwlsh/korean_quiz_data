@@ -26,9 +26,9 @@
       "prompt": "생각을 하고 언어를 사용하며, 도구를 만들어 쓰고 사회를 이루어 사는 동물.",
       "answer": "사람",
       "choices": [
+        "기둥",
         "버선",
         "사람",
-        "이웃",
         "재주"
       ],
       "definition": "생각을 하고 언어를 사용하며, 도구를 만들어 쓰고 사회를 이루어 사는 동물.",
@@ -315,9 +315,9 @@
       "answer": "달빛",
       "choices": [
         "달빛",
-        "살림",
-        "얼음",
-        "이삭"
+        "마중",
+        "모래",
+        "자취"
       ],
       "definition": "달에서 비쳐 오는 빛.",
       "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=77317&searchKeywordTo=3",
@@ -765,7 +765,7 @@
       "answer": "수레",
       "choices": [
         "기와",
-        "노래",
+        "멍석",
         "수레",
         "어제"
       ],
@@ -1034,9 +1034,9 @@
       "prompt": "바람 앞의 등불이라는 뜻으로, 사물이 매우 위태로운 처지에 놓여 있음을 비유적으로 이르는 말.",
       "answer": "풍전등화",
       "choices": [
-        "구사일생",
         "동병상련",
-        "유비무환",
+        "이구동성",
+        "청출어람",
         "풍전등화"
       ],
       "definition": "바람 앞의 등불이라는 뜻으로, 사물이 매우 위태로운 처지에 놓여 있음을 비유적으로 이르는 말.",
@@ -1055,7 +1055,7 @@
         "가방",
         "거울",
         "노래",
-        "종이"
+        "짚신"
       ],
       "definition": "가사에 곡조를 붙여 목소리로 부를 수 있게 만든 음악. 또는 그 음악을 목소리로 부름.",
       "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=67005&searchKeywordTo=3",
@@ -1233,8 +1233,8 @@
       "answer": "유비무환",
       "choices": [
         "오리무중",
+        "온고지신",
         "유비무환",
-        "청출어람",
         "토사구팽"
       ],
       "definition": "미리 준비가 되어 있으면 걱정할 것이 없음. ≪서경≫의 <열명편>에 나오는 말이다.",
@@ -1250,9 +1250,9 @@
       "prompt": "근심이나 설움이 있을 때, 또는 긴장하였다가 안도할 때 길게 몰아서 내쉬는 숨.",
       "answer": "한숨",
       "choices": [
-        "방울",
-        "이엉",
-        "하품",
+        "노루",
+        "멍석",
+        "솜씨",
         "한숨"
       ],
       "definition": "근심이나 설움이 있을 때, 또는 긴장하였다가 안도할 때 길게 몰아서 내쉬는 숨.",
@@ -1268,10 +1268,10 @@
       "prompt": "간사한 꾀로 남을 속여 희롱함을 이르는 말. 중국 송나라의 저공(狙公)의 고사로, 먹이를 아침에 세 개, 저녁에 네 개씩 주겠다는 말에는 원숭이들이 적다고 화를 내더니 아침에 네 개, 저녁에 세 개씩 주겠다는 말에는 좋아하였다는 데서 유래한다.",
       "answer": "조삼모사",
       "choices": [
-        "각주구검",
         "결초보은",
+        "약육강식",
         "조삼모사",
-        "허심탄회"
+        "화룡점정"
       ],
       "definition": "간사한 꾀로 남을 속여 희롱함을 이르는 말. 중국 송나라의 저공(狙公)의 고사로, 먹이를 아침에 세 개, 저녁에 네 개씩 주겠다는 말에는 원숭이들이 적다고 화를 내더니 아침에 네 개, 저녁에 세 개씩 주겠다는 말에는 좋아하였다는 데서 유래한다.",
       "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=484601&searchKeywordTo=3",
@@ -1322,10 +1322,10 @@
       "prompt": "큰 그릇을 만드는 데는 시간이 오래 걸린다는 뜻으로, 크게 될 사람은 늦게 이루어짐을 이르는 말.",
       "answer": "대기만성",
       "choices": [
-        "근묵자흑",
         "대기만성",
-        "십시일반",
-        "전전긍긍"
+        "부화뇌동",
+        "설상가상",
+        "십시일반"
       ],
       "definition": "큰 그릇을 만드는 데는 시간이 오래 걸린다는 뜻으로, 크게 될 사람은 늦게 이루어짐을 이르는 말.",
       "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=79752&searchKeywordTo=3",
@@ -1756,8 +1756,8 @@
       "choices": [
         "명실상부",
         "이심전심",
-        "형설지공",
-        "호시탐탐"
+        "청출어람",
+        "호가호위"
       ],
       "definition": "마음과 마음으로 서로 뜻이 통함. ≪전등록≫에 나오는 말로 원래는 불교의 법통을 계승할 때에 쓰였다.",
       "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=469328&searchKeywordTo=3",
@@ -1793,7 +1793,7 @@
         "다듬이",
         "다리미",
         "두레박",
-        "콧노래"
+        "얼레빗"
       ],
       "definition": "줄을 길게 달아 우물물을 퍼 올리는 데 쓰는 도구. 바가지나 판자 또는 양철 따위로 만든다.",
       "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=412660&searchKeywordTo=3",
@@ -1808,9 +1808,9 @@
       "prompt": "돌 한 개를 던져 새 두 마리를 잡는다는 뜻으로, 동시에 두 가지 이득을 봄을 이르는 말.",
       "answer": "일석이조",
       "choices": [
-        "사면초가",
-        "산전수전",
-        "십시일반",
+        "분골쇄신",
+        "사필귀정",
+        "설상가상",
         "일석이조"
       ],
       "definition": "돌 한 개를 던져 새 두 마리를 잡는다는 뜻으로, 동시에 두 가지 이득을 봄을 이르는 말.",
@@ -1862,7 +1862,7 @@
       "prompt": "몹시 두려워서 벌벌 떨며 조심함. ≪시경≫의 <소민편(小旻篇)>에서 유래한다.",
       "answer": "전전긍긍",
       "choices": [
-        "새옹지마",
+        "사면초가",
         "언중유골",
         "전전긍긍",
         "화룡점정"
@@ -2366,7 +2366,7 @@
       "prompt": "쪽에서 뽑아낸 푸른 물감이 쪽보다 더 푸르다는 뜻으로, 제자나 후배가 스승이나 선배보다 나음을 비유적으로 이르는 말. ≪순자(荀子)≫의 <권학편(勸學篇)>에 나오는 말이다.",
       "answer": "청출어람",
       "choices": [
-        "과유불급",
+        "사면초가",
         "오리무중",
         "전전긍긍",
         "청출어람"
@@ -2441,7 +2441,7 @@
         "각골난망",
         "구사일생",
         "근묵자흑",
-        "동병상련"
+        "산전수전"
       ],
       "definition": "아홉 번 죽을 뻔하다 한 번 살아난다는 뜻으로, 죽을 고비를 여러 차례 넘기고 겨우 살아남을 이르는 말.",
       "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=38389&searchKeywordTo=3",
@@ -2456,10 +2456,10 @@
       "prompt": "비단 위에 꽃을 더한다는 뜻으로, 좋은 일 위에 또 좋은 일이 더하여짐을 비유적으로 이르는 말. 왕안석의 글에서 유래한다.",
       "answer": "금상첨화",
       "choices": [
-        "고진감래",
-        "권선징악",
         "금상첨화",
-        "설상가상"
+        "백골난망",
+        "설상가상",
+        "일취월장"
       ],
       "definition": "비단 위에 꽃을 더한다는 뜻으로, 좋은 일 위에 또 좋은 일이 더하여짐을 비유적으로 이르는 말. 왕안석의 글에서 유래한다.",
       "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=401345&searchKeywordTo=3",
@@ -2512,7 +2512,7 @@
       "choices": [
         "동병상련",
         "사면초가",
-        "이구동성",
+        "용두사미",
         "풍전등화"
       ],
       "definition": "같은 병을 앓는 사람끼리 서로 가엾게 여긴다는 뜻으로, 어려운 처지에 있는 사람끼리 서로 가엾게 여김을 이르는 말. ≪오월춘추≫의 <합려내전(闔閭內傳)>에 나온다.",
@@ -3052,7 +3052,7 @@
       "choices": [
         "개울",
         "마루",
-        "소라",
+        "자갈",
         "저녁"
       ],
       "definition": "집채 안에 바닥과 사이를 띄우고 깐 널빤지. 또는 그 널빤지를 깔아 놓은 곳.",
@@ -3230,7 +3230,7 @@
       "prompt": "큰 문. 주로, 한 집의 주가 되는 출입문을 이른다.",
       "answer": "대문",
       "choices": [
-        "곳간",
+        "고집",
         "대문",
         "우박",
         "화로"
@@ -3969,9 +3969,9 @@
       "answer": "감언이설",
       "choices": [
         "감언이설",
-        "마이동풍",
-        "사면초가",
-        "호시탐탐"
+        "괄목상대",
+        "부화뇌동",
+        "사필귀정"
       ],
       "definition": "귀가 솔깃하도록 남의 비위를 맞추거나 이로운 조건을 내세워 꾀는 말.",
       "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=388513&searchKeywordTo=3",
@@ -4006,8 +4006,8 @@
       "choices": [
         "고진감래",
         "산전수전",
-        "우왕좌왕",
-        "일석이조"
+        "오리무중",
+        "풍전등화"
       ],
       "definition": "쓴 것이 다하면 단 것이 온다는 뜻으로, 고생 끝에 즐거움이 옴을 이르는 말.",
       "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=394076&searchKeywordTo=3",
@@ -4258,7 +4258,7 @@
       "choices": [
         "각주구검",
         "과유불급",
-        "살신성인",
+        "괄목상대",
         "온고지신"
       ],
       "definition": "옛것을 익히고 그것을 미루어서 새것을 앎. ≪논어≫의 <위정편(爲政篇)>에 나오는 공자의 말이다.",
@@ -4364,8 +4364,8 @@
       "prompt": "도둑이 도리어 매를 든다는 뜻으로, 잘못한 사람이 아무 잘못도 없는 사람을 나무람을 이르는 말.",
       "answer": "적반하장",
       "choices": [
-        "산전수전",
-        "십시일반",
+        "구사일생",
+        "분골쇄신",
         "임기응변",
         "적반하장"
       ],
@@ -4384,7 +4384,7 @@
       "choices": [
         "구사일생",
         "낭중지추",
-        "일석이조",
+        "오리무중",
         "죽마고우"
       ],
       "definition": "대말을 타고 놀던 벗이라는 뜻으로, 어릴 때부터 같이 놀며 자란 벗.",
@@ -4547,7 +4547,7 @@
         "구두쇠",
         "돋보기",
         "들기름",
-        "바가지"
+        "메아리"
       ],
       "definition": "돈이나 재물 따위를 쓰는 데에 몹시 인색한 사람.",
       "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=402808&searchKeywordTo=3",
@@ -4960,8 +4960,8 @@
       "choices": [
         "달팽이",
         "솔방울",
-        "잠자리",
-        "지렁이"
+        "우렁이",
+        "잠자리"
       ],
       "definition": "연체동물문 달팽잇과의 동물을 통틀어 이르는 말.",
       "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=414123&searchKeywordTo=3",
@@ -5176,8 +5176,8 @@
       "choices": [
         "달팽이",
         "도토리",
-        "잠자리",
-        "할아범"
+        "발자국",
+        "쇠붙이"
       ],
       "definition": "갈참나무, 졸참나무, 물참나무, 떡갈나무 따위의 열매를 통틀어 이르는 말. 묵을 쑤어 먹기도 한다.",
       "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=86447&searchKeywordTo=3",
@@ -5968,7 +5968,7 @@
       "choices": [
         "가을",
         "구슬",
-        "그물",
+        "멍석",
         "종이"
       ],
       "definition": "보석이나 진주 따위로 둥글게 만든 물건. 흔히 장신구로 쓴다.",
@@ -6257,7 +6257,7 @@
         "들기름",
         "바가지",
         "울타리",
-        "콩나물"
+        "젓가락"
       ],
       "definition": "박을 두 쪽으로 쪼개거나 또는 나무나 플라스틱으로 그와 비슷하게 만들어 물을 푸거나 물건을 담는 데 쓰는 그릇.",
       "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=428244&searchKeywordTo=3",
@@ -6729,6 +6729,168 @@
       ],
       "definition": "못난 짓을 많이 하는 사람에게, 부모의 산소를 비 오는 날 모종하듯 다른 곳으로 옮겨 앞으로는 조상의 산소를 잘못 써서 못난 자식이 나는 일이 없도록 하라고 핀잔하는 말.",
       "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=522020&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
+    },
+    {
+      "id": "gen-def-보따리",
+      "kind": "definition",
+      "question": "다음 뜻풀이에 해당하는 낱말은?",
+      "prompt": "보자기에 물건을 싸서 꾸린 뭉치.",
+      "answer": "보따리",
+      "choices": [
+        "보따리",
+        "산마루",
+        "자장가",
+        "재봉틀"
+      ],
+      "definition": "보자기에 물건을 싸서 꾸린 뭉치.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=433572&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
+    },
+    {
+      "id": "gen-def-우물쭈물",
+      "kind": "definition",
+      "question": "다음 뜻풀이에 해당하는 낱말은?",
+      "prompt": "행동 따위를 분명하게 하지 못하고 자꾸 망설이며 몹시 흐리멍덩하게 하는 모양.",
+      "answer": "우물쭈물",
+      "choices": [
+        "싱글벙글",
+        "우물쭈물",
+        "허둥지둥",
+        "흔들흔들"
+      ],
+      "definition": "행동 따위를 분명하게 하지 못하고 자꾸 망설이며 몹시 흐리멍덩하게 하는 모양.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=250117&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
+    },
+    {
+      "id": "gen-def-바늘",
+      "kind": "definition",
+      "question": "다음 뜻풀이에 해당하는 낱말은?",
+      "prompt": "옷 따위를 짓거나 꿰매는 데 쓰는, 가늘고 끝이 뾰족한 쇠로 된 물건. 한쪽 끝에 있는 작은 구멍에 실을 꿰어서 쓴다.",
+      "answer": "바늘",
+      "choices": [
+        "그물",
+        "바늘",
+        "한숨",
+        "호롱"
+      ],
+      "definition": "옷 따위를 짓거나 꿰매는 데 쓰는, 가늘고 끝이 뾰족한 쇠로 된 물건. 한쪽 끝에 있는 작은 구멍에 실을 꿰어서 쓴다.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=132116&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
+    },
+    {
+      "id": "gen-def-부채질",
+      "kind": "definition",
+      "question": "다음 뜻풀이에 해당하는 낱말은?",
+      "prompt": "부채를 흔들어 바람을 일으키는 일.",
+      "answer": "부채질",
+      "choices": [
+        "바람결",
+        "부채질",
+        "비탈길",
+        "회오리"
+      ],
+      "definition": "부채를 흔들어 바람을 일으키는 일.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=432061&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
+    },
+    {
+      "id": "gen-def-주렁주렁",
+      "kind": "definition",
+      "question": "다음 뜻풀이에 해당하는 낱말은?",
+      "prompt": "열매 따위가 많이 달려 있는 모양.",
+      "answer": "주렁주렁",
+      "choices": [
+        "오순도순",
+        "주렁주렁",
+        "콩닥콩닥",
+        "토닥토닥"
+      ],
+      "definition": "열매 따위가 많이 달려 있는 모양.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=482362&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
+    },
+    {
+      "id": "gen-def-그릇",
+      "kind": "definition",
+      "question": "다음 뜻풀이에 해당하는 낱말은?",
+      "prompt": "음식이나 물건 따위를 담는 기구를 통틀어 이르는 말. 세는 단위는 개, 벌, 죽 따위가 있다.",
+      "answer": "그릇",
+      "choices": [
+        "그릇",
+        "김치",
+        "버선",
+        "신발"
+      ],
+      "definition": "음식이나 물건 따위를 담는 기구를 통틀어 이르는 말. 세는 단위는 개, 벌, 죽 따위가 있다.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=400597&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
+    },
+    {
+      "id": "gen-proverb-소금",
+      "kind": "proverb",
+      "question": "다음 뜻의 속담은?",
+      "prompt": "절대 상하지 아니할 것이라고 생각하는 소금도 상할 때가 있다는 뜻으로, 무슨 일이든 절대 탈이 생기지 아니한다고 장담할 수는 없다는 말.",
+      "answer": "소금도 곰팡 난다",
+      "choices": [
+        "소금 먹던 게 장을 먹으면 조갈병에 죽는다",
+        "소금 먹은 놈이 물켠다",
+        "소금도 곰팡 난다",
+        "소금도 없이 간 내먹다"
+      ],
+      "definition": "절대 상하지 아니할 것이라고 생각하는 소금도 상할 때가 있다는 뜻으로, 무슨 일이든 절대 탈이 생기지 아니한다고 장담할 수는 없다는 말.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=529402&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
+    },
+    {
+      "id": "gen-proverb-콩",
+      "kind": "proverb",
+      "question": "다음 뜻의 속담은?",
+      "prompt": "아무리 사실대로 말하여도 믿지 아니함을 비유적으로 이르는 말.",
+      "answer": "콩 가지고 두부 만든대도 곧이 안 듣는다",
+      "choices": [
+        "콩 가지고 두부 만든대도 곧이 안 듣는다",
+        "콩 날 데 콩 나고 팥 날 데 팥 난다",
+        "콩 났네 팥 났네 한다",
+        "콩과 보리도 분간하지 못한다"
+      ],
+      "definition": "아무리 사실대로 말하여도 믿지 아니함을 비유적으로 이르는 말.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=532406&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
+    },
+    {
+      "id": "gen-proverb-팥",
+      "kind": "proverb",
+      "question": "다음 뜻의 속담은?",
+      "prompt": "지나치게 남의 말을 무조건 믿는 사람을 놀림조로 이르는 말.",
+      "answer": "팥으로 메주를 쑨대도 곧이듣는다",
+      "choices": [
+        "팥으로 메주를 쑨대도 곧이듣는다",
+        "팥을 심으면 팥이 나오고 콩을 심으면 콩이 나온다",
+        "팥을 콩이라 해도 곧이듣는다",
+        "팥이 풀어져도 솥 안에 있다"
+      ],
+      "definition": "지나치게 남의 말을 무조건 믿는 사람을 놀림조로 이르는 말.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=532808&searchKeywordTo=3",
       "rule": "",
       "note": "",
       "level": "normal"
