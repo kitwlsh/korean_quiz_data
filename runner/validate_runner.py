@@ -20,7 +20,7 @@ ROOT = os.path.dirname(HERE)
 sys.path.insert(0, HERE)
 
 from build_runner import CATEGORY_ORDER, CREDIT, FORBIDDEN, GRADES, MC_MAX_OPTION_CHARS  # noqa: E402
-from josa import MARKERS, SLOT  # noqa: E402
+from josa import MARKERS, SLOT, stray_josa  # noqa: E402
 
 NAME = 'runner_2026.json'
 LEVELS = {'easy', 'normal', 'hard'}
@@ -46,6 +46,8 @@ def check(item):
         p.append('tier가 1~3이 아니다 (%s)' % item.get('tier'))
     if not item['question'].strip():
         p.append('question이 비었다')
+    if SLOT in item['question']:
+        p.append('question에 틀 표기가 남았다')
     if item['category'] == '우리말 사전':
         # 🔴 CC BY-SA — 출처 표기 · 뜻풀이 원문
         if item['credit'] != CREDIT:
@@ -79,6 +81,8 @@ def check(item):
             p.append('ox 정답이 O|X가 아니다 (%r)' % s.get('answer'))
         if any(m in s['text'] for m in LEFTOVER):
             p.append('ox 문장에 틀 표기가 남았다: %s' % s['text'])
+    if ox and isinstance(item.get('oxTemplate'), str) and stray_josa(item['oxTemplate']):
+        p.append('틀에 괄호 조사가 남았다: %s' % item['oxTemplate'])
     if ox:
         if sum(1 for s in ox if isinstance(s, dict) and s.get('answer') == 'O') != 1:
             p.append('ox에 O가 정확히 하나가 아니다')

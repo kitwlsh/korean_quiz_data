@@ -29,6 +29,8 @@ MARKERS = {
 
 # AI가 써 오는 다른 표기 → 괄호형. 🔴 긴 것부터 맞춘다('이었다'를 '이'로 먼저 자르지 않게).
 _ALIASES = [
+    # 🔴 «{X}(이다).» — 초등 문항 14개가 괄호째 나갔다(2026-12-17 K줄달음 점검)
+    ('(이었다)', '(이)었다'), ('(이다)', '(이)다'), ('(다)', '(이)다'),
     ('은(는)', '(은)는'), ('는(은)', '(은)는'),
     ('이(가)', '(이)가'), ('가(이)', '(이)가'),
     ('을(를)', '(을)를'), ('를(을)', '(을)를'),
@@ -52,6 +54,40 @@ _LATIN = {'L': 'ㄹ', 'M': 'ㅁ', 'N': 'ㄴ', 'R': 'ㄹ'}
 _TRAILING = ' ]}」』"\'’”.·…'
 _JONG = ['', 'ㄱ', 'ㄲ', 'ㄳ', 'ㄴ', 'ㄵ', 'ㄶ', 'ㄷ', 'ㄹ', 'ㄺ', 'ㄻ', 'ㄼ', 'ㄽ', 'ㄾ', 'ㄿ', 'ㅀ',
          'ㅁ', 'ㅂ', 'ㅄ', 'ㅅ', 'ㅆ', 'ㅇ', 'ㅈ', 'ㅊ', 'ㅋ', 'ㅌ', 'ㅍ', 'ㅎ']
+
+
+# 🔑 표지 꼴이 아닌 괄호 조사 — 「곰(이)도」 「안중근(이다)」. fill()이 못 푸니 «틀»에 남아 있으면 안 된다.
+#    🔴 틀에만 쓴다 — 사전 관용구 「발(을) 구르다」는 보기 자체가 이 꼴이라 문장 전체로 보면 걸린다
+_STRAY = re.compile(r'\((?:이|가|은|는|을|를|과|와|으|으로|로|이다|다|이었다|였다)\)')
+
+
+def stray_josa(template):
+    """빈칸 뒤 표지를 푼 뒤에도 틀에 남는 괄호 조사 목록. 없으면 []."""
+    t = normalize(template)
+    i = t.find(SLOT)
+    head, tail = (t[:i], t[i + len(SLOT):]) if i >= 0 else (t, '')
+    for m in MARKERS:
+        if tail.startswith(m):
+            tail = tail[len(m):]
+            break
+    return _STRAY.findall(head) + _STRAY.findall(tail)
+
+
+# 「…표준어는 또렷하다다.」 — 동사·형용사·문장 보기에 «(이)다»를 붙이면 말이 안 된다 → 따옴표로 감싼다
+_PREDICATE = re.compile(r'(?:없|있|들|하|했|었|았|쳤|되|됐|롭|스럽)다$')
+
+
+def quote_predicates(template, options):
+    """보기가 «…다»로 끝나는 말이면 `{X}(이)다` → `'{X}'이다`. 나라 이름(캐나다) 하나쯤은 그대로 둔다."""
+    t = normalize(template)
+    marker = SLOT + '(이)다'
+    if marker not in t:
+        return t
+    ends = [o for o in options if o.endswith('다')]
+    sentences = any(o[-1:] in '.!?' for o in options)   # 「…얼굴이다.다.」
+    if len(ends) >= 3 or sentences or any(_PREDICATE.search(o) for o in ends):
+        return t.replace(marker, "'%s'이다" % SLOT)
+    return t
 
 
 def final_sound(word):

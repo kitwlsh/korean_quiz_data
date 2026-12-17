@@ -210,6 +210,8 @@ def accept_generated(row, known_answers):
         return None, 'category가 이상하다 (%s)' % text('category')
     if not question or len(question) > GEN_MAX_QUESTION_CHARS:
         return None, '질문이 비었거나 %d자를 넘는다' % GEN_MAX_QUESTION_CHARS
+    if '{X}' in question:   # 4지 질문에 틀 표기가 그대로 나갔다(2026-12-17)
+        return None, '질문에 {X}가 있다'
     if not sane_mc(options, answer):
         return None, '보기 4개·정답이 맞지 않다'
     if any(len(o) > MC_MAX_OPTION_CHARS for o in options):

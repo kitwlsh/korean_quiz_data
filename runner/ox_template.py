@@ -16,7 +16,7 @@ import os
 import re
 import time
 
-from josa import MARKERS, SLOT, fill, normalize
+from josa import MARKERS, SLOT, fill, normalize, quote_predicates, stray_josa
 
 MODEL_CANDIDATES = [
     m for m in [
@@ -243,6 +243,9 @@ def verify(template, options, answer):
             p.append("틀에 보기 '%s'가 들어 있다 — 답이 샌다" % o)
     if len(t) > 120:
         p.append('너무 길다(%d자)' % len(t))
+    stray = stray_josa(t)
+    if stray:
+        p.append('틀에 괄호 조사가 남았다 (%s)' % ', '.join(stray))
     if t.rstrip().endswith('?'):
         p.append('물음표로 끝난다 — 평서문이 아니다')
     filled = [fill(t, o) for o in options]
@@ -261,7 +264,7 @@ def verify(template, options, answer):
 
 def statements(template, options, answer):
     """틀 + 보기 → [{'text', 'answer': 'O'|'X'}]. 정답이 맨 앞."""
-    t = normalize(template.strip())
+    t = quote_predicates(template.strip(), options)
     out = [{'text': fill(t, answer), 'answer': 'O'}]
     out += [{'text': fill(t, o), 'answer': 'X'} for o in options if o != answer]
     return out
