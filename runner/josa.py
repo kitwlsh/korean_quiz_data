@@ -77,15 +77,18 @@ def stray_josa(template):
 _PREDICATE = re.compile(r'(?:없|있|들|하|했|었|았|쳤|되|됐|롭|스럽)다$')
 
 
-def quote_predicates(template, options):
-    """보기가 «…다»로 끝나는 말이면 `{X}(이)다` → `'{X}'이다`. 나라 이름(캐나다) 하나쯤은 그대로 둔다."""
-    t = normalize(template)
-    marker = SLOT + '(이)다'
-    if marker not in t:
-        return t
+def predicates(options):
+    """보기가 «…다»로 끝나는 말(동사·형용사·문장)인가. 나라 이름(캐나다) 하나쯤은 아니다."""
     ends = [o for o in options if o.endswith('다')]
     sentences = any(o[-1:] in '.!?' for o in options)   # 「…얼굴이다.다.」
-    if len(ends) >= 3 or sentences or any(_PREDICATE.search(o) for o in ends):
+    return len(ends) >= 3 or sentences or any(_PREDICATE.search(o) for o in ends)
+
+
+def quote_predicates(template, options):
+    """보기가 «…다»로 끝나는 말이면 `{X}(이)다` → `'{X}'이다`. 다른 조사(«손이 크다를»)는 [statements]가 보기를 따옴표로 싸서 넣는다."""
+    t = normalize(template)
+    marker = SLOT + '(이)다'
+    if marker in t and predicates(options):
         return t.replace(marker, "'%s'이다" % SLOT)
     return t
 

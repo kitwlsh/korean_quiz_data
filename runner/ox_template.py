@@ -16,7 +16,7 @@ import os
 import re
 import time
 
-from josa import MARKERS, SLOT, fill, normalize, quote_predicates, stray_josa
+from josa import MARKERS, SLOT, fill, normalize, predicates, quote_predicates, stray_josa
 
 MODEL_CANDIDATES = [
     m for m in [
@@ -265,6 +265,11 @@ def verify(template, options, answer):
 def statements(template, options, answer):
     """틀 + 보기 → [{'text', 'answer': 'O'|'X'}]. 정답이 맨 앞."""
     t = quote_predicates(template.strip(), options)
-    out = [{'text': fill(t, answer), 'answer': 'O'}]
-    out += [{'text': fill(t, o), 'answer': 'X'} for o in options if o != answer]
+    # 🔑 «손이 크다를 쓴다» «달보드레하다는 …» — 조사가 바로 붙는 자리면 보기를 따옴표로 싼다(2026-12-17 시험 판)
+    i = t.find(SLOT)
+    after = t[i + len(SLOT):] if i >= 0 else ''
+    wrap = predicates(options) and any(after.startswith(m) for m in MARKERS)
+    word = (lambda o: "'%s'" % o) if wrap else (lambda o: o)
+    out = [{'text': fill(t, word(answer)), 'answer': 'O'}]
+    out += [{'text': fill(t, word(o)), 'answer': 'X'} for o in options if o != answer]
     return out
