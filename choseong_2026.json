@@ -4890,6 +4890,131 @@
       "choices": [],
       "accepted": [],
       "level": "normal"
+    },
+    {
+      "id": "cho-베틀",
+      "answer": "베틀",
+      "definition": "삼베, 무명, 명주 따위의 피륙을 짜는 틀.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=432249&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-칼바람",
+      "answer": "칼바람",
+      "definition": "몹시 매섭고 독한 바람.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=338697&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-살신성인",
+      "answer": "살신성인",
+      "definition": "자기의 몸을 희생하여 인(仁)을 이룸. ≪논어≫의 <위령공편(衛靈公篇)>에 나오는 말이다.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=442391&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-빨래",
+      "answer": "빨래",
+      "definition": "더러운 옷이나 피륙 따위를 물에 빠는 일.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=158793&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-풀피리",
+      "answer": "풀피리",
+      "definition": "두 입술 사이에 풀잎을 대거나 물고 부는 것.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=357092&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-상전벽해",
+      "answer": "상전벽해",
+      "definition": "뽕나무밭이 변하여 푸른 바다가 된다는 뜻으로, 세상일의 변천이 심함을 비유적으로 이르는 말.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=179920&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-씨앗",
+      "answer": "씨앗",
+      "definition": "곡식이나 채소 따위의 씨.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=450686&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-함지박",
+      "answer": "함지박",
+      "definition": "통나무의 속을 파서 큰 바가지같이 만든 그릇. 전이 없다.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=502162&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-선견지명",
+      "answer": "선견지명",
+      "definition": "어떤 일이 일어나기 전에 미리 앞을 내다보고 아는 지혜.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=186356&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-얼음",
+      "answer": "얼음",
+      "definition": "물이 얼어서 굳어진 물질.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=223932&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [
+        "얼음",
+        "웃음",
+        "이엉",
+        "이웃"
+      ],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-허리띠",
+      "answer": "허리띠",
+      "definition": "바지 따위가 흘러내리지 아니하게 옷의 허리 부분에 둘러매는 띠.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=506956&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-안하무인",
+      "answer": "안하무인",
+      "definition": "눈 아래에 사람이 없다는 뜻으로, 방자하고 교만하여 다른 사람을 업신여김을 이르는 말.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=456638&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
     }
   ]
 }
