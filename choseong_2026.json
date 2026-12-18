@@ -5015,6 +5015,136 @@
       "choices": [],
       "accepted": [],
       "level": "normal"
+    },
+    {
+      "id": "cho-엽전",
+      "answer": "엽전",
+      "definition": "예전에 사용하던, 놋쇠로 만든 돈. 둥글고 납작하며 가운데에 네모진 구멍이 있다. 고려 시대의 삼한중보·삼한통보·동국중보·해동중보 따위와, 조선 시대의 조선통보·상평통보·당백전·당오전 따위를 들 수 있다.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=460636&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [
+        "양지",
+        "어제",
+        "엽전",
+        "의자"
+      ],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-호박꽃",
+      "answer": "호박꽃",
+      "definition": "호박 덩굴에 피는 꽃. 오렌지빛의 큰 통꽃으로 수꽃과 암꽃이 있다.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=504973&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-애지중지",
+      "answer": "애지중지",
+      "definition": "매우 사랑하고 소중히 여기는 모양.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=456564&searchKeywordTo=3",
+      "pos": "부사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-이삭",
+      "answer": "이삭",
+      "definition": "벼, 보리 따위 곡식에서, 꽃이 피고 꽃대의 끝에 열매가 더부룩하게 많이 열리는 부분.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=470610&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-화살표",
+      "answer": "화살표",
+      "definition": "문장에 쓰는 부호의 하나. ‘→’, ‘←’의 인쇄상의 이름이다.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=386612&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-약육강식",
+      "answer": "약육강식",
+      "definition": "약한 자가 강한 자에게 먹힌다는 뜻으로, 강한 자가 약한 자를 희생시켜서 번영하거나, 약한 자가 강한 자에게 끝내는 멸망됨을 이르는 말.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=456958&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-저울",
+      "answer": "저울",
+      "definition": "물건의 무게를 다는 데 쓰는 기구를 통틀어 이르는 말.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=473926&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-굴렁쇠",
+      "answer": "굴렁쇠",
+      "definition": "어린아이 장난감의 하나. 쇠붙이나 대나무 따위로 만든 둥근 테로서, 굴렁대로 굴리며 논다.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=41285&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-어불성설",
+      "answer": "어불성설",
+      "definition": "말이 조금도 사리에 맞지 아니함.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=461110&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-조개",
+      "answer": "조개",
+      "definition": "이매패강의 연체동물을 통틀어 이르는 말. 몸은 양쪽이 같고 좌우로 납작하며, 둘 또는 하나의 껍데기와 외투막으로 덮여 있다. 바닷물에서 사는 것과 민물에서 사는 것이 있다.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=299622&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [
+        "자갈",
+        "장갑",
+        "절구",
+        "조개"
+      ],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-가랑잎",
+      "answer": "가랑잎",
+      "definition": "활엽수의 마른 잎.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=383281&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-언중유골",
+      "answer": "언중유골",
+      "definition": "말 속에 뼈가 있다는 뜻으로, 예사로운 말 속에 단단한 속뜻이 들어 있음을 이르는 말.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=460706&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
     }
   ]
 }
