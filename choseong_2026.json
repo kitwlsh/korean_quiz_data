@@ -5145,6 +5145,131 @@
       "choices": [],
       "accepted": [],
       "level": "normal"
+    },
+    {
+      "id": "cho-주걱",
+      "answer": "주걱",
+      "definition": "밥을 푸는 도구. 나무, 놋쇠, 스테인리스강, 플라스틱 따위로 만들며 숟가락과 모양이 비슷하나 더 크다.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=307607&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [
+        "자갈",
+        "장갑",
+        "절구",
+        "주걱"
+      ],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-가마니",
+      "answer": "가마니",
+      "definition": "곡식이나 소금 따위를 담기 위하여 짚을 돗자리 치듯이 쳐서 만든 용기. 요즈음에는 비닐이나 종이 따위로 만든 큰 부대를 이르기도 한다.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=383293&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-오매불망",
+      "answer": "오매불망",
+      "definition": "자나 깨나 잊지 못함.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=463377&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-참새",
+      "answer": "참새",
+      "definition": "참샛과의 새. 몸은 다갈색이고 부리는 검으며 배는 잿빛을 띤 백색이다. 가을에는 농작물을 해치나 여름에는 해충을 잡아먹는 텃새이다. 인가 근처에 사는데 한국, 일본, 중국, 대만 등지에 분포한다.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=487311&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-감나무",
+      "answer": "감나무",
+      "definition": "감나뭇과의 낙엽 교목. 높이는 10미터 정도이며, 잎은 어긋나고 넓은 타원형이다. 5~6월에 누런 통꽃이 취산(聚繖) 화서로 피고 열매는 장과(漿果)로 가을에 주황색 또는 붉은색으로 익는다. 열매는 ‘감’이라고 하여 그냥 먹거나 곶감을 만들고 나무는 가구 재료로 쓴다. 과실나무의 하나로 한국의 중부 이남, 일본, 중국 등지에 분포한다.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=7104&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-와신상담",
+      "answer": "와신상담",
+      "definition": "불편한 섶에 몸을 눕히고 쓸개를 맛본다는 뜻으로, 원수를 갚거나 마음먹은 일을 이루기 위하여 온갖 어려움과 괴로움을 참고 견딤을 비유적으로 이르는 말. ≪사기≫의 <월세가(越世家)>와 ≪십팔사략≫ 등에 나오는 이야기로, 중국 춘추 시대 오나라의 왕 부차(夫差)가 아버지의 원수를 갚기 위하여 장작더미 위에서 잠을 자며 월나라의 왕 구천(句踐)에게 복수할 것을 맹세하였고, 그에게 패배한 월나라의 왕 구천이 쓸개를 핥으면서 복수를 다짐한 데서 유래한다.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=247049&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-천둥",
+      "answer": "천둥",
+      "definition": "벼락이나 번개가 칠 때에 대기가 요란하게 울림. 또는 그런 소리.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=491705&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-곰방대",
+      "answer": "곰방대",
+      "definition": "살담배를 피우는 데에 쓰는 짧은 담뱃대.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=394683&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-외유내강",
+      "answer": "외유내강",
+      "definition": "겉으로는 부드럽고 순하게 보이나 속은 곧고 굳셈.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=466992&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-초가",
+      "answer": "초가",
+      "definition": "짚이나 갈대 따위로 지붕을 인 집.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=492266&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-구들장",
+      "answer": "구들장",
+      "definition": "방고래 위에 깔아 방바닥을 만드는 얇고 넓은 돌.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=38039&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-유유상종",
+      "answer": "유유상종",
+      "definition": "같은 무리끼리 서로 사귐.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=468690&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
     }
   ]
 }
