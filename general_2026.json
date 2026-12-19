@@ -99,9 +99,9 @@
       "answer": "여름",
       "choices": [
         "겨울",
+        "마당",
         "여름",
-        "우물",
-        "한낮"
+        "입김"
       ],
       "definition": "한 해의 네 철 가운데 둘째 철. 봄과 가을 사이이며, 낮이 길고 더운 계절로, 달로는 6~8월, 절기(節氣)로는 입하부터 입추 전까지를 이른다.",
       "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=460034&searchKeywordTo=3",
@@ -1053,9 +1053,9 @@
       "answer": "노래",
       "choices": [
         "가방",
-        "거울",
+        "기와",
         "노래",
-        "짚신"
+        "횃불"
       ],
       "definition": "가사에 곡조를 붙여 목소리로 부를 수 있게 만든 음악. 또는 그 음악을 목소리로 부름.",
       "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=67005&searchKeywordTo=3",
@@ -1178,8 +1178,8 @@
       "prompt": "음력 보름날 밤에 뜨는 둥근달.",
       "answer": "보름달",
       "choices": [
+        "너구리",
         "달맞이",
-        "민들레",
         "보름달",
         "주춧돌"
       ],
@@ -1323,9 +1323,9 @@
       "answer": "대기만성",
       "choices": [
         "대기만성",
-        "부화뇌동",
+        "설상가상",
         "십시일반",
-        "와신상담"
+        "파죽지세"
       ],
       "definition": "큰 그릇을 만드는 데는 시간이 오래 걸린다는 뜻으로, 크게 될 사람은 늦게 이루어짐을 이르는 말.",
       "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=79752&searchKeywordTo=3",
@@ -1755,8 +1755,8 @@
       "answer": "이심전심",
       "choices": [
         "대기만성",
-        "동병상련",
-        "살신성인",
+        "오리무중",
+        "와신상담",
         "이심전심"
       ],
       "definition": "마음과 마음으로 서로 뜻이 통함. ≪전등록≫에 나오는 말로 원래는 불교의 법통을 계승할 때에 쓰였다.",
@@ -1809,7 +1809,7 @@
       "answer": "일석이조",
       "choices": [
         "과유불급",
-        "괄목상대",
+        "금의환향",
         "일석이조",
         "일취월장"
       ],
@@ -2512,7 +2512,7 @@
       "choices": [
         "구사일생",
         "동병상련",
-        "청출어람",
+        "작심삼일",
         "풍전등화"
       ],
       "definition": "같은 병을 앓는 사람끼리 서로 가엾게 여긴다는 뜻으로, 어려운 처지에 있는 사람끼리 서로 가엾게 여김을 이르는 말. ≪오월춘추≫의 <합려내전(闔閭內傳)>에 나온다.",
@@ -3016,8 +3016,8 @@
       "choices": [
         "기둥",
         "다락",
-        "신발",
-        "천둥"
+        "슬기",
+        "주걱"
       ],
       "definition": "건축물에서, 주춧돌 위에 세워 보·도리 따위를 받치는 나무. 또는 돌·쇠·벽돌·콘크리트 따위로 모나거나 둥글게 만들어 곧추 높이 세운 것.",
       "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=406561&searchKeywordTo=3",
@@ -3464,7 +3464,7 @@
       "prompt": "목구멍에서 나는 소리.",
       "answer": "목소리",
       "choices": [
-        "메아리",
+        "꽹과리",
         "목소리",
         "발자취",
         "봄나물"
@@ -3574,7 +3574,7 @@
       "choices": [
         "겨울잠",
         "꽃가루",
-        "도깨비",
+        "달팽이",
         "진달래"
       ],
       "definition": "겨울이 되면 동물이 활동을 중단하고 땅속 따위에서 겨울을 보내는 일. 박쥐, 고슴도치, 다람쥐 따위의 포유류에서 볼 수 있으나 넓은 의미로는 곤충, 개구리, 뱀 따위의 변온 동물의 월동도 포함한다.",
@@ -4042,7 +4042,7 @@
       "choices": [
         "권선징악",
         "와신상담",
-        "허심탄회",
+        "용두사미",
         "화룡점정"
       ],
       "definition": "착한 일을 권장하고 악한 일을 징계함.",
@@ -4076,10 +4076,10 @@
       "prompt": "몹시 마음을 쓰며 애를 태움.",
       "answer": "노심초사",
       "choices": [
-        "권선징악",
         "노심초사",
-        "이심전심",
-        "절치부심"
+        "십시일반",
+        "일편단심",
+        "작심삼일"
       ],
       "definition": "몹시 마음을 쓰며 애를 태움.",
       "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=408545&searchKeywordTo=3",
@@ -4114,8 +4114,8 @@
       "choices": [
         "괄목상대",
         "마이동풍",
-        "천고마비",
-        "촌철살인"
+        "산전수전",
+        "타산지석"
       ],
       "definition": "동풍이 말의 귀를 스쳐 간다는 뜻으로, 남의 말을 귀담아듣지 아니하고 지나쳐 흘려버림을 이르는 말.",
       "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=422770&searchKeywordTo=3",
@@ -4274,10 +4274,10 @@
       "prompt": "용의 머리와 뱀의 꼬리라는 뜻으로, 처음은 왕성하나 끝이 부진한 현상을 이르는 말.",
       "answer": "용두사미",
       "choices": [
-        "낭중지추",
+        "안하무인",
         "용두사미",
-        "풍전등화",
-        "호가호위"
+        "천고마비",
+        "혼비백산"
       ],
       "definition": "용의 머리와 뱀의 꼬리라는 뜻으로, 처음은 왕성하나 끝이 부진한 현상을 이르는 말.",
       "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=464940&searchKeywordTo=3",
@@ -4346,9 +4346,9 @@
       "prompt": "단단히 먹은 마음이 사흘을 가지 못한다는 뜻으로, 결심이 굳지 못함을 이르는 말.",
       "answer": "작심삼일",
       "choices": [
-        "고진감래",
         "과유불급",
-        "임기응변",
+        "일석이조",
+        "일편단심",
         "작심삼일"
       ],
       "definition": "단단히 먹은 마음이 사흘을 가지 못한다는 뜻으로, 결심이 굳지 못함을 이르는 말.",
@@ -4365,9 +4365,9 @@
       "answer": "적반하장",
       "choices": [
         "분골쇄신",
-        "산전수전",
-        "어불성설",
-        "적반하장"
+        "오매불망",
+        "적반하장",
+        "청출어람"
       ],
       "definition": "도둑이 도리어 매를 든다는 뜻으로, 잘못한 사람이 아무 잘못도 없는 사람을 나무람을 이르는 말.",
       "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=473798&searchKeywordTo=3",
@@ -4382,10 +4382,10 @@
       "prompt": "대말을 타고 놀던 벗이라는 뜻으로, 어릴 때부터 같이 놀며 자란 벗.",
       "answer": "죽마고우",
       "choices": [
-        "구사일생",
-        "낭중지추",
         "오리무중",
-        "죽마고우"
+        "우유부단",
+        "죽마고우",
+        "풍전등화"
       ],
       "definition": "대말을 타고 놀던 벗이라는 뜻으로, 어릴 때부터 같이 놀며 자란 벗.",
       "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=304175&searchKeywordTo=3",
@@ -4474,8 +4474,8 @@
       "choices": [
         "강아지",
         "동아줄",
-        "새끼줄",
-        "할미꽃"
+        "봉숭아",
+        "윷놀이"
       ],
       "definition": "개의 새끼.",
       "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=388677&searchKeywordTo=3",
@@ -4510,8 +4510,8 @@
       "choices": [
         "고무신",
         "고무줄",
-        "바가지",
-        "주춧돌"
+        "달팽이",
+        "바가지"
       ],
       "definition": "고무로 만들어 신축성이 좋은 줄.",
       "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=399365&searchKeywordTo=3",
@@ -4563,9 +4563,9 @@
       "answer": "굼벵이",
       "choices": [
         "굼벵이",
-        "물거품",
-        "솔방울",
-        "함박눈"
+        "발걸음",
+        "버선발",
+        "얼레빗"
       ],
       "definition": "매미의 애벌레나 꽃무지, 풍뎅이와 같은 딱정벌레목의 애벌레. 주로 땅속에 살며, 몸통이 굵고 다리가 짧아 동작이 느리다.",
       "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=41042&searchKeywordTo=3",
@@ -5392,7 +5392,7 @@
       "choices": [
         "감나무",
         "두꺼비",
-        "빨랫줄",
+        "뻐꾸기",
         "종달새"
       ],
       "definition": "두꺼빗과의 양서류. 모양은 개구리와 비슷하나 크기는 그보다 크며 몸은 어두운 갈색 또는 황갈색에 짙은 얼룩무늬가 있다. 등에는 많은 융기가 있으며 적을 만나면 흰색의 독액을 분비한다. 한국, 일본, 중국, 러시아 등지에 분포한다.",
@@ -5822,10 +5822,10 @@
       "prompt": "울려 퍼져 가던 소리가 산이나 절벽 같은 데에 부딪쳐 되울리는 소리.",
       "answer": "메아리",
       "choices": [
-        "들기름",
         "메아리",
-        "발자취",
-        "올챙이"
+        "물보라",
+        "올가미",
+        "큰소리"
       ],
       "definition": "울려 퍼져 가던 소리가 산이나 절벽 같은 데에 부딪쳐 되울리는 소리.",
       "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=425207&searchKeywordTo=3",
@@ -6200,8 +6200,8 @@
       "prompt": "작고 동글동글한 물의 덩이.",
       "answer": "물방울",
       "choices": [
-        "나룻배",
         "물방울",
+        "여울목",
         "옹달샘",
         "조약돌"
       ],
@@ -7287,6 +7287,114 @@
       ],
       "definition": "조금 힘없이 늘어져 가볍게 잇따라 흔들리는 모양.",
       "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=501298&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
+    },
+    {
+      "id": "gen-def-기와",
+      "kind": "definition",
+      "question": "다음 뜻풀이에 해당하는 낱말은?",
+      "prompt": "지붕을 이는 데에 쓰기 위하여 흙을 굽거나 시멘트 따위를 굳혀서 만든 건축 자재. 우리나라에는 수키와와 암키와의 구별이 있다.",
+      "answer": "기와",
+      "choices": [
+        "기와",
+        "수레",
+        "슬기",
+        "이엉"
+      ],
+      "definition": "지붕을 이는 데에 쓰기 위하여 흙을 굽거나 시멘트 따위를 굳혀서 만든 건축 자재. 우리나라에는 수키와와 암키와의 구별이 있다.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=405253&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
+    },
+    {
+      "id": "gen-def-아랫목",
+      "kind": "definition",
+      "question": "다음 뜻풀이에 해당하는 낱말은?",
+      "prompt": "온돌방에서 아궁이 가까운 쪽의 방바닥.",
+      "answer": "아랫목",
+      "choices": [
+        "나들이",
+        "노랫말",
+        "아랫목",
+        "피붙이"
+      ],
+      "definition": "온돌방에서 아궁이 가까운 쪽의 방바닥.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=455589&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
+    },
+    {
+      "id": "gen-def-허둥지둥",
+      "kind": "definition",
+      "question": "다음 뜻풀이에 해당하는 낱말은?",
+      "prompt": "정신을 차릴 수 없을 만큼 갈팡질팡하며 다급하게 서두르는 모양.",
+      "answer": "허둥지둥",
+      "choices": [
+        "구불구불",
+        "소곤소곤",
+        "우물쭈물",
+        "허둥지둥"
+      ],
+      "definition": "정신을 차릴 수 없을 만큼 갈팡질팡하며 다급하게 서두르는 모양.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=375176&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
+    },
+    {
+      "id": "gen-def-노루",
+      "kind": "definition",
+      "question": "다음 뜻풀이에 해당하는 낱말은?",
+      "prompt": "사슴과의 포유류. 몸은 1~1.2미터, 어깨의 높이는 65~86cm이다. 여름에는 누런 갈색이고 겨울에는 누런 흙색으로 꽁무니에 흰 반점이 나타난다. 수컷은 세 갈래로 돋은 뿔이 있는데 겨울에 빠지고 봄에 새로 나며, 꼬리는 흔적만 남아 있다. 삼림 지대에서 풀이나 열매 따위를 먹고 사는데 4~5월에 1~3마리의 새끼를 낳는다. 한국, 아무르, 중국, 유럽 등지에 분포한다.",
+      "answer": "노루",
+      "choices": [
+        "노루",
+        "사랑",
+        "소라",
+        "참새"
+      ],
+      "definition": "사슴과의 포유류. 몸은 1~1.2미터, 어깨의 높이는 65~86cm이다. 여름에는 누런 갈색이고 겨울에는 누런 흙색으로 꽁무니에 흰 반점이 나타난다. 수컷은 세 갈래로 돋은 뿔이 있는데 겨울에 빠지고 봄에 새로 나며, 꼬리는 흔적만 남아 있다. 삼림 지대에서 풀이나 열매 따위를 먹고 사는데 4~5월에 1~3마리의 새끼를 낳는다. 한국, 아무르, 중국, 유럽 등지에 분포한다.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=408410&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
+    },
+    {
+      "id": "gen-def-앞치마",
+      "kind": "definition",
+      "question": "다음 뜻풀이에 해당하는 낱말은?",
+      "prompt": "부엌일을 할 때에 몸 앞을 가리는 치마.",
+      "answer": "앞치마",
+      "choices": [
+        "무명실",
+        "앞치마",
+        "장맛비",
+        "지팡이"
+      ],
+      "definition": "부엌일을 할 때에 몸 앞을 가리는 치마.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=223668&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
+    },
+    {
+      "id": "gen-def-흔들흔들",
+      "kind": "definition",
+      "question": "다음 뜻풀이에 해당하는 낱말은?",
+      "prompt": "자꾸 이리저리 흔들리거나 흔들리게 하는 모양.",
+      "answer": "흔들흔들",
+      "choices": [
+        "소곤소곤",
+        "싱글벙글",
+        "차곡차곡",
+        "흔들흔들"
+      ],
+      "definition": "자꾸 이리저리 흔들리거나 흔들리게 하는 모양.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=389888&searchKeywordTo=3",
       "rule": "",
       "note": "",
       "level": "normal"

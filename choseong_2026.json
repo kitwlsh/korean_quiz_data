@@ -5270,6 +5270,131 @@
       "choices": [],
       "accepted": [],
       "level": "normal"
+    },
+    {
+      "id": "cho-토끼",
+      "answer": "토끼",
+      "definition": "토낏과의 포유류를 통틀어 이르는 말. 귀가 길고 뒷다리가 앞다리보다 발달하였으며 꼬리는 짧다. 초식성으로 번식력이 강하다. 여러 종류가 있으며 아프리카, 아메리카, 아시아, 유럽 등지에 분포한다.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=495531&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-귓속말",
+      "answer": "귓속말",
+      "definition": "남의 귀 가까이에 입을 대고 소곤거리는 말.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=43345&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-인과응보",
+      "answer": "인과응보",
+      "definition": "전생에 지은 선악에 따라 현재의 행과 불행이 있고, 현세에서의 선악의 결과에 따라 내세에서 행과 불행이 있는 일.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=472621&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-팽이",
+      "answer": "팽이",
+      "definition": "둥글고 짧은 나무의 한쪽 끝을 뾰족하게 깎아서 쇠구슬 따위의 심을 박아 만든 아이들의 장난감. 주로 채로 치거나 끈을 몸통에 감았다가 끈을 잡아당겨 돌린다.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=499194&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-꽹과리",
+      "answer": "꽹과리",
+      "definition": "풍물놀이와 무악 따위에 사용하는 타악기의 하나. 놋쇠로 만들어 채로 쳐서 소리를 내는 악기로, 징보다 작으며 주로 풍물놀이에서 상쇠가 치고 북과 함께 굿에도 쓴다.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=404950&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-일거양득",
+      "answer": "일거양득",
+      "definition": "한 가지 일을 하여 두 가지 이익을 얻음.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=265360&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-홍시",
+      "answer": "홍시",
+      "definition": "물렁하게 잘 익은 감.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=373611&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-너구리",
+      "answer": "너구리",
+      "definition": "갯과의 포유류. 여우보다 작고 주둥이가 뾰족하며 꼬리가 뭉툭하다. 낮에는 굴속에서 잠을 자고 밤에 활동하는 야행성이다. 5~6월에 4~5마리의 새끼를 낳고 모피는 방한용으로 쓰인다. 한국, 중국, 일본 등지에 분포한다.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=406259&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-일편단심",
+      "answer": "일편단심",
+      "definition": "한 조각의 붉은 마음이라는 뜻으로, 진심에서 우러나오는 변치 아니하는 마음을 이르는 말.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=473217&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-입김",
+      "answer": "입김",
+      "definition": "입에서 나오는 더운 김.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=471220&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [
+        "안개",
+        "옹기",
+        "용기",
+        "입김"
+      ],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-노랫말",
+      "answer": "노랫말",
+      "definition": "가곡, 가요, 오페라 따위로 불릴 것을 전제로 하여 쓰인 글.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=65853&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-임기응변",
+      "answer": "임기응변",
+      "definition": "그때그때 처한 사태에 맞추어 즉각 그 자리에서 결정하거나 처리함.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=473179&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
     }
   ]
 }
