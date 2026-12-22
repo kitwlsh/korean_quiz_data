@@ -657,8 +657,8 @@
       "answer": "나무",
       "choices": [
         "나무",
-        "이슬",
-        "첫눈",
+        "천둥",
+        "호롱",
         "홀씨"
       ],
       "definition": "줄기나 가지가 목질로 된 여러해살이 식물.",
@@ -981,9 +981,9 @@
       "answer": "무지개",
       "choices": [
         "굼벵이",
-        "돋보기",
+        "막걸리",
         "무지개",
-        "피붙이"
+        "물보라"
       ],
       "definition": "공중에 떠 있는 물방울이 햇빛을 받아 나타나는, 반원 모양의 일곱 빛깔의 줄. 흔히 비가 그친 뒤 태양의 반대쪽에서 나타난다. 보통 바깥쪽에서부터 빨강, 주황, 노랑, 초록, 파랑, 남색, 보라의 차례이다.",
       "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=424333&searchKeywordTo=3",
@@ -1143,9 +1143,9 @@
       "answer": "자초지종",
       "choices": [
         "자초지종",
-        "조삼모사",
         "주객전도",
-        "청출어람"
+        "청출어람",
+        "초지일관"
       ],
       "definition": "처음부터 끝까지의 과정.",
       "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=475878&searchKeywordTo=3",
@@ -1322,10 +1322,10 @@
       "prompt": "큰 그릇을 만드는 데는 시간이 오래 걸린다는 뜻으로, 크게 될 사람은 늦게 이루어짐을 이르는 말.",
       "answer": "대기만성",
       "choices": [
+        "괄목상대",
         "대기만성",
-        "마이동풍",
         "십시일반",
-        "호시탐탐"
+        "풍전등화"
       ],
       "definition": "큰 그릇을 만드는 데는 시간이 오래 걸린다는 뜻으로, 크게 될 사람은 늦게 이루어짐을 이르는 말.",
       "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=79752&searchKeywordTo=3",
@@ -1539,9 +1539,9 @@
       "answer": "설상가상",
       "choices": [
         "금상첨화",
-        "마이동풍",
-        "살신성인",
-        "설상가상"
+        "설상가상",
+        "이구동성",
+        "호가호위"
       ],
       "definition": "눈 위에 서리가 덮인다는 뜻으로, 난처한 일이나 불행한 일이 잇따라 일어남을 이르는 말.",
       "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=448384&searchKeywordTo=3",
@@ -1811,7 +1811,7 @@
         "과유불급",
         "기사회생",
         "일석이조",
-        "일편단심"
+        "천고마비"
       ],
       "definition": "돌 한 개를 던져 새 두 마리를 잡는다는 뜻으로, 동시에 두 가지 이득을 봄을 이르는 말.",
       "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=472215&searchKeywordTo=3",
@@ -1900,8 +1900,8 @@
       "choices": [
         "견물생심",
         "산전수전",
-        "와신상담",
-        "천고마비"
+        "천고마비",
+        "천신만고"
       ],
       "definition": "하늘이 높고 말이 살찐다는 뜻으로, 하늘이 맑아 높푸르게 보이고 온갖 곡식이 익는 가을철을 이르는 말.",
       "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=323184&searchKeywordTo=3",
@@ -2439,9 +2439,9 @@
       "answer": "구사일생",
       "choices": [
         "구사일생",
-        "대기만성",
-        "청출어람",
-        "풍전등화"
+        "적반하장",
+        "천신만고",
+        "초지일관"
       ],
       "definition": "아홉 번 죽을 뻔하다 한 번 살아난다는 뜻으로, 죽을 고비를 여러 차례 넘기고 겨우 살아남을 이르는 말.",
       "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=38389&searchKeywordTo=3",
@@ -2512,8 +2512,8 @@
       "choices": [
         "동병상련",
         "주객전도",
-        "파죽지세",
-        "풍전등화"
+        "천신만고",
+        "표리부동"
       ],
       "definition": "같은 병을 앓는 사람끼리 서로 가엾게 여긴다는 뜻으로, 어려운 처지에 있는 사람끼리 서로 가엾게 여김을 이르는 말. ≪오월춘추≫의 <합려내전(闔閭內傳)>에 나온다.",
       "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=417068&searchKeywordTo=3",
@@ -3050,10 +3050,10 @@
       "prompt": "집채 안에 바닥과 사이를 띄우고 깐 널빤지. 또는 그 널빤지를 깔아 놓은 곳.",
       "answer": "마루",
       "choices": [
-        "개울",
+        "거울",
         "마루",
-        "자갈",
-        "저녁"
+        "벼락",
+        "자갈"
       ],
       "definition": "집채 안에 바닥과 사이를 띄우고 깐 널빤지. 또는 그 널빤지를 깔아 놓은 곳.",
       "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=107633&searchKeywordTo=3",
@@ -3161,7 +3161,7 @@
         "부엌",
         "신발",
         "우물",
-        "웃음"
+        "한숨"
       ],
       "definition": "물을 긷기 위하여 땅을 파서 지하수를 괴게 한 곳. 또는 그런 시설.",
       "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=467621&searchKeywordTo=3",
@@ -4114,7 +4114,7 @@
       "choices": [
         "괄목상대",
         "마이동풍",
-        "와신상담",
+        "용두사미",
         "타산지석"
       ],
       "definition": "동풍이 말의 귀를 스쳐 간다는 뜻으로, 남의 말을 귀담아듣지 아니하고 지나쳐 흘려버림을 이르는 말.",
@@ -4240,8 +4240,8 @@
       "choices": [
         "동병상련",
         "역지사지",
-        "청출어람",
-        "풍전등화"
+        "진퇴양난",
+        "초지일관"
       ],
       "definition": "처지를 바꾸어서 생각하여 봄.",
       "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=231313&searchKeywordTo=3",
@@ -4274,10 +4274,10 @@
       "prompt": "용의 머리와 뱀의 꼬리라는 뜻으로, 처음은 왕성하나 끝이 부진한 현상을 이르는 말.",
       "answer": "용두사미",
       "choices": [
-        "권선징악",
+        "낭중지추",
+        "산전수전",
         "용두사미",
-        "일석이조",
-        "주객전도"
+        "죽마고우"
       ],
       "definition": "용의 머리와 뱀의 꼬리라는 뜻으로, 처음은 왕성하나 끝이 부진한 현상을 이르는 말.",
       "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=464940&searchKeywordTo=3",
@@ -4364,10 +4364,10 @@
       "prompt": "도둑이 도리어 매를 든다는 뜻으로, 잘못한 사람이 아무 잘못도 없는 사람을 나무람을 이르는 말.",
       "answer": "적반하장",
       "choices": [
+        "근묵자흑",
         "금의환향",
         "이구동성",
-        "적반하장",
-        "주객전도"
+        "적반하장"
       ],
       "definition": "도둑이 도리어 매를 든다는 뜻으로, 잘못한 사람이 아무 잘못도 없는 사람을 나무람을 이르는 말.",
       "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=473798&searchKeywordTo=3",
@@ -4382,10 +4382,10 @@
       "prompt": "대말을 타고 놀던 벗이라는 뜻으로, 어릴 때부터 같이 놀며 자란 벗.",
       "answer": "죽마고우",
       "choices": [
-        "낭중지추",
-        "분골쇄신",
-        "언중유골",
-        "죽마고우"
+        "설상가상",
+        "어불성설",
+        "죽마고우",
+        "화룡점정"
       ],
       "definition": "대말을 타고 놀던 벗이라는 뜻으로, 어릴 때부터 같이 놀며 자란 벗.",
       "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=304175&searchKeywordTo=3",
@@ -7300,7 +7300,7 @@
       "choices": [
         "기와",
         "수레",
-        "슬기",
+        "신발",
         "이엉"
       ],
       "definition": "지붕을 이는 데에 쓰기 위하여 흙을 굽거나 시멘트 따위를 굳혀서 만든 건축 자재. 우리나라에는 수키와와 암키와의 구별이 있다.",
@@ -7503,6 +7503,114 @@
       ],
       "definition": "융통성 없이 현실에 맞지 않는 낡은 생각을 고집하는 어리석음을 이르는 말. 초나라 사람이 배에서 칼을 물속에 떨어뜨리고 그 위치를 뱃전에 표시하였다가 나중에 배가 움직인 것을 생각하지 않고 칼을 찾았다는 데서 유래한다. ≪여씨춘추≫의 <찰금편(察今篇)>에 나오는 말이다.",
       "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=390663&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
+    },
+    {
+      "id": "gen-def-두부",
+      "kind": "definition",
+      "question": "다음 뜻풀이에 해당하는 낱말은?",
+      "prompt": "콩으로 만든 식품의 하나. 물에 불린 콩을 갈아서 짜낸 콩 물을 끓인 다음 간수를 넣어 엉기게 하여 만든다.",
+      "answer": "두부",
+      "choices": [
+        "두부",
+        "모자",
+        "시간",
+        "연필"
+      ],
+      "definition": "콩으로 만든 식품의 하나. 물에 불린 콩을 갈아서 짜낸 콩 물을 끓인 다음 간수를 넣어 엉기게 하여 만든다.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=91769&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
+    },
+    {
+      "id": "gen-def-엿가락",
+      "kind": "definition",
+      "question": "다음 뜻풀이에 해당하는 낱말은?",
+      "prompt": "가래엿의 낱개.",
+      "answer": "엿가락",
+      "choices": [
+        "누룽지",
+        "두레박",
+        "엿가락",
+        "콧노래"
+      ],
+      "definition": "가래엿의 낱개.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=237209&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
+    },
+    {
+      "id": "gen-def-개과천선",
+      "kind": "definition",
+      "question": "다음 뜻풀이에 해당하는 낱말은?",
+      "prompt": "지난날의 잘못이나 허물을 고쳐 올바르고 착하게 됨.",
+      "answer": "개과천선",
+      "choices": [
+        "개과천선",
+        "근묵자흑",
+        "역지사지",
+        "적반하장"
+      ],
+      "definition": "지난날의 잘못이나 허물을 고쳐 올바르고 착하게 됨.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=389062&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
+    },
+    {
+      "id": "gen-def-들녘",
+      "kind": "definition",
+      "question": "다음 뜻풀이에 해당하는 낱말은?",
+      "prompt": "들이 있는 쪽이나 지역.",
+      "answer": "들녘",
+      "choices": [
+        "구름",
+        "들녘",
+        "베틀",
+        "재주"
+      ],
+      "definition": "들이 있는 쪽이나 지역.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=94565&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
+    },
+    {
+      "id": "gen-def-오두막",
+      "kind": "definition",
+      "question": "다음 뜻풀이에 해당하는 낱말은?",
+      "prompt": "사람이 겨우 들어가 살 정도로 작게 지은 막. 또는 작고 초라한 집.",
+      "answer": "오두막",
+      "choices": [
+        "방앗간",
+        "사랑채",
+        "오두막",
+        "철부지"
+      ],
+      "definition": "사람이 겨우 들어가 살 정도로 작게 지은 막. 또는 작고 초라한 집.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=238956&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
+    },
+    {
+      "id": "gen-def-근묵자흑",
+      "kind": "definition",
+      "question": "다음 뜻풀이에 해당하는 낱말은?",
+      "prompt": "먹을 가까이하는 사람은 검어진다는 뜻으로, 나쁜 사람과 가까이 지내면 나쁜 버릇에 물들기 쉬움을 비유적으로 이르는 말.",
+      "answer": "근묵자흑",
+      "choices": [
+        "근묵자흑",
+        "십시일반",
+        "일편단심",
+        "형설지공"
+      ],
+      "definition": "먹을 가까이하는 사람은 검어진다는 뜻으로, 나쁜 사람과 가까이 지내면 나쁜 버릇에 물들기 쉬움을 비유적으로 이르는 말.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=46107&searchKeywordTo=3",
       "rule": "",
       "note": "",
       "level": "normal"

@@ -5515,6 +5515,131 @@
       "choices": [],
       "accepted": [],
       "level": "normal"
+    },
+    {
+      "id": "cho-홀씨",
+      "answer": "홀씨",
+      "definition": "식물이 무성 생식을 하기 위하여 형성하는 생식 세포. 보통 단세포로 단독 발아를 하여 새 세대 또는 새 개체가 된다.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=375060&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-떡방아",
+      "answer": "떡방아",
+      "definition": "떡쌀을 방아로 빻는 일. 또는 그 방아.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=98165&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-진퇴양난",
+      "answer": "진퇴양난",
+      "definition": "이러지도 저러지도 못하는 어려운 처지.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=485260&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-이랑",
+      "answer": "이랑",
+      "definition": "갈아 놓은 밭의 한 두둑과 한 고랑을 아울러 이르는 말.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=260335&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-막걸리",
+      "answer": "막걸리",
+      "definition": "우리나라 고유한 술의 하나. 맑은술을 떠내지 아니하고 그대로 걸러 짠 술로 빛깔이 흐리고 맛이 텁텁하다.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=420583&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [
+        "막걸리",
+        "먹구름",
+        "문고리",
+        "밑거름"
+      ],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-천신만고",
+      "answer": "천신만고",
+      "definition": "천 가지 매운 것과 만 가지 쓴 것이라는 뜻으로, 온갖 어려운 고비를 다 겪으며 심하게 고생함을 이르는 말.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=490832&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-손뼉",
+      "answer": "손뼉",
+      "definition": "손바닥과 손가락을 합친 전체 바닥.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=448220&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-매미채",
+      "answer": "매미채",
+      "definition": "매미나 그 밖의 곤충을 잡는 데 쓰는 도구. 긴 막대 끝에 그물주머니를 매달아 쓰거나 자루가 달린 테에 거미줄을 걷어서 쓴다.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=424052&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-청천벽력",
+      "answer": "청천벽력",
+      "definition": "맑게 갠 하늘에서 치는 날벼락이라는 뜻으로, 뜻밖에 일어난 큰 변고나 사건을 비유적으로 이르는 말.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=489769&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-단짝",
+      "answer": "단짝",
+      "definition": "서로 뜻이 맞거나 매우 친하여 늘 함께 어울리는 사이. 또는 그러한 친구.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=413018&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-모내기",
+      "answer": "모내기",
+      "definition": "모를 못자리에서 논으로 옮겨 심는 일.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=117807&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-초지일관",
+      "answer": "초지일관",
+      "definition": "처음에 세운 뜻을 끝까지 밀고 나감.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=330420&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
     }
   ]
 }
