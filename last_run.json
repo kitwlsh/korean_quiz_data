@@ -1,13 +1,9 @@
 {
-  "status": "ok",
-  "ranAtUtc": "2026-12-20T22:50:27+00:00",
+  "status": "failed",
+  "ranAtUtc": "2026-12-22T01:54:15+00:00",
   "model": "gemini-3.5-flash",
-  "savedThisRun": 5,
-  "skipped": {
-    "question": 0,
-    "answer": 0,
-    "concept": 0
-  },
+  "savedThisRun": 0,
+  "skipped": {},
   "totals": {
     "korean.json": 219,
     "trend.json": 181,
@@ -16,11 +12,11 @@
     "quiz_updates.json": 0
   },
   "totalAll": 1013,
-  "quotaWaits": 0,
-  "error": null,
+  "quotaWaits": 2,
+  "error": "Expecting value: line 11 column 21 (char 374)",
   "passages": {
     "status": "ok",
-    "ranAtUtc": "2026-12-20T22:51:05+00:00",
+    "ranAtUtc": "2026-12-22T01:54:30+00:00",
     "model": "gemini-3.5-flash",
     "savedThisRun": 1,
     "skipped": {
@@ -29,7 +25,7 @@
       "malformed": 0
     },
     "file": "passages_2026.json",
-    "total": 93,
+    "total": 94,
     "longDay": false,
     "error": null
   }
