@@ -5640,6 +5640,126 @@
       "choices": [],
       "accepted": [],
       "level": "normal"
+    },
+    {
+      "id": "cho-맷돌",
+      "answer": "맷돌",
+      "definition": "곡식을 가는 데 쓰는 기구. 둥글넓적한 돌 두 짝을 포개고 윗돌 아가리에 갈 곡식을 넣으면서 손잡이를 돌려서 간다.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=424133&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-무명실",
+      "answer": "무명실",
+      "definition": "솜을 자아 만든 실.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=122705&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-촌철살인",
+      "answer": "촌철살인",
+      "definition": "한 치의 쇠붙이로도 사람을 죽일 수 있다는 뜻으로, 간단한 말로도 남을 감동하게 하거나 남의 약점을 찌를 수 있음을 이르는 말.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=327689&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-민속촌",
+      "answer": "민속촌",
+      "definition": "고유한 민속을 간직하고 있는 마을.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=429472&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-칠전팔기",
+      "answer": "칠전팔기",
+      "definition": "일곱 번 넘어지고 여덟 번 일어난다는 뜻으로, 여러 번 실패하여도 굴하지 아니하고 꾸준히 노력함을 이르는 말.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=494536&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-밤송이",
+      "answer": "밤송이",
+      "definition": "밤알을 싸고 있는 두꺼운 겉껍데기. 가시가 많이 돋쳐 있고 밤이 여물면 네 갈래로 벌어져 밤알이 떨어진다.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=431447&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-타산지석",
+      "answer": "타산지석",
+      "definition": "다른 산의 나쁜 돌이라도 자기 산의 옥돌을 가는 데에 쓸모가 있다는 뜻으로, 남의 하찮은 말이나 행동도 자신을 수양하는 데에 도움이 될 수 있음을 비유적으로 이르는 말. ≪시경≫ <소아(小雅)>에 나오는 말이다.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=497648&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-방앗간",
+      "answer": "방앗간",
+      "definition": "방아로 곡식을 찧거나 빻는 곳.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=136185&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-토사구팽",
+      "answer": "토사구팽",
+      "definition": "토끼가 죽으면 토끼를 잡던 사냥개도 필요 없게 되어 주인에게 삶아 먹히게 된다는 뜻으로, 필요할 때는 쓰고 필요 없을 때는 야박하게 버리는 경우를 이르는 말.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=349104&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-봉우리",
+      "answer": "봉우리",
+      "definition": "산에서 뾰족하게 높이 솟은 부분.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=149973&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-파죽지세",
+      "answer": "파죽지세",
+      "definition": "대를 쪼개는 기세라는 뜻으로, 적을 거침없이 물리치고 쳐들어가는 기세를 이르는 말. ≪진서(晉書)≫의 <두예전(杜預傳)>에서 나온 말이다.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=499112&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-새우젓",
+      "answer": "새우젓",
+      "definition": "새우로 담근 젓. 빛이 흰 작은 새우에 소금을 뿌려 담근다.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=439173&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
     }
   ]
 }
