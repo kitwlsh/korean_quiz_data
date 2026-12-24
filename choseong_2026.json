@@ -5760,6 +5760,126 @@
       "choices": [],
       "accepted": [],
       "level": "normal"
+    },
+    {
+      "id": "cho-소나무",
+      "answer": "소나무",
+      "definition": "소나뭇과의 모든 식물을 통틀어 이르는 말.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=444178&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-표리부동",
+      "answer": "표리부동",
+      "definition": "겉으로 드러나는 언행과 속으로 가지는 생각이 다름.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=359414&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-송아지",
+      "answer": "송아지",
+      "definition": "어린 소.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=195967&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-허심탄회",
+      "answer": "허심탄회",
+      "definition": "품은 생각을 터놓고 말할 만큼 아무 거리낌이 없고 솔직함.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=369154&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-수제비",
+      "answer": "수제비",
+      "definition": "밀가루를 반죽하여 맑은장국이나 미역국 따위에 적당한 크기로 떼어 넣어 익힌 음식.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=446857&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-형설지공",
+      "answer": "형설지공",
+      "definition": "반딧불·눈과 함께 하는 노력이라는 뜻으로, 고생을 하면서 부지런하고 꾸준하게 공부하는 자세를 이르는 말. 중국≪진서(晉書)≫의 <차윤전(車胤傳)>·<손강전(孫康傳)>에 나오는 말로, 진나라 차윤(車胤)이 반딧불을 모아 그 불빛으로 글을 읽고, 손강(孫康)이 가난하여 겨울밤에는 눈빛에 비추어 글을 읽었다는 고사에서 유래한다.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=505782&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-아낙네",
+      "answer": "아낙네",
+      "definition": "남의 집 부녀자를 통속적으로 이르는 말.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=216477&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-호가호위",
+      "answer": "호가호위",
+      "definition": "남의 권세를 빌려 위세를 부림. ≪전국책≫의 <초책(楚策)>에 나오는 말로 여우가 호랑이의 위세를 빌려 호기를 부린다는 데에서 유래한다.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=375451&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-올챙이",
+      "answer": "올챙이",
+      "definition": "개구리의 유생. 몸통은 둥글며, 꼬리가 있다. 꼬리로 물속을 헤엄쳐 다니는데 자라면서 꼬리가 없어지고 네 다리가 생겨 개구리가 된다.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=465462&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-혼비백산",
+      "answer": "혼비백산",
+      "definition": "혼백이 어지러이 흩어진다는 뜻으로, 몹시 놀라 넋을 잃음을 이르는 말.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=382115&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-외양간",
+      "answer": "외양간",
+      "definition": "마소를 기르는 곳.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=243857&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-횡설수설",
+      "answer": "횡설수설",
+      "definition": "조리가 없이 말을 이러쿵저러쿵 지껄임.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=506079&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
     }
   ]
 }
