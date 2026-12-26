@@ -6000,6 +6000,126 @@
       "choices": [],
       "accepted": [],
       "level": "normal"
+    },
+    {
+      "id": "cho-할아범",
+      "answer": "할아범",
+      "definition": "지체가 낮은 늙은 남자를 대접하여 이르는 말.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=366102&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-해거름",
+      "answer": "해거름",
+      "definition": "해가 서쪽으로 넘어가는 일. 또는 그런 때.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=502415&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-햇곡식",
+      "answer": "햇곡식",
+      "definition": "당해에 새로 난 곡식.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=366220&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-허깨비",
+      "answer": "허깨비",
+      "definition": "기(氣)가 허하여 착각이 일어나, 없는데 있는 것처럼, 또는 다른 것처럼 보이는 물체.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=368970&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-홍두깨",
+      "answer": "홍두깨",
+      "definition": "다듬잇감을 감아서 다듬이질할 때에 쓰는, 단단한 나무로 만든 도구.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=504767&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-눈꺼풀",
+      "answer": "눈꺼풀",
+      "definition": "눈알을 덮는, 위아래로 움직이는 살갗.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=69663&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-귓바퀴",
+      "answer": "귓바퀴",
+      "definition": "겉귀의 드러난 가장자리 부분. 연골(軟骨)로 되어 쭈그러져 있으며, 밖에서 들려오는 소리를 귓구멍으로 들어가기 쉽게 한다.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=401055&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-콧방울",
+      "answer": "콧방울",
+      "definition": "코끝 양쪽으로 둥글게 방울처럼 나온 부분.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=492982&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-메뚜기",
+      "answer": "메뚜기",
+      "definition": "메뚜깃과의 곤충을 통틀어 이르는 말. 겹눈과 세 개의 홑눈이 있고 뒷다리가 발달하여 잘 뛴다. 불완전 변태를 하며 알로 겨울을 난다.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=112580&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-물장구",
+      "answer": "물장구",
+      "definition": "헤엄칠 때 발등으로 물 위를 잇따라 치는 일.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=431045&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-나무꾼",
+      "answer": "나무꾼",
+      "definition": "땔나무를 하는 사람.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=57763&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
+    },
+    {
+      "id": "cho-빨래터",
+      "answer": "빨래터",
+      "definition": "시내나 샘터에서 빨래할 수 있게 마련한 일정한 장소.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=158772&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
     }
   ]
 }

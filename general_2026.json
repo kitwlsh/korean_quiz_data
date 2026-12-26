@@ -909,8 +909,8 @@
       "answer": "이야기",
       "choices": [
         "강아지",
+        "손거울",
         "손사래",
-        "우스개",
         "이야기"
       ],
       "definition": "어떤 사물이나 사실, 현상에 대하여 일정한 줄거리를 가지고 하는 말이나 글.",
@@ -1736,9 +1736,9 @@
       "prompt": "신이 나서 어깨를 위아래로 으쓱거리는 일. 또는 그렇게 추는 춤.",
       "answer": "어깨춤",
       "choices": [
+        "눈꺼풀",
+        "손바닥",
         "어깨춤",
-        "입버릇",
-        "조바심",
         "헛기침"
       ],
       "definition": "신이 나서 어깨를 위아래로 으쓱거리는 일. 또는 그렇게 추는 춤.",
@@ -1790,10 +1790,10 @@
       "prompt": "줄을 길게 달아 우물물을 퍼 올리는 데 쓰는 도구. 바가지나 판자 또는 양철 따위로 만든다.",
       "answer": "두레박",
       "choices": [
-        "다듬이",
         "다리미",
         "두레박",
-        "얼레빗"
+        "매미채",
+        "소나무"
       ],
       "definition": "줄을 길게 달아 우물물을 퍼 올리는 데 쓰는 도구. 바가지나 판자 또는 양철 따위로 만든다.",
       "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=412660&searchKeywordTo=3",
@@ -1845,7 +1845,7 @@
       "answer": "지팡이",
       "choices": [
         "마중물",
-        "잔가지",
+        "뻐꾸기",
         "지팡이",
         "징검돌"
       ],
@@ -3358,8 +3358,8 @@
       "choices": [
         "고드름",
         "다듬이",
-        "잔가지",
-        "할미꽃"
+        "새우젓",
+        "잔가지"
       ],
       "definition": "풀과 나무의 작은 가지. 또는 자질구레한 가지.",
       "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=475812&searchKeywordTo=3",
@@ -3465,7 +3465,7 @@
       "answer": "목소리",
       "choices": [
         "굼벵이",
-        "꽹과리",
+        "귓바퀴",
         "목소리",
         "발자취"
       ],
@@ -3573,8 +3573,8 @@
       "answer": "겨울잠",
       "choices": [
         "겨울잠",
-        "고무신",
-        "도깨비",
+        "도토리",
+        "메뚜기",
         "풍뎅이"
       ],
       "definition": "겨울이 되면 동물이 활동을 중단하고 땅속 따위에서 겨울을 보내는 일. 박쥐, 고슴도치, 다람쥐 따위의 포유류에서 볼 수 있으나 넓은 의미로는 곤충, 개구리, 뱀 따위의 변온 동물의 월동도 포함한다.",
@@ -4474,8 +4474,8 @@
       "choices": [
         "강아지",
         "동아줄",
-        "봉숭아",
-        "윷놀이"
+        "메뚜기",
+        "할미꽃"
       ],
       "definition": "개의 새끼.",
       "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=388677&searchKeywordTo=3",
@@ -4581,9 +4581,9 @@
       "answer": "그림자",
       "choices": [
         "그림자",
-        "눈망울",
-        "콩나물",
-        "풍뎅이"
+        "풍뎅이",
+        "허깨비",
+        "휘파람"
       ],
       "definition": "물체가 빛을 가려서 그 물체의 뒷면에 드리워지는 검은 그늘.",
       "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=401104&searchKeywordTo=3",
@@ -4905,8 +4905,8 @@
       "answer": "눈사람",
       "choices": [
         "눈사람",
-        "돌다리",
-        "함지박",
+        "사다리",
+        "아궁이",
         "헛걸음"
       ],
       "definition": "눈을 뭉쳐서 사람 모양으로 만든 것.",
@@ -4960,8 +4960,8 @@
       "choices": [
         "달팽이",
         "솔방울",
-        "우렁이",
-        "지렁이"
+        "쇠붙이",
+        "잠자리"
       ],
       "definition": "연체동물문 달팽잇과의 동물을 통틀어 이르는 말.",
       "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=414123&searchKeywordTo=3",
@@ -5175,7 +5175,7 @@
       "answer": "도토리",
       "choices": [
         "도토리",
-        "발자국",
+        "민들레",
         "우렁이",
         "진달래"
       ],
@@ -5336,9 +5336,9 @@
       "prompt": "돌로 만든 다리.",
       "answer": "돌다리",
       "choices": [
-        "돋보기",
         "돌다리",
-        "새끼줄",
+        "무명실",
+        "소쿠리",
         "종달새"
       ],
       "definition": "돌로 만든 다리.",
@@ -5822,10 +5822,10 @@
       "prompt": "울려 퍼져 가던 소리가 산이나 절벽 같은 데에 부딪쳐 되울리는 소리.",
       "answer": "메아리",
       "choices": [
-        "달무리",
-        "들기름",
+        "굼벵이",
         "메아리",
-        "할아범"
+        "콧노래",
+        "함지박"
       ],
       "definition": "울려 퍼져 가던 소리가 산이나 절벽 같은 데에 부딪쳐 되울리는 소리.",
       "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=425207&searchKeywordTo=3",
@@ -6038,10 +6038,10 @@
       "prompt": "물이 다른 물이나 물체에 부딪쳐서 생기는 거품.",
       "answer": "물거품",
       "choices": [
-        "그림자",
         "물거품",
-        "잔가지",
-        "콩나물"
+        "자치기",
+        "콩나물",
+        "허깨비"
       ],
       "definition": "물이 다른 물이나 물체에 부딪쳐서 생기는 거품.",
       "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=424634&searchKeywordTo=3",
@@ -6596,9 +6596,9 @@
       "prompt": "소총이나 권총에서 총알을 발사하게 하는 장치. 굽은 쇠 모양이며 집게손가락으로 잡아당겨서 총을 쏘게 되어 있다.",
       "answer": "방아쇠",
       "choices": [
-        "다리미",
+        "귓바퀴",
+        "바구니",
         "방아쇠",
-        "봉숭아",
         "이슬비"
       ],
       "definition": "소총이나 권총에서 총알을 발사하게 하는 장치. 굽은 쇠 모양이며 집게손가락으로 잡아당겨서 총을 쏘게 되어 있다.",
@@ -7138,7 +7138,7 @@
       "choices": [
         "사다리",
         "소쿠리",
-        "아궁이",
+        "손거울",
         "우렁이"
       ],
       "definition": "높은 곳이나 낮은 곳을 오르내릴 때 디딜 수 있도록 만든 기구.",
@@ -7208,10 +7208,10 @@
       "prompt": "쌈지에 있는 돈이라는 뜻으로, 적은 돈을 이르는 말.",
       "answer": "쌈짓돈",
       "choices": [
-        "돌멩이",
-        "마파람",
+        "소나무",
+        "쇠붙이",
         "쌈짓돈",
-        "아낙네"
+        "첫걸음"
       ],
       "definition": "쌈지에 있는 돈이라는 뜻으로, 적은 돈을 이르는 말.",
       "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=213989&searchKeywordTo=3",
@@ -7263,9 +7263,9 @@
       "answer": "아궁이",
       "choices": [
         "가마니",
-        "부채질",
-        "붕어빵",
-        "아궁이"
+        "빗자루",
+        "아궁이",
+        "징검돌"
       ],
       "definition": "방이나 솥 따위에 불을 때기 위하여 만든 구멍.",
       "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=213147&searchKeywordTo=3",
@@ -7750,7 +7750,7 @@
       "choices": [
         "다듬이",
         "담쟁이",
-        "바느질",
+        "올가미",
         "울타리"
       ],
       "definition": "풀이나 나무 따위를 얽거나 엮어서 담 대신에 경계를 지어 막는 물건.",
@@ -7910,10 +7910,10 @@
       "prompt": "잠을 자기 위해 사용하는 이부자리나 침대보 따위를 통틀어 이르는 말.",
       "answer": "잠자리",
       "choices": [
-        "사다리",
-        "소나무",
-        "잠자리",
-        "지렁이"
+        "메뚜기",
+        "살얼음",
+        "우렁이",
+        "잠자리"
       ],
       "definition": "잠을 자기 위해 사용하는 이부자리나 침대보 따위를 통틀어 이르는 말.",
       "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=476408&searchKeywordTo=3",
@@ -7935,6 +7935,114 @@
       ],
       "definition": "부부가 되어 한평생을 사이좋게 지내고 즐겁게 함께 늙음.",
       "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=140930&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
+    },
+    {
+      "id": "gen-def-사랑",
+      "kind": "definition",
+      "question": "다음 뜻풀이에 해당하는 낱말은?",
+      "prompt": "어떤 사람이나 존재를 몹시 아끼고 귀중히 여기는 마음. 또는 그런 일.",
+      "answer": "사랑",
+      "choices": [
+        "골목",
+        "눈치",
+        "베틀",
+        "사랑"
+      ],
+      "definition": "어떤 사람이나 존재를 몹시 아끼고 귀중히 여기는 마음. 또는 그런 일.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=435977&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
+    },
+    {
+      "id": "gen-def-장난감",
+      "kind": "definition",
+      "question": "다음 뜻풀이에 해당하는 낱말은?",
+      "prompt": "아이들이 가지고 노는 여러 가지 물건.",
+      "answer": "장난감",
+      "choices": [
+        "바가지",
+        "울타리",
+        "장난감",
+        "큰소리"
+      ],
+      "definition": "아이들이 가지고 노는 여러 가지 물건.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=276244&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
+    },
+    {
+      "id": "gen-def-부화뇌동",
+      "kind": "definition",
+      "question": "다음 뜻풀이에 해당하는 낱말은?",
+      "prompt": "줏대 없이 남의 의견에 따라 움직임.",
+      "answer": "부화뇌동",
+      "choices": [
+        "감언이설",
+        "부화뇌동",
+        "이심전심",
+        "타산지석"
+      ],
+      "definition": "줏대 없이 남의 의견에 따라 움직임.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=438554&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
+    },
+    {
+      "id": "gen-def-새싹",
+      "kind": "definition",
+      "question": "다음 뜻풀이에 해당하는 낱말은?",
+      "prompt": "새로 돋아나는 싹.",
+      "answer": "새싹",
+      "choices": [
+        "그늘",
+        "노루",
+        "부엌",
+        "새싹"
+      ],
+      "definition": "새로 돋아나는 싹.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=446032&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
+    },
+    {
+      "id": "gen-def-조각배",
+      "kind": "definition",
+      "question": "다음 뜻풀이에 해당하는 낱말은?",
+      "prompt": "작은 배.",
+      "answer": "조각배",
+      "choices": [
+        "돋보기",
+        "발자국",
+        "새우젓",
+        "조각배"
+      ],
+      "definition": "작은 배.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=482028&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
+    },
+    {
+      "id": "gen-def-분골쇄신",
+      "kind": "definition",
+      "question": "다음 뜻풀이에 해당하는 낱말은?",
+      "prompt": "뼈를 가루로 만들고 몸을 부순다는 뜻으로, 정성으로 노력함을 이르는 말. 또는 그렇게 하여 뼈가 가루가 되고 몸이 부서짐.",
+      "answer": "분골쇄신",
+      "choices": [
+        "금의환향",
+        "분골쇄신",
+        "설상가상",
+        "와신상담"
+      ],
+      "definition": "뼈를 가루로 만들고 몸을 부순다는 뜻으로, 정성으로 노력함을 이르는 말. 또는 그렇게 하여 뼈가 가루가 되고 몸이 부서짐.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=438357&searchKeywordTo=3",
       "rule": "",
       "note": "",
       "level": "normal"
