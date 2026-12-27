@@ -6120,6 +6120,16 @@
       "choices": [],
       "accepted": [],
       "level": "normal"
+    },
+    {
+      "id": "cho-흙탕물",
+      "answer": "흙탕물",
+      "definition": "흙이 풀리어 몹시 흐려진 물.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=504457&searchKeywordTo=3",
+      "pos": "명사",
+      "choices": [],
+      "accepted": [],
+      "level": "normal"
     }
   ]
 }

@@ -8046,6 +8046,114 @@
       "rule": "",
       "note": "",
       "level": "normal"
+    },
+    {
+      "id": "gen-def-썰매",
+      "kind": "definition",
+      "question": "다음 뜻풀이에 해당하는 낱말은?",
+      "prompt": "아이들이 얼음판이나 눈 위에서 미끄럼을 타고 노는 기구. 좌우에 가로로 철사를 박은 나무나 쇠붙이를 대고 그 위에 세로로 널빤지를 붙여 만든다.",
+      "answer": "썰매",
+      "choices": [
+        "들판",
+        "마루",
+        "물레",
+        "썰매"
+      ],
+      "definition": "아이들이 얼음판이나 눈 위에서 미끄럼을 타고 노는 기구. 좌우에 가로로 철사를 박은 나무나 쇠붙이를 대고 그 위에 세로로 널빤지를 붙여 만든다.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=454524&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
+    },
+    {
+      "id": "gen-def-종달새",
+      "kind": "definition",
+      "question": "다음 뜻풀이에 해당하는 낱말은?",
+      "prompt": "종다릿과의 새. 몸은 참새보다 조금 크며 붉은 갈색이고 검은색 가로무늬가 있다. 뒷머리의 깃은 길어서 뿔처럼 보인다. 봄에 공중으로 높이 날아오르면서 잘 울며 한국, 일본, 중국 등지에 분포한다.",
+      "answer": "종달새",
+      "choices": [
+        "두꺼비",
+        "종달새",
+        "팽나무",
+        "하소연"
+      ],
+      "definition": "종다릿과의 새. 몸은 참새보다 조금 크며 붉은 갈색이고 검은색 가로무늬가 있다. 뒷머리의 깃은 길어서 뿔처럼 보인다. 봄에 공중으로 높이 날아오르면서 잘 울며 한국, 일본, 중국 등지에 분포한다.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=302892&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
+    },
+    {
+      "id": "gen-def-사면초가",
+      "kind": "definition",
+      "question": "다음 뜻풀이에 해당하는 낱말은?",
+      "prompt": "아무에게도 도움을 받지 못하는, 외롭고 곤란한 지경에 빠진 형편을 이르는 말. 초나라 항우가 사면을 둘러싼 한나라 군사 쪽에서 들려오는 초나라의 노랫소리를 듣고 초나라 군사가 이미 항복한 줄 알고 놀랐다는 데서 유래한다. ≪사기≫의 <항우본기(項羽本紀)>에 나오는 말이다.",
+      "answer": "사면초가",
+      "choices": [
+        "각주구검",
+        "동병상련",
+        "사면초가",
+        "와신상담"
+      ],
+      "definition": "아무에게도 도움을 받지 못하는, 외롭고 곤란한 지경에 빠진 형편을 이르는 말. 초나라 항우가 사면을 둘러싼 한나라 군사 쪽에서 들려오는 초나라의 노랫소리를 듣고 초나라 군사가 이미 항복한 줄 알고 놀랐다는 데서 유래한다. ≪사기≫의 <항우본기(項羽本紀)>에 나오는 말이다.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=440307&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
+    },
+    {
+      "id": "gen-def-양지",
+      "kind": "definition",
+      "question": "다음 뜻풀이에 해당하는 낱말은?",
+      "prompt": "볕이 바로 드는 곳.",
+      "answer": "양지",
+      "choices": [
+        "내일",
+        "시간",
+        "양지",
+        "책상"
+      ],
+      "definition": "볕이 바로 드는 곳.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=459037&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
+    },
+    {
+      "id": "gen-def-주머니",
+      "kind": "definition",
+      "question": "다음 뜻풀이에 해당하는 낱말은?",
+      "prompt": "자질구레한 물품 따위를 넣어 허리에 차거나 들고 다니도록 만든 물건. 천이나 가죽 따위로 만든다.",
+      "answer": "주머니",
+      "choices": [
+        "붕어빵",
+        "으름장",
+        "젓가락",
+        "주머니"
+      ],
+      "definition": "자질구레한 물품 따위를 넣어 허리에 차거나 들고 다니도록 만든 물건. 천이나 가죽 따위로 만든다.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=309225&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
+    },
+    {
+      "id": "gen-def-살신성인",
+      "kind": "definition",
+      "question": "다음 뜻풀이에 해당하는 낱말은?",
+      "prompt": "자기의 몸을 희생하여 인(仁)을 이룸. ≪논어≫의 <위령공편(衛靈公篇)>에 나오는 말이다.",
+      "answer": "살신성인",
+      "choices": [
+        "과유불급",
+        "살신성인",
+        "온고지신",
+        "풍전등화"
+      ],
+      "definition": "자기의 몸을 희생하여 인(仁)을 이룸. ≪논어≫의 <위령공편(衛靈公篇)>에 나오는 말이다.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=442391&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
     }
   ]
 }
