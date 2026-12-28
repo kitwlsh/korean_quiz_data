@@ -1053,9 +1053,9 @@
       "answer": "노래",
       "choices": [
         "가방",
-        "기와",
         "노래",
-        "횃불"
+        "썰매",
+        "홀씨"
       ],
       "definition": "가사에 곡조를 붙여 목소리로 부를 수 있게 만든 음악. 또는 그 음악을 목소리로 부름.",
       "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=67005&searchKeywordTo=3",
@@ -3017,7 +3017,7 @@
         "기둥",
         "다락",
         "슬기",
-        "주걱"
+        "팽이"
       ],
       "definition": "건축물에서, 주춧돌 위에 세워 보·도리 따위를 받치는 나무. 또는 돌·쇠·벽돌·콘크리트 따위로 모나거나 둥글게 만들어 곧추 높이 세운 것.",
       "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=406561&searchKeywordTo=3",
@@ -3050,10 +3050,10 @@
       "prompt": "집채 안에 바닥과 사이를 띄우고 깐 널빤지. 또는 그 널빤지를 깔아 놓은 곳.",
       "answer": "마루",
       "choices": [
-        "거울",
+        "나루",
         "마루",
-        "벼락",
-        "자갈"
+        "소라",
+        "저녁"
       ],
       "definition": "집채 안에 바닥과 사이를 띄우고 깐 널빤지. 또는 그 널빤지를 깔아 놓은 곳.",
       "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=107633&searchKeywordTo=3",
@@ -6634,8 +6634,8 @@
       "choices": [
         "그늘",
         "소매",
-        "조개",
-        "처마"
+        "썰매",
+        "종이"
       ],
       "definition": "윗옷의 좌우에 있는 두 팔을 꿰는 부분.",
       "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=441423&searchKeywordTo=3",
@@ -8151,6 +8151,114 @@
       ],
       "definition": "자기의 몸을 희생하여 인(仁)을 이룸. ≪논어≫의 <위령공편(衛靈公篇)>에 나오는 말이다.",
       "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=442391&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
+    },
+    {
+      "id": "gen-def-연못",
+      "kind": "definition",
+      "question": "다음 뜻풀이에 해당하는 낱말은?",
+      "prompt": "연꽃을 심은 못.",
+      "answer": "연못",
+      "choices": [
+        "담장",
+        "밤중",
+        "연못",
+        "팥죽"
+      ],
+      "definition": "연꽃을 심은 못.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=232691&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
+    },
+    {
+      "id": "gen-def-책갈피",
+      "kind": "definition",
+      "question": "다음 뜻풀이에 해당하는 낱말은?",
+      "prompt": "책장과 책장의 사이.",
+      "answer": "책갈피",
+      "choices": [
+        "대들보",
+        "산울림",
+        "책갈피",
+        "호랑이"
+      ],
+      "definition": "책장과 책장의 사이.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=320037&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
+    },
+    {
+      "id": "gen-def-상전벽해",
+      "kind": "definition",
+      "question": "다음 뜻풀이에 해당하는 낱말은?",
+      "prompt": "뽕나무밭이 변하여 푸른 바다가 된다는 뜻으로, 세상일의 변천이 심함을 비유적으로 이르는 말.",
+      "answer": "상전벽해",
+      "choices": [
+        "산전수전",
+        "상전벽해",
+        "십시일반",
+        "청출어람"
+      ],
+      "definition": "뽕나무밭이 변하여 푸른 바다가 된다는 뜻으로, 세상일의 변천이 심함을 비유적으로 이르는 말.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=179920&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
+    },
+    {
+      "id": "gen-def-옹기",
+      "kind": "definition",
+      "question": "다음 뜻풀이에 해당하는 낱말은?",
+      "prompt": "질그릇과 오지그릇을 통틀어 이르는 말.",
+      "answer": "옹기",
+      "choices": [
+        "낙엽",
+        "병풍",
+        "옹기",
+        "용기"
+      ],
+      "definition": "질그릇과 오지그릇을 통틀어 이르는 말.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=244935&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
+    },
+    {
+      "id": "gen-def-초가집",
+      "kind": "definition",
+      "question": "다음 뜻풀이에 해당하는 낱말은?",
+      "prompt": "짚이나 갈대 따위로 지붕을 인 집.",
+      "answer": "초가집",
+      "choices": [
+        "구들장",
+        "사랑채",
+        "초가집",
+        "툇마루"
+      ],
+      "definition": "짚이나 갈대 따위로 지붕을 인 집.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=328974&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
+    },
+    {
+      "id": "gen-def-선견지명",
+      "kind": "definition",
+      "question": "다음 뜻풀이에 해당하는 낱말은?",
+      "prompt": "어떤 일이 일어나기 전에 미리 앞을 내다보고 아는 지혜.",
+      "answer": "선견지명",
+      "choices": [
+        "금상첨화",
+        "선견지명",
+        "설상가상",
+        "이구동성"
+      ],
+      "definition": "어떤 일이 일어나기 전에 미리 앞을 내다보고 아는 지혜.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=186356&searchKeywordTo=3",
       "rule": "",
       "note": "",
       "level": "normal"
