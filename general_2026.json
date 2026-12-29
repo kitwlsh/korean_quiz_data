@@ -8262,6 +8262,114 @@
       "rule": "",
       "note": "",
       "level": "normal"
+    },
+    {
+      "id": "gen-def-우박",
+      "kind": "definition",
+      "question": "다음 뜻풀이에 해당하는 낱말은?",
+      "prompt": "큰 물방울들이 공중에서 갑자기 찬 기운을 만나 얼어 떨어지는 얼음덩어리. 크기는 지름 5mm쯤 되며, 주로 적란운에서 내린다.",
+      "answer": "우박",
+      "choices": [
+        "방석",
+        "우박",
+        "의자",
+        "화로"
+      ],
+      "definition": "큰 물방울들이 공중에서 갑자기 찬 기운을 만나 얼어 떨어지는 얼음덩어리. 크기는 지름 5mm쯤 되며, 주로 적란운에서 내린다.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=462483&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
+    },
+    {
+      "id": "gen-def-판소리",
+      "kind": "definition",
+      "question": "다음 뜻풀이에 해당하는 낱말은?",
+      "prompt": "광대 한 사람이 고수(鼓手)의 북장단에 맞추어 서사적(敍事的)인 이야기를 소리와 아니리로 엮어 발림을 곁들이며 구연(口演)하는 우리 고유의 민속악. 조선 숙종 말기에서 영조 초기에 걸쳐 충청도, 전라도를 중심으로 발달하여 왔으며, 지역에 따라 동편제, 서편제, 중고제로 나뉜다. 2003년에 유네스코 세계 무형유산으로 지정되었다. 우리나라 국가 무형유산이다.",
+      "answer": "판소리",
+      "choices": [
+        "봉숭아",
+        "뻐꾸기",
+        "얼레빗",
+        "판소리"
+      ],
+      "definition": "광대 한 사람이 고수(鼓手)의 북장단에 맞추어 서사적(敍事的)인 이야기를 소리와 아니리로 엮어 발림을 곁들이며 구연(口演)하는 우리 고유의 민속악. 조선 숙종 말기에서 영조 초기에 걸쳐 충청도, 전라도를 중심으로 발달하여 왔으며, 지역에 따라 동편제, 서편제, 중고제로 나뉜다. 2003년에 유네스코 세계 무형유산으로 지정되었다. 우리나라 국가 무형유산이다.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=498825&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
+    },
+    {
+      "id": "gen-def-안하무인",
+      "kind": "definition",
+      "question": "다음 뜻풀이에 해당하는 낱말은?",
+      "prompt": "눈 아래에 사람이 없다는 뜻으로, 방자하고 교만하여 다른 사람을 업신여김을 이르는 말.",
+      "answer": "안하무인",
+      "choices": [
+        "백골난망",
+        "안하무인",
+        "와신상담",
+        "타산지석"
+      ],
+      "definition": "눈 아래에 사람이 없다는 뜻으로, 방자하고 교만하여 다른 사람을 업신여김을 이르는 말.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=456638&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
+    },
+    {
+      "id": "gen-def-이엉",
+      "kind": "definition",
+      "question": "다음 뜻풀이에 해당하는 낱말은?",
+      "prompt": "초가집의 지붕이나 담을 이기 위하여 짚이나 새 따위로 엮은 물건.",
+      "answer": "이엉",
+      "choices": [
+        "기와",
+        "신발",
+        "이엉",
+        "주걱"
+      ],
+      "definition": "초가집의 지붕이나 담을 이기 위하여 짚이나 새 따위로 엮은 물건.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=470232&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
+    },
+    {
+      "id": "gen-def-하룻밤",
+      "kind": "definition",
+      "question": "다음 뜻풀이에 해당하는 낱말은?",
+      "prompt": "해가 지고 나서 다음 날 해가 뜰 때까지의 동안.",
+      "answer": "하룻밤",
+      "choices": [
+        "어깨춤",
+        "우렁이",
+        "하룻밤",
+        "해거름"
+      ],
+      "definition": "해가 지고 나서 다음 날 해가 뜰 때까지의 동안.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=503399&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
+    },
+    {
+      "id": "gen-def-애지중지",
+      "kind": "definition",
+      "question": "다음 뜻풀이에 해당하는 낱말은?",
+      "prompt": "매우 사랑하고 소중히 여기는 모양.",
+      "answer": "애지중지",
+      "choices": [
+        "대기만성",
+        "숨바꼭질",
+        "애지중지",
+        "우두머리"
+      ],
+      "definition": "매우 사랑하고 소중히 여기는 모양.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=456564&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
     }
   ]
 }
