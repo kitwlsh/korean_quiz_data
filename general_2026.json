@@ -8370,6 +8370,114 @@
       "rule": "",
       "note": "",
       "level": "normal"
+    },
+    {
+      "id": "gen-def-자갈",
+      "kind": "definition",
+      "question": "다음 뜻풀이에 해당하는 낱말은?",
+      "prompt": "강이나 바다의 바닥에서 오랫동안 갈리고 물에 씻겨 반질반질하게 된 잔돌.",
+      "answer": "자갈",
+      "choices": [
+        "나루",
+        "버릇",
+        "자갈",
+        "햇살"
+      ],
+      "definition": "강이나 바다의 바닥에서 오랫동안 갈리고 물에 씻겨 반질반질하게 된 잔돌.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=470899&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
+    },
+    {
+      "id": "gen-def-할미꽃",
+      "kind": "definition",
+      "question": "다음 뜻풀이에 해당하는 낱말은?",
+      "prompt": "미나리아재빗과의 여러해살이풀. 높이는 30～40cm이며, 몸 전체에 긴 털이 촘촘히 나 있다. 잎은 뿌리에서 뭉쳐나고 5개의 작은 잎으로 된 우상 복엽이다. 4~5월에 자주색 꽃이 줄기 끝에서 밑을 향하여 피고, 열매는 긴 달걀 모양의 수과(瘦果)로 5~6월에 익는다. 독성이 있으며 뿌리는 약용한다. 산이나 들의 양지에 저절로 나는데 한국, 만주, 우수리강, 아무르 등지에 분포한다.",
+      "answer": "할미꽃",
+      "choices": [
+        "도라지",
+        "맞장구",
+        "팽나무",
+        "할미꽃"
+      ],
+      "definition": "미나리아재빗과의 여러해살이풀. 높이는 30～40cm이며, 몸 전체에 긴 털이 촘촘히 나 있다. 잎은 뿌리에서 뭉쳐나고 5개의 작은 잎으로 된 우상 복엽이다. 4~5월에 자주색 꽃이 줄기 끝에서 밑을 향하여 피고, 열매는 긴 달걀 모양의 수과(瘦果)로 5~6월에 익는다. 독성이 있으며 뿌리는 약용한다. 산이나 들의 양지에 저절로 나는데 한국, 만주, 우수리강, 아무르 등지에 분포한다.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=502875&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
+    },
+    {
+      "id": "gen-def-약육강식",
+      "kind": "definition",
+      "question": "다음 뜻풀이에 해당하는 낱말은?",
+      "prompt": "약한 자가 강한 자에게 먹힌다는 뜻으로, 강한 자가 약한 자를 희생시켜서 번영하거나, 약한 자가 강한 자에게 끝내는 멸망됨을 이르는 말.",
+      "answer": "약육강식",
+      "choices": [
+        "십시일반",
+        "약육강식",
+        "오리무중",
+        "풍전등화"
+      ],
+      "definition": "약한 자가 강한 자에게 먹힌다는 뜻으로, 강한 자가 약한 자를 희생시켜서 번영하거나, 약한 자가 강한 자에게 끝내는 멸망됨을 이르는 말.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=456958&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
+    },
+    {
+      "id": "gen-def-장독",
+      "kind": "definition",
+      "question": "다음 뜻풀이에 해당하는 낱말은?",
+      "prompt": "간장, 된장, 고추장 따위를 담아 두거나 담그는 독.",
+      "answer": "장독",
+      "choices": [
+        "담장",
+        "밤중",
+        "봇짐",
+        "장독"
+      ],
+      "definition": "간장, 된장, 고추장 따위를 담아 두거나 담그는 독.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=479485&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
+    },
+    {
+      "id": "gen-def-호랑이",
+      "kind": "definition",
+      "question": "다음 뜻풀이에 해당하는 낱말은?",
+      "prompt": "고양잇과의 포유류. 몸의 길이는 2미터 정도이며, 등은 누런 갈색이고 검은 가로무늬가 있으며 배는 흰색이다. 꼬리는 길고 검은 줄무늬가 있다. 삼림이나 대숲에 혼자 또는 암수 한 쌍이 같이 사는데 시베리아 남부에서 인도, 자바 등지에 분포한다.",
+      "answer": "호랑이",
+      "choices": [
+        "들국화",
+        "문고리",
+        "장독간",
+        "호랑이"
+      ],
+      "definition": "고양잇과의 포유류. 몸의 길이는 2미터 정도이며, 등은 누런 갈색이고 검은 가로무늬가 있으며 배는 흰색이다. 꼬리는 길고 검은 줄무늬가 있다. 삼림이나 대숲에 혼자 또는 암수 한 쌍이 같이 사는데 시베리아 남부에서 인도, 자바 등지에 분포한다.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=504865&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
+    },
+    {
+      "id": "gen-def-어불성설",
+      "kind": "definition",
+      "question": "다음 뜻풀이에 해당하는 낱말은?",
+      "prompt": "말이 조금도 사리에 맞지 아니함.",
+      "answer": "어불성설",
+      "choices": [
+        "각주구검",
+        "새옹지마",
+        "어불성설",
+        "횡설수설"
+      ],
+      "definition": "말이 조금도 사리에 맞지 아니함.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=461110&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
     }
   ]
 }
