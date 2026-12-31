@@ -8478,6 +8478,114 @@
       "rule": "",
       "note": "",
       "level": "normal"
+    },
+    {
+      "id": "gen-def-절구",
+      "kind": "definition",
+      "question": "다음 뜻풀이에 해당하는 낱말은?",
+      "prompt": "곡식을 빻거나 찧으며 떡을 치기도 하는 기구. 통나무나 돌, 쇠 따위를 속이 우묵하게 만들어 곡식 따위를 넣고 절굿공이로 빻거나 찧는다.",
+      "answer": "절구",
+      "choices": [
+        "맷돌",
+        "멍석",
+        "오늘",
+        "절구"
+      ],
+      "definition": "곡식을 빻거나 찧으며 떡을 치기도 하는 기구. 통나무나 돌, 쇠 따위를 속이 우묵하게 만들어 곡식 따위를 넣고 절굿공이로 빻거나 찧는다.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=290544&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
+    },
+    {
+      "id": "gen-def-회오리",
+      "kind": "definition",
+      "question": "다음 뜻풀이에 해당하는 낱말은?",
+      "prompt": "바람이 한곳에서 뱅뱅 돌아 물이나 검불 따위가 몰려 깔때기 모양으로 하늘 높이 오르는 현상.",
+      "answer": "회오리",
+      "choices": [
+        "민들레",
+        "올가미",
+        "할미꽃",
+        "회오리"
+      ],
+      "definition": "바람이 한곳에서 뱅뱅 돌아 물이나 검불 따위가 몰려 깔때기 모양으로 하늘 높이 오르는 현상.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=508362&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
+    },
+    {
+      "id": "gen-def-언중유골",
+      "kind": "definition",
+      "question": "다음 뜻풀이에 해당하는 낱말은?",
+      "prompt": "말 속에 뼈가 있다는 뜻으로, 예사로운 말 속에 단단한 속뜻이 들어 있음을 이르는 말.",
+      "answer": "언중유골",
+      "choices": [
+        "언중유골",
+        "오리무중",
+        "조삼모사",
+        "촌철살인"
+      ],
+      "definition": "말 속에 뼈가 있다는 뜻으로, 예사로운 말 속에 단단한 속뜻이 들어 있음을 이르는 말.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=460706&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
+    },
+    {
+      "id": "gen-def-짚신",
+      "kind": "definition",
+      "question": "다음 뜻풀이에 해당하는 낱말은?",
+      "prompt": "볏짚으로 삼아 만든 신. 가는 새끼를 꼬아 날을 삼고 총과 돌기총으로 울을 삼아 만든다.",
+      "answer": "짚신",
+      "choices": [
+        "가방",
+        "들녘",
+        "멍석",
+        "짚신"
+      ],
+      "definition": "볏짚으로 삼아 만든 신. 가는 새끼를 꼬아 날을 삼고 총과 돌기총으로 울을 삼아 만든다.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=486749&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
+    },
+    {
+      "id": "gen-def-휘파람",
+      "kind": "definition",
+      "question": "다음 뜻풀이에 해당하는 낱말은?",
+      "prompt": "입술을 좁게 오므리고 혀끝으로 입김을 불어서 맑게 내는 소리. 또는 그런 일.",
+      "answer": "휘파람",
+      "choices": [
+        "꽹과리",
+        "잠자리",
+        "풀피리",
+        "휘파람"
+      ],
+      "definition": "입술을 좁게 오므리고 혀끝으로 입김을 불어서 맑게 내는 소리. 또는 그런 일.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=386716&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
+    },
+    {
+      "id": "gen-def-오매불망",
+      "kind": "definition",
+      "question": "다음 뜻풀이에 해당하는 낱말은?",
+      "prompt": "자나 깨나 잊지 못함.",
+      "answer": "오매불망",
+      "choices": [
+        "약육강식",
+        "오매불망",
+        "우왕좌왕",
+        "작심삼일"
+      ],
+      "definition": "자나 깨나 잊지 못함.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=463377&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
     }
   ]
 }
