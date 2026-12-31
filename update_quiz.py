@@ -297,27 +297,51 @@ prompt = f"""
 ]
 """
 
-# 3. AI에게 물어보기 (모델 폴백 경유)
+# 3. AI에게 물어보기 (모델 폴백 + JSON 파싱 실패 재시도)
+PARSE_RETRIES = 2
+
+
+def parse_quiz_json(raw_text):
+    """AI 응답에서 코드블록·군더더기를 제거하고 JSON 배열을 파싱한다."""
+    text = str(raw_text or "").strip()
+    text = re.sub(r"^```(?:json)?|```$", "", text, flags=re.MULTILINE).strip()
+    start_idx = text.find('[')
+    end_idx = text.rfind(']') + 1
+    if start_idx == -1 or end_idx == 0:
+        raise ValueError(f"AI 응답에서 JSON 배열을 찾을 수 없습니다. 응답 내용: {text[:300]}")
+    parsed = json.loads(text[start_idx:end_idx])
+    if not isinstance(parsed, list):
+        raise ValueError("AI 응답 최상위가 JSON 배열이 아닙니다.")
+    return parsed
+
+
 print("AI에게 문제를 요청 중입니다...")
 response, MODEL_USED = generate_with_fallback(prompt)
 
-try:
-    # JSON 부분만 추출하기 위한 더 강력한 로직
-    raw_text = response.text.strip()
-    start_idx = raw_text.find('[')
-    end_idx = raw_text.rfind(']') + 1
+new_questions = None
+last_parse_err = None
+for parse_attempt in range(PARSE_RETRIES + 1):
+    try:
+        if parse_attempt > 0:
+            print(f"  🔁 JSON 파싱 실패로 AI에 다시 요청합니다 (재시도 {parse_attempt}/{PARSE_RETRIES})...")
+            time.sleep(2)
+            retry_prompt = (
+                prompt
+                + "\n\n[재시도 주의] 직전 응답의 JSON 형식이 깨져 파싱에 실패했습니다. "
+                  "설명·코드블록 없이 문법적으로 완벽한 JSON 배열만 출력해 주세요."
+            )
+            response, MODEL_USED = generate_with_fallback(retry_prompt)
+        new_questions = parse_quiz_json(getattr(response, "text", ""))
+        print(f"AI가 {len(new_questions)}개의 문제를 생성했습니다.")
+        break
+    except SystemExit:
+        raise
+    except Exception as e:
+        last_parse_err = e
+        print(f"  ⚠️ 응답 JSON 파싱 실패(시도 {parse_attempt + 1}/{PARSE_RETRIES + 1}): {e}")
 
-    if start_idx == -1 or end_idx == 0:
-        fail(f"AI 응답에서 JSON 배열을 찾을 수 없습니다. 응답 내용: {raw_text[:300]}", model_used=MODEL_USED)
-
-    json_text = raw_text[start_idx:end_idx]
-    new_questions = json.loads(json_text)
-    print(f"AI가 {len(new_questions)}개의 문제를 생성했습니다.")
-
-except SystemExit:
-    raise
-except Exception as e:
-    fail(str(e), model_used=MODEL_USED)
+if new_questions is None:
+    fail(str(last_parse_err), model_used=MODEL_USED)
 
 # ---------------------------------------------------------------------------
 # 4. 생성된 문제를 카테고리별로 분류하여 저장 (정답/질문 중복 가드)

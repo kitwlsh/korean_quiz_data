@@ -310,6 +310,10 @@ def next_id(today, existing):
     return candidate
 
 
+# 길이·형식 불합격 시 같은 실행 안에서 재시도하는 횟수 (2026-12-31: 길이 초과로 0편 저장되는 날 방지)
+LENGTH_RETRIES = 2
+
+
 def main():
     today = datetime.now(KST)  # 🔴 KST다(맨 위 KST 주석 참고)
     file_name = year_file()
@@ -323,54 +327,93 @@ def main():
     seen_titles = {norm(p.get("title")) for p in existing}
     seen_texts = {norm(p.get("text")) for p in existing}
 
-    response, model_used = generate_with_fallback(build_prompt(today, existing))
-
-    try:
-        items = parse_items(getattr(response, "text", ""))
-    except Exception as e:
-        fail("응답 파싱 실패: {}".format(e), model_used=model_used, total=len(existing))
-        return
+    base_prompt = build_prompt(today, existing)
+    lo, hi = char_range(today)
 
     saved = 0
     skipped = {"length": 0, "duplicate": 0, "malformed": 0}
+    model_used = None
+    last_parse_err = None
+    retry_hint = ""
 
-    for item in items[:PASSAGES_PER_RUN]:
-        if not isinstance(item, dict):
-            skipped["malformed"] += 1
-            continue
-        title = str(item.get("title", "")).strip().replace("\n", " ")[:20]
-        text = re.sub(r"\s+", " ", str(item.get("text", ""))).strip()
-        theme = str(item.get("theme", "")).strip() or theme_of_day(today)
+    for attempt in range(LENGTH_RETRIES + 1):
+        prompt = base_prompt + retry_hint
+        if attempt > 0:
+            print("  🔁 지문 규격 미달로 다시 요청합니다 (재시도 {}/{})...".format(attempt, LENGTH_RETRIES))
+            time.sleep(2)
 
-        if not title or not text:
-            skipped["malformed"] += 1
-            print("  ↪ 제목·본문이 비어 건너뜀")
-            continue
-        # 길이 가드: 짧으면 훈련이 안 되고, 길면 한 세션에 안 끝난다.
-        # 🔴 «장문의 날»에는 규격 자체가 다르다(char_range) — 같은 잣대로 재면 전부 버려진다.
-        lo, hi = char_range(today)
-        if not (lo <= len(text) <= hi):
-            skipped["length"] += 1
-            print("  ↪ 길이 {}자로 규격({}~{}) 밖 — 건너뜀".format(len(text), lo, hi))
-            continue
-        if norm(title) in seen_titles or norm(text) in seen_texts:
-            skipped["duplicate"] += 1
-            print("  ↪ 이미 있는 지문 건너뜀: {}".format(title))
+        response, model_used = generate_with_fallback(prompt)
+
+        try:
+            items = parse_items(getattr(response, "text", ""))
+            last_parse_err = None
+        except Exception as e:
+            last_parse_err = e
+            print("  ⚠️ 지문 응답 파싱 실패(시도 {}/{}): {}".format(attempt + 1, LENGTH_RETRIES + 1, e))
+            retry_hint = (
+                "\n\n[재시도 안내] 직전 응답의 JSON 형식이 올바르지 않았습니다. "
+                "설명이나 코드블록 없이 유효한 JSON 배열만 출력해 주세요."
+            )
             continue
 
-        entry = {
-            "id": next_id(today, existing),
-            "title": title,
-            "theme": theme,
-            "text": text,
-            "chars": len(text),
-            "createdAt": today.strftime("%Y-%m-%d"),
-        }
-        existing.append(entry)
-        seen_titles.add(norm(title))
-        seen_texts.add(norm(text))
-        saved += 1
-        print("  ✅ 저장: [{}] {} ({}자)".format(theme, title, len(text)))
+        last_len = None
+        for item in items[:PASSAGES_PER_RUN]:
+            if not isinstance(item, dict):
+                skipped["malformed"] += 1
+                continue
+            title = str(item.get("title", "")).strip().replace("\n", " ")[:20]
+            text = re.sub(r"\s+", " ", str(item.get("text", ""))).strip()
+            theme = str(item.get("theme", "")).strip() or theme_of_day(today)
+
+            if not title or not text:
+                skipped["malformed"] += 1
+                print("  ↪ 제목·본문이 비어 건너뜀")
+                continue
+            # 길이 가드: 짧으면 훈련이 안 되고, 길면 한 세션에 안 끝난다.
+            # 🔴 «장문의 날»에는 규격 자체가 다르다(char_range) — 같은 잣대로 재면 전부 버려진다.
+            if not (lo <= len(text) <= hi):
+                skipped["length"] += 1
+                last_len = len(text)
+                print("  ↪ 길이 {}자로 규격({}~{}) 밖 — 건너뜀".format(len(text), lo, hi))
+                continue
+            if norm(title) in seen_titles or norm(text) in seen_texts:
+                skipped["duplicate"] += 1
+                print("  ↪ 이미 있는 지문 건너뜀: {}".format(title))
+                continue
+
+            entry = {
+                "id": next_id(today, existing),
+                "title": title,
+                "theme": theme,
+                "text": text,
+                "chars": len(text),
+                "createdAt": today.strftime("%Y-%m-%d"),
+            }
+            existing.append(entry)
+            seen_titles.add(norm(title))
+            seen_texts.add(norm(text))
+            saved += 1
+            print("  ✅ 저장: [{}] {} ({}자)".format(theme, title, len(text)))
+
+        if saved >= PASSAGES_PER_RUN:
+            break
+
+        if last_len is not None:
+            direction = "더 짧게" if last_len > hi else "더 길게"
+            target_mid = (lo + hi) // 2
+            retry_hint = (
+                "\n\n[재시도 안내] 직전 지문이 공백 포함 {}자여서 규격({}~{}자)을 벗어났습니다. "
+                "반드시 {} 써서 약 {}자({}~{}자 사이)로 정확히 맞춰 주세요."
+            ).format(last_len, lo, hi, direction, target_mid, lo, hi)
+        else:
+            retry_hint = (
+                "\n\n[재시도 안내] 이전 지문과 겹치지 않는 새로운 소재로, "
+                "공백 포함 {}~{}자 규격을 지켜 다시 작성해 주세요."
+            ).format(lo, hi)
+
+    if saved == 0 and last_parse_err is not None:
+        fail("응답 파싱 실패: {}".format(last_parse_err), model_used=model_used, total=len(existing))
+        return
 
     # 저장할 것이 없어도 파일은 그대로 두고 생존 신호만 남긴다.
     # 「새 지문이 없다」와 「로봇이 죽었다」는 완전히 다른 상황인데, 신호가 없으면 구별할 수 없다.
