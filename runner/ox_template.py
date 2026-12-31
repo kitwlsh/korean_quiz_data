@@ -169,14 +169,19 @@ def ask_grades(items):
     return ask(items, REGRADE_PROMPT)
 
 
+def _item_payload(it):
+    row = {'id': it['id'], 'question': it['question'], 'options': it['options'], 'answer': it['answer']}
+    if it.get('prompt'):
+        row['prompt'] = it['prompt']
+    return row
+
+
 def ask(items, template=None):
     """문항 묶음을 보내고 {id: 응답} 을 받는다. 실패하면 {} — 로봇이 죽지는 않는다(내일 다시).
 
-    items: [{'id', 'question', 'options', 'answer'}]
+    items: [{'id', 'question', 'options', 'answer', (optional) 'prompt'}]
     """
-    lines = '\n'.join(json.dumps(
-        {'id': it['id'], 'question': it['question'], 'options': it['options'], 'answer': it['answer']},
-        ensure_ascii=False) for it in items)
+    lines = '\n'.join(json.dumps(_item_payload(it), ensure_ascii=False) for it in items)
     # 🔴 format()을 쓰지 않는다 — 틀 표기 {X}가 자리표시자로 잡혀 KeyError가 난다
     return _generate((template or PROMPT).replace('{items}', lines))
 

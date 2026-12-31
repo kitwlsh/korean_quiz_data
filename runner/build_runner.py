@@ -83,11 +83,9 @@ SUB = {
 }
 GENERAL_SUB = {'definition': '뜻풀이', 'idiom': '관용구', 'proverb': '속담'}
 
-# 🔴 사실이 의심스러운 원 문항 — 확인 전까지 내지 않는다 (K's works todo 2026-10-16)
-SKIP_IDS = {
-    30036: '혼천의는 세종 때 만들었는데 «세종 때 아닌 것»의 정답으로 되어 있다',
-    30072: '국정 회의 장소 정답이 근정전 — 사정전이 아닌가',
-}
+# 🔴 사실이 의심스러운 원 문항 — 확인 전까지 내지 않는다
+#    (30036 거중기·30072 사정전은 knowledge.json 수정 확인되어 2026-12-31 해제)
+SKIP_IDS = {}
 
 CATEGORY_ORDER = ['상식', '세계여행', '우리말', '신조어', '경제', '우리말 사전', '맞춤법']
 LEVEL_OF = {1: 'easy', 2: 'normal', 3: 'hard'}   # 옛 응답(수준 도입 전) 읽기용
@@ -315,8 +313,9 @@ def mark_easy(item, src, value):
     item['ox'][1 + wrong.index(value)]['easy'] = True
 
 
-def make_item(src, conv, easy=None):
+def make_item(src, conv, easy=None, fixed_grades=None):
     easy = easy or {}
+    fixed_grades = fixed_grades or {}
     options, answer = src['options'], src['answer']
     mc = None
     if all(len(o) <= MC_MAX_OPTION_CHARS for o in options):
@@ -335,6 +334,10 @@ def make_item(src, conv, easy=None):
         mark_easy(item, src, easy.get(src['id']))
         return item
     if src['via'] != 'ai':
+        fg = fixed_grades.get(src['id'])
+        if fg and fg.get('grade'):
+            item['grade'], item['tier'] = fg['grade'], fg['tier']
+            item['level'] = fg.get('level') or LEVEL_BY_GRADE.get(fg['grade'], 'normal')
         item['ox'] = fixed_ox(src)
         why = ox_why(src)
         if why:
@@ -398,6 +401,15 @@ def build(ask, use_ai=True, ask_grades=None, ask_new=None, ask_easy=None):
     """
     existing = load(OUT, {}).get('items', [])
     conv = {it['id']: it for it in existing if it.get('oxKey')}
+    fixed_grades = {
+        it['id']: {
+            'grade': it['grade'],
+            'tier': it.get('tier', 2),
+            'level': it.get('level') or LEVEL_BY_GRADE.get(it['grade'], 'normal'),
+        }
+        for it in existing
+        if it.get('grade') and not it.get('oxKey') and not str(it.get('id', '')).startswith('el-')
+    }
     easy = {it['id']: it['oxEasy'] for it in existing if it.get('oxEasy')}
     gen = list(load(GEN_FILE, {}).get('items', []))
     sources = all_sources(gen)
@@ -456,9 +468,13 @@ def build(ask, use_ai=True, ask_grades=None, ask_new=None, ask_easy=None):
                     converted += 1
 
     # 🔑 변환이 다 끝났을 때만 — 한도를 나눠 쓰지 않는다
+    #    옛 AI 변환(수준 없음) + AI를 안 거친 우리말 사전·맞춤법 문항도 함께 수준을 매긴다
     still_pending = len(pending) - converted
-    regrade = [s for s in sources if s['via'] == 'ai' and s['id'] in conv and not conv[s['id']].get('grade')
-               and conv[s['id']].get('oxKey') == ox_key(s['question'], s['options'], s['answer'])]
+    regrade = (
+        [s for s in sources if s['via'] == 'ai' and s['id'] in conv and not conv[s['id']].get('grade')
+         and conv[s['id']].get('oxKey') == ox_key(s['question'], s['options'], s['answer'])]
+        + [s for s in sources if s['via'] not in ('ai', 'gen') and s['id'] not in fixed_grades]
+    )
     if use_ai and ask_grades and still_pending == 0 and regrade:
         for n in range(CALLS_PER_RUN - calls):
             batch = regrade[n * BATCH:(n + 1) * BATCH]
@@ -473,7 +489,10 @@ def build(ask, use_ai=True, ask_grades=None, ask_new=None, ask_easy=None):
             for s in batch:
                 graded = grading(rows.get(s['id']) or {})
                 if graded:
-                    conv[s['id']] = dict(conv[s['id']], **graded)
+                    if s['via'] == 'ai':
+                        conv[s['id']] = dict(conv[s['id']], **graded)
+                    else:
+                        fixed_grades[s['id']] = graded
                     regraded += 1
 
     # 🔑 «쉬운 X» — 틀이 있는(=OX 문장이 보기 수만큼인) 문항만, 초등부터. 남은 호출로만
@@ -532,7 +551,7 @@ def build(ask, use_ai=True, ask_grades=None, ask_new=None, ask_easy=None):
             print('  ↪ 버린 것 %d: %s' % (len(rejected), ' / '.join(rejected[:5])))
         sources = all_sources(gen)
 
-    items = [make_item(s, conv, easy) for s in sources]
+    items = [make_item(s, conv, easy, fixed_grades) for s in sources]
     items.sort(key=lambda it: (CATEGORY_ORDER.index(it['category']), it['id']))
 
     summary = {
@@ -624,9 +643,10 @@ def selftest():
     print(json.dumps(jupiter['ox'], ensure_ascii=False))
     assert jupiter['ox'][0] == {'text': '태양계에서 가장 큰 행성은 목성이다.', 'answer': 'O'}, jupiter['ox']
     assert (jupiter['grade'], jupiter['tier'], jupiter['level']) == ('elem', 1, 'easy'), jupiter
-    # 🔑 수준이 없는 변환(옛 형식·이상한 값)은 변환이 끝난 뒤 남은 호출로 다시 매긴다 — 틀은 그대로
-    assert 'q-30002' not in asked and 'q-30004' in asked
+    # 🔑 수준이 없는 변환(옛 형식·이상한 값) + 우리말 사전·맞춤법도 변환이 끝난 뒤 남은 호출로 수준 매기기
+    assert 'q-30002' not in asked and 'q-30004' in asked and 'sp-며칠' in asked
     assert (by_id['q-30004']['grade'], by_id['q-30004']['level']) == ('expert', 'hard')
+    assert (by_id['sp-며칠']['grade'], by_id['sp-며칠']['level']) == ('expert', 'hard')
     assert by_id['q-30004']['ox'], '다시 매겨도 OX 문장은 그대로'
     assert 'oxSkip' in by_id['q-30067']
     assert by_id['sp-며칠']['ox'][0]['answer'] == 'O'
