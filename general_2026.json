@@ -8586,6 +8586,114 @@
       "rule": "",
       "note": "",
       "level": "normal"
+    },
+    {
+      "id": "gen-def-처마",
+      "kind": "definition",
+      "question": "다음 뜻풀이에 해당하는 낱말은?",
+      "prompt": "지붕이 도리 밖으로 내민 부분.",
+      "answer": "처마",
+      "choices": [
+        "고개",
+        "바다",
+        "이슬",
+        "처마"
+      ],
+      "definition": "지붕이 도리 밖으로 내민 부분.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=324398&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
+    },
+    {
+      "id": "gen-def-흙먼지",
+      "kind": "definition",
+      "question": "다음 뜻풀이에 해당하는 낱말은?",
+      "prompt": "흙이 일어나서 생긴 먼지.",
+      "answer": "흙먼지",
+      "choices": [
+        "마당발",
+        "메밀묵",
+        "흙먼지",
+        "흰머리"
+      ],
+      "definition": "흙이 일어나서 생긴 먼지.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=378222&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
+    },
+    {
+      "id": "gen-def-와신상담",
+      "kind": "definition",
+      "question": "다음 뜻풀이에 해당하는 낱말은?",
+      "prompt": "불편한 섶에 몸을 눕히고 쓸개를 맛본다는 뜻으로, 원수를 갚거나 마음먹은 일을 이루기 위하여 온갖 어려움과 괴로움을 참고 견딤을 비유적으로 이르는 말. ≪사기≫의 <월세가(越世家)>와 ≪십팔사략≫ 등에 나오는 이야기로, 중국 춘추 시대 오나라의 왕 부차(夫差)가 아버지의 원수를 갚기 위하여 장작더미 위에서 잠을 자며 월나라의 왕 구천(句踐)에게 복수할 것을 맹세하였고, 그에게 패배한 월나라의 왕 구천이 쓸개를 핥으면서 복수를 다짐한 데서 유래한다.",
+      "answer": "와신상담",
+      "choices": [
+        "결초보은",
+        "사면초가",
+        "와신상담",
+        "화룡점정"
+      ],
+      "definition": "불편한 섶에 몸을 눕히고 쓸개를 맛본다는 뜻으로, 원수를 갚거나 마음먹은 일을 이루기 위하여 온갖 어려움과 괴로움을 참고 견딤을 비유적으로 이르는 말. ≪사기≫의 <월세가(越世家)>와 ≪십팔사략≫ 등에 나오는 이야기로, 중국 춘추 시대 오나라의 왕 부차(夫差)가 아버지의 원수를 갚기 위하여 장작더미 위에서 잠을 자며 월나라의 왕 구천(句踐)에게 복수할 것을 맹세하였고, 그에게 패배한 월나라의 왕 구천이 쓸개를 핥으면서 복수를 다짐한 데서 유래한다.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=247049&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
+    },
+    {
+      "id": "gen-def-텃밭",
+      "kind": "definition",
+      "question": "다음 뜻풀이에 해당하는 낱말은?",
+      "prompt": "집터에 딸리거나 집 가까이 있는 밭.",
+      "answer": "텃밭",
+      "choices": [
+        "나루",
+        "이웃",
+        "텃밭",
+        "토끼"
+      ],
+      "definition": "집터에 딸리거나 집 가까이 있는 밭.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=494493&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
+    },
+    {
+      "id": "gen-def-나팔꽃",
+      "kind": "definition",
+      "question": "다음 뜻풀이에 해당하는 낱말은?",
+      "prompt": "메꽃과의 한해살이풀. 줄기는 높이가 2~3미터이고 덩굴져 감아 올라가며, 잎은 어긋나고 심장 모양인데 세 갈래로 깊이 갈라진다. 여름에 나팔 모양의 보라색, 붉은색, 재색, 흰색 꽃이 피고 열매는 둥근 삭과(蒴果)를 맺는다. 관상용으로 재배하며 씨는 ‘견우자’라 하여 약용한다. 열대 아시아가 원산지이다.",
+      "answer": "나팔꽃",
+      "choices": [
+        "나팔꽃",
+        "들국화",
+        "솜사탕",
+        "싸리문"
+      ],
+      "definition": "메꽃과의 한해살이풀. 줄기는 높이가 2~3미터이고 덩굴져 감아 올라가며, 잎은 어긋나고 심장 모양인데 세 갈래로 깊이 갈라진다. 여름에 나팔 모양의 보라색, 붉은색, 재색, 흰색 꽃이 피고 열매는 둥근 삭과(蒴果)를 맺는다. 관상용으로 재배하며 씨는 ‘견우자’라 하여 약용한다. 열대 아시아가 원산지이다.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=58318&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
+    },
+    {
+      "id": "gen-def-외유내강",
+      "kind": "definition",
+      "question": "다음 뜻풀이에 해당하는 낱말은?",
+      "prompt": "겉으로는 부드럽고 순하게 보이나 속은 곧고 굳셈.",
+      "answer": "외유내강",
+      "choices": [
+        "역지사지",
+        "오매불망",
+        "외유내강",
+        "토사구팽"
+      ],
+      "definition": "겉으로는 부드럽고 순하게 보이나 속은 곧고 굳셈.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=466992&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
     }
   ]
 }
