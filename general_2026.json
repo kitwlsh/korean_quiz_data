@@ -8694,6 +8694,114 @@
       "rule": "",
       "note": "",
       "level": "normal"
+    },
+    {
+      "id": "gen-def-유유상종",
+      "kind": "definition",
+      "question": "다음 뜻풀이에 해당하는 낱말은?",
+      "prompt": "같은 무리끼리 서로 사귐.",
+      "answer": "유유상종",
+      "choices": [
+        "동병상련",
+        "유유상종",
+        "이심전심",
+        "조족지혈"
+      ],
+      "definition": "같은 무리끼리 서로 사귐.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=468690&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
+    },
+    {
+      "id": "gen-def-도깨비",
+      "kind": "definition",
+      "question": "다음 뜻풀이에 해당하는 낱말은?",
+      "prompt": "동물이나 사람의 형상을 한 잡된 귀신의 하나. 비상한 힘과 재주를 가지고 있어 사람을 홀리기도 하고 짓궂은 장난이나 심술궂은 짓을 많이 한다고 한다.",
+      "answer": "도깨비",
+      "choices": [
+        "달맞이",
+        "도깨비",
+        "물안개",
+        "뻐꾸기"
+      ],
+      "definition": "동물이나 사람의 형상을 한 잡된 귀신의 하나. 비상한 힘과 재주를 가지고 있어 사람을 홀리기도 하고 짓궂은 장난이나 심술궂은 짓을 많이 한다고 한다.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=415068&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
+    },
+    {
+      "id": "gen-def-인과응보",
+      "kind": "definition",
+      "question": "다음 뜻풀이에 해당하는 낱말은?",
+      "prompt": "전생에 지은 선악에 따라 현재의 행과 불행이 있고, 현세에서의 선악의 결과에 따라 내세에서 행과 불행이 있는 일.",
+      "answer": "인과응보",
+      "choices": [
+        "다다익선",
+        "부화뇌동",
+        "와신상담",
+        "인과응보"
+      ],
+      "definition": "전생에 지은 선악에 따라 현재의 행과 불행이 있고, 현세에서의 선악의 결과에 따라 내세에서 행과 불행이 있는 일.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=472621&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
+    },
+    {
+      "id": "gen-def-돋보기",
+      "kind": "definition",
+      "question": "다음 뜻풀이에 해당하는 낱말은?",
+      "prompt": "작은 것을 크게 보이도록 알의 배를 볼록하게 만든 안경. 흔히 노인들이 쓴다.",
+      "answer": "돋보기",
+      "choices": [
+        "돋보기",
+        "민들레",
+        "손거울",
+        "옹달샘"
+      ],
+      "definition": "작은 것을 크게 보이도록 알의 배를 볼록하게 만든 안경. 흔히 노인들이 쓴다.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=86722&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
+    },
+    {
+      "id": "gen-def-일거양득",
+      "kind": "definition",
+      "question": "다음 뜻풀이에 해당하는 낱말은?",
+      "prompt": "한 가지 일을 하여 두 가지 이익을 얻음.",
+      "answer": "일거양득",
+      "choices": [
+        "배은망덕",
+        "분골쇄신",
+        "와신상담",
+        "일거양득"
+      ],
+      "definition": "한 가지 일을 하여 두 가지 이익을 얻음.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=265360&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
+    },
+    {
+      "id": "gen-def-파도",
+      "kind": "definition",
+      "question": "다음 뜻풀이에 해당하는 낱말은?",
+      "prompt": "바다에 이는 물결.",
+      "answer": "파도",
+      "choices": [
+        "달인",
+        "시간",
+        "엽전",
+        "파도"
+      ],
+      "definition": "바다에 이는 물결.",
+      "link": "https://stdict.korean.go.kr/search/searchView.do?word_no=499093&searchKeywordTo=3",
+      "rule": "",
+      "note": "",
+      "level": "normal"
     }
   ]
 }
